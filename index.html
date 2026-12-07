@@ -245,6 +245,13 @@ dialog::backdrop{background:rgba(2,18,10,.7);backdrop-filter:blur(3px)}
 @media(max-width:520px){.pj{flex-direction:column}.pjl{flex-basis:auto}}
 nav.main a{white-space:nowrap}
 
+.pchips{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 22px}
+.pchip{display:flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border:1px solid var(--line,#e5e1d6);border-left:4px solid var(--pc);border-radius:12px;background:var(--card,#fff);text-decoration:none;color:inherit;max-width:300px}
+.pchip img{width:44px;height:44px;object-fit:contain;border-radius:50%;flex:none}
+.pchip b{display:block;font-size:.92rem}.pchip small{display:block;font-size:.74rem;opacity:.75;line-height:1.2}
+.pchip:hover{box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.pjhi{outline:3px solid var(--pc);outline-offset:3px}
+
 </style>
 </head>
 <body>
@@ -676,7 +683,11 @@ function vHome(){
  '<section class="blk"><div class="wrap"><h2>Últimas atualizações</h2><p class="sub">Documentos e atividades mais recentes de todos os setores.</p><div class="feed">'+(feed.length?feed.map(f=>'<div class="row"><span class="tipo">'+esc(f.tag)+'</span><span class="t">'+esc(f.t)+"</span>"+schip(f.setor)+'<span class="m">'+br(f.data)+'</span><a class="btn sec" href="'+esc(f.link)+'"'+(f.link.startsWith("#")?"":' target="_blank" rel="noopener"')+">Abrir</a></div>").join(""):vazio("Nada publicado ainda."))+"</div></div></section>"+
  '<section class="blk alt"><div class="wrap"><h2>Notícias de direitos humanos</h2><p class="sub">Manchetes de jornais e organismos internacionais, atualizadas automaticamente.</p>'+(nm.length?'<div class="news">'+nm.map(cardNews).join("")+'</div><p style="margin-top:16px"><a class="btn sec" href="'+L("/noticias")+'">Ver todas as notícias</a></p>':vazio("As notícias aparecem aqui assim que forem buscadas."))+"</div></section>"}
 const cardNews=n=>'<article><div class="m">'+esc(n.fonte)+" · "+br(n.data)+"</div><h3>"+esc(n.titulo)+"</h3><p>"+esc(n.resumo||"")+'</p><a href="'+esc(n.link)+'" target="_blank" rel="noopener">Ler na fonte</a></article>';
-function vEstrutura(){return'<section class="thead"><div class="wrap"><h1>Estrutura da LADH</h1><p>Presidência, diretorias e comissões. Escolha um setor para ver a equipe, as atividades e os documentos dele.</p></div></section><section class="gsec" style="border:0"><div class="wrap">'+grafo()+'</div></section><section class="blk"><div class="wrap">'+tilesHtml()+"</div></section>"}
+function chipsProj(vinc){return PROJETOS.filter(p=>p.vinc===vinc).map(p=>'<a class="pchip" href="'+L("/ligas/"+p.id)+'" style="--pc:'+(TIPOCOR[p.tipo]||"#fdb241")+'">'+(IMG["p_"+p.id]?'<img src="'+IMG["p_"+p.id]+'" alt="" loading="lazy">':"")+"<span><b>"+esc(p.sigla)+"</b><small>"+esc(p.nome===p.sigla?p.tipo:p.nome)+"</small></span></a>").join("")}
+function secLigasEstr(){
+ const grp=[["Ligas acadêmicas","ligadas diretamente à LADH","pres"],...["diex","dien","dipe"].map(d=>["Projetos da "+byId[d].sigla,byId[d].nome,d])];
+ return'<section class="blk alt" id="ligas-estrutura"><div class="wrap"><div class="sech"><h2>Ligas e projetos</h2><a class="btn" href="'+L("/ligas")+'">Ver detalhes</a></div><p class="sub">A LADH é um programa de extensão. As ligas acadêmicas são ligadas diretamente a ela; os projetos de ensino, pesquisa e extensão ficam nas diretorias.</p>'+grp.map(g=>'<div class="grp"><h3>'+esc(g[0])+' <small style="opacity:.7;font-weight:500">· '+esc(g[1])+'</small></h3></div><div class="pchips">'+chipsProj(g[2])+"</div>").join("")+"</div></section>"}
+function vEstrutura(){return'<section class="thead"><div class="wrap"><h1>Estrutura da LADH</h1><p>Presidência, diretorias e comissões. Escolha um setor para ver a equipe, as atividades e os documentos dele.</p></div></section><section class="gsec" style="border:0"><div class="wrap">'+grafo()+'</div></section><section class="blk"><div class="wrap">'+tilesHtml()+"</div></section>"+secLigasEstr()}
 function vSetor(id){
  const s=byId[id];if(!s)return'<section class="blk"><div class="wrap">'+vazio("Setor não encontrado. <a href=\""+L("/estrutura")+'">Ver todos os setores</a>')+"</div></section>";
  const ids=subtree(id),c=corDe(s),D=dados(),pai=s.pai?byId[s.pai]:null,fl=filhos(id),ex=s.extras||[];
@@ -723,6 +734,7 @@ function render(){
  initDocs();initPatri();foot();
  $$("[data-n]",$("#app")).forEach(b=>{if(b.tagName==="B")animar(b,+b.dataset.n)});
  if(p[0]==="noticias"&&$("#nf"))$("#nf").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;$$("#nf .chip").forEach(c=>c.setAttribute("aria-pressed",c===b));$("#nl").innerHTML=noticias.filter(n=>b.dataset.i==="Todas"||n.idioma===b.dataset.i).map(cardNews).join("")};
+ if(p[0]==="ligas"&&p[1]){const e=document.getElementById("proj-"+p[1]);if(e){setTimeout(()=>e.scrollIntoView({block:"center"}),50);e.classList.add("pjhi")}}
  if(p[0]==="setor"&&S.pat.q&&$("#patrimonio"))setTimeout(()=>$("#patrimonio").scrollIntoView(),50);
 }
 function animar(el,t){if(matchMedia("(prefers-reduced-motion:reduce)").matches||t<1){el.textContent=t;return}const t0=performance.now();(function f(n){const k=Math.min((n-t0)/800,1);el.textContent=Math.round(t*k);if(k<1)requestAnimationFrame(f)})(t0)}
