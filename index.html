@@ -206,6 +206,26 @@ dialog::backdrop{background:rgba(2,18,10,.7);backdrop-filter:blur(3px)}
 #dlg p{margin:10px 0;font-weight:600}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
+.gwrap{position:relative}
+#gtip{position:absolute;z-index:5;width:290px;max-width:calc(100% - 12px);background:rgba(4,48,28,.97);color:#e8f2eb;border:1px solid rgba(253,178,65,.55);border-radius:14px;padding:12px 14px;box-shadow:0 16px 40px rgba(0,0,0,.45);font-size:13px;line-height:1.4;pointer-events:none;backdrop-filter:blur(6px)}
+#gtip[hidden]{display:none}
+#gtip .tt{display:block;font:700 19px/1.1 'Barlow Condensed',sans-serif;color:#fdb241;margin-bottom:6px;letter-spacing:.2px}
+#gtip .tt i{font:600 11px Figtree,sans-serif;font-style:normal;background:#fdb241;color:#1a1200;border-radius:99px;padding:1px 8px;margin-left:4px;vertical-align:2px}
+#gtip p{margin:0 0 6px}
+#gtip em{display:block;font:700 10px Figtree,sans-serif;font-style:normal;letter-spacing:.8px;text-transform:uppercase;color:#9bd1ae}
+#gtip p span{display:block;color:#fdd78f;font-weight:600}
+#gtip .lid{border-top:1px dashed rgba(255,255,255,.2);padding-top:6px}
+#gtip small{display:block;color:#8fb09b;font-size:11px;margin-top:4px}
+.shead .shn{font-size:14px;margin-top:6px}
+.shead .shn b{color:#fdb241}
+@media(max-width:820px){.gwrap{display:none}}
+
+.gbadge{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:14px;align-items:center;background:linear-gradient(120deg,#04301c,#0b4a2b);border:2px solid #fdb241;border-radius:12px;padding:10px 16px;color:#fff;min-height:72px}
+.gbadge img{grid-row:1/3;width:52px!important;height:52px!important;border-radius:10px!important;box-shadow:none!important;object-fit:contain}
+.gbadge b{font:700 22px/1.05 'Barlow Condensed',sans-serif;color:#fdb241;align-self:end}
+.gbadge small{font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:#9bb8a6;align-self:start}
+.shead .gbadge{min-height:140px;padding:22px 26px}.shead .gbadge img{width:84px!important;height:84px!important}.shead .gbadge b{font-size:34px}
+
 </style>
 </head>
 <body>
@@ -231,34 +251,39 @@ const IMG={"ladh": "data:image/webp;base64,UklGRmgxAABXRUJQVlA4WAoAAAAQAAAABwIAj
    DADOS DO PORTAL: é aqui que ficam as informações. Cada item fica entre { }
    e termina com vírgula. O campo "setor" liga o item à página do setor.
    Códigos dos setores: pres, vice, cgab, seger, ccom, coad, dca, coaf, corc,
-   digep, arcp, apdis, dsi, dien, dipe, diex, dieve, dicer, cia
+   digep, arcp, apdis, dsi, dien, dipe, diex, dieve, dicer, cia,
+   dag (sob a COAD), confis, cprof, celei (conselhos)
    ===================================================================== */
 const CONTATO={email:"ladh@exemplo.uff.br"};
 const ATUALIZADO="2026-12-07";
 const BOTAO_EXEMPLO=true; // mostra no rodapé o link "ver com dados de exemplo" (desligar antes de divulgar)
 
 const SETORES=[
- {id:"pres",sigla:"PRES",nome:"Presidência",grupo:"Presidência",cor:"#fdb241"},
- {id:"vice",sigla:"VICE",nome:"Vice-Presidência",pai:"pres"},
- {id:"cgab",sigla:"CGAB",nome:"Chefia de Gabinete",pai:"pres"},
- {id:"seger",sigla:"SEGER",nome:"Secretaria-Geral",pai:"pres",tipos:["Ofício enviado","Resposta de ofício","Ata de reunião"]},
- {id:"ccom",sigla:"CCOM",nome:"Coordenação de Comunicação Social",pai:"pres"},
- {id:"coad",sigla:"COAD",nome:"Coordenação Administrativa",pai:"pres"},
- {id:"dca",sigla:"DCA",nome:"Divisão Central de Atendimento",pai:"coad"},
- {id:"coaf",sigla:"COAF",nome:"Coordenação Administrativa de Finanças",pai:"pres",extras:["aquisicoes","patrimonio"]},
- {id:"corc",sigla:"CORC",nome:"Coordenação de Órgãos Colegiados",pai:"pres"},
- {id:"digep",sigla:"DIGEP",nome:"Diretoria de Gestão de Pessoas",grupo:"Diretorias",cor:"#6a2cf0"},
- {id:"arcp",sigla:"ARCP",nome:"Área de Cadastro Pessoal",pai:"digep"},
- {id:"apdis",sigla:"APDIS",nome:"Área de Procedimento Disciplinar",pai:"digep"},
- {id:"dsi",sigla:"DSI",nome:"Divisão de Serviço Interno",pai:"digep"},
- {id:"dien",sigla:"DIEN",nome:"Diretoria de Ensino",grupo:"Diretorias",cor:"#f4b800"},
- {id:"dipe",sigla:"DIPE",nome:"Diretoria de Pesquisa",grupo:"Diretorias",cor:"#2fb0ff"},
- {id:"diex",sigla:"DIEX",nome:"Diretoria de Extensão",grupo:"Diretorias",cor:"#00ab4e"},
- {id:"dieve",sigla:"DIEVE",nome:"Diretoria de Eventos",grupo:"Diretorias",cor:"#ff69c4"},
- {id:"dicer",sigla:"DICER",nome:"Divisão de Certificados",pai:"dieve"},
- {id:"cia",sigla:"CIA",nome:"Comissão de Inclusão e Acessibilidade",grupo:"Comissões",cor:"#38b6ff"}
+ {id:"pres",sigla:"PRES",nome:"Presidência",grupo:"Presidência",cor:"#fdb241",resumo:"Órgão superior da Liga: coordena todas as atividades, edita as Resoluções da Presidência, controla o Calendário Executivo e mantém o Cadastro Global.",necessidade:"Dar direção estratégica à LADH e representá-la perante a UFF e parceiros.",chefiaTxt:"Assembleia Geral, órgão máximo e soberano da Liga."},
+ {id:"vice",sigla:"VICE",nome:"Vice-Presidência",pai:"pres",resumo:"Administra as ligas e órgãos colegiados subordinados, planeja missões de Ensino, Pesquisa e Extensão, preside o Colégio de Líderes e substitui o Presidente nos impedimentos.",necessidade:"Dividir a governança interna e garantir a continuidade da gestão.",chefia:"pres"},
+ {id:"cgab",sigla:"CGAB",nome:"Chefia de Gabinete",pai:"pres",resumo:"Assessora diretamente a Presidência: organiza a agenda e as audiências, cuida do catálogo de contatos de professores e autoridades parceiras e minuta atos e portarias.",necessidade:"Filtrar e organizar as demandas que chegam à Presidência.",chefia:"pres"},
+ {id:"seger",sigla:"SEGER",nome:"Secretaria-Geral",pai:"pres",tipos:["Ofício enviado","Resposta de ofício","Ata de reunião"],resumo:"Dá fé pública aos atos da Liga: redige e arquiva atas, emite ofícios e comunicados, expede declarações e certidões e controla reserva de espaços e cautela de equipamentos.",necessidade:"Registrar e formalizar o que a Liga decide e comunica.",chefia:"pres"},
+ {id:"ccom",sigla:"CCOM",nome:"Coordenação de Comunicação Social",pai:"pres",resumo:"Cuida da comunicação social da Liga: divulgação de atividades e eventos e produção de conteúdo de mídia.",necessidade:"Fazer a Liga ser vista e compreendida pela comunidade.",chefia:"pres"},
+ {id:"coad",sigla:"COAD",nome:"Coordenação Administrativa",pai:"pres",resumo:"Padroniza documentos e processos: gere o Diário Oficial da LADH e o SEI via WhatsApp, cria os modelos oficiais, coordena o calendário e apoia o desenvolvimento de projetos.",necessidade:"Fazer todos os setores trabalharem com o mesmo padrão e dentro dos prazos.",chefia:"pres"},
+ {id:"dag",sigla:"DAG",nome:"Divisão de Arquivos de Gestão",pai:"coad",resumo:"Guarda e padroniza os arquivos (físicos e na nuvem), recolhe atas e gravações de reuniões e coordena as secretarias setoriais.",necessidade:"Manter a memória documental da Liga organizada.",chefia:"coad"},
+ {id:"dca",sigla:"DCA",nome:"Divisão Central de Atendimento",pai:"coad",resumo:"Faz o balcão de atendimento aos membros: emite as Identificações Funcionais (IDFs), cria assinaturas setoriais e e-mails institucionais.",necessidade:"Dar suporte prático e identidade institucional a cada membro.",chefia:"coad"},
+ {id:"coaf",sigla:"COAF",nome:"Coordenação Administrativa de Finanças",pai:"pres",extras:["aquisicoes","patrimonio"],resumo:"Cuida do dinheiro e do patrimônio: decide os pedidos de compra (RABS), emite pareceres fiscais, mantém o inventário (ROPA) e presta contas semestralmente.",necessidade:"Garantir uso econômico e transparente dos recursos da Liga.",chefia:"pres"},
+ {id:"corc",sigla:"CORC",nome:"Coordenação de Órgãos Colegiados",pai:"pres",resumo:"Apoia o funcionamento dos órgãos colegiados da Liga, como a Assembleia Geral, os conselhos e o Colégio de Líderes.",necessidade:"Manter os colegiados organizados e articulados com a Presidência.",chefia:"pres"},
+ {id:"digep",sigla:"DIGEP",nome:"Diretoria de Gestão de Pessoas",grupo:"Diretorias",cor:"#6a2cf0",resumo:"Cuida das pessoas da Liga: cadastro e prontuário de cada membro, afastamentos, procedimentos disciplinares, frequência e desempenho.",necessidade:"Manter o quadro de membros organizado, engajado e com direitos e deveres claros.",chefia:"pres"},
+ {id:"arcp",sigla:"ARCP",nome:"Área de Cadastro Pessoal",pai:"digep",resumo:"Mantém o cadastro ativo e inativo e o Assentamento Funcional Digital, o prontuário eletrônico de cada membro.",necessidade:"Ter registro confiável de quem entra, permanece e sai da Liga.",chefia:"digep"},
+ {id:"apdis",sigla:"APDIS",nome:"Área de Procedimento Disciplinar",pai:"digep",resumo:"Conduz os procedimentos disciplinares envolvendo membros da Liga.",necessidade:"Garantir apuração justa e formal de faltas funcionais.",chefia:"digep"},
+ {id:"dsi",sigla:"DSI",nome:"Divisão de Serviço Interno",pai:"digep",resumo:"Controla presença e frequência, escalas de serviço, avaliações internas, certificados recebidos e emite o Relatório de Voltagem mensal.",necessidade:"Medir o engajamento e a força de trabalho da Liga.",chefia:"digep"},
+ {id:"dien",sigla:"DIEN",nome:"Diretoria de Ensino",grupo:"Diretorias",cor:"#f4b800",resumo:"Organiza as atividades de ensino da Liga, como ciclos de estudo, debates e oficinas.",necessidade:"Formar os membros e a comunidade em direitos humanos.",chefia:"pres"},
+ {id:"dipe",sigla:"DIPE",nome:"Diretoria de Pesquisa",grupo:"Diretorias",cor:"#2fb0ff",resumo:"Supervisiona a produção científica da Liga: grupos de estudo, projetos de pesquisa e submissões.",necessidade:"Produzir conhecimento acadêmico com rigor e continuidade.",chefia:"pres"},
+ {id:"diex",sigla:"DIEX",nome:"Diretoria de Extensão",grupo:"Diretorias",cor:"#00ab4e",resumo:"Realiza os projetos e ações de extensão da Liga junto à comunidade.",necessidade:"Levar o conhecimento da universidade para fora dela.",chefia:"pres"},
+ {id:"dieve",sigla:"DIEVE",nome:"Diretoria de Eventos",grupo:"Diretorias",cor:"#ff69c4",resumo:"Planeja e executa os eventos acadêmicos e o cerimonial da Liga, inclusive os feitos em parceria com professores.",necessidade:"Dar estrutura e qualidade aos encontros da Liga.",chefia:"pres"},
+ {id:"dicer",sigla:"DICER",nome:"Divisão de Certificados",pai:"dieve",resumo:"Emite e organiza os certificados das atividades e eventos da Liga.",necessidade:"Reconhecer formalmente a participação de membros e público.",chefia:"dieve"},
+ {id:"cia",sigla:"CIA",nome:"Comissão de Inclusão e Acessibilidade",grupo:"Comissões",cor:"#38b6ff",resumo:"Propõe diretrizes de acessibilidade física, metodológica e digital e orienta os setores a cumprir a inclusão em eventos e mídias.",necessidade:"Garantir que a Liga seja acessível e equitativa para todas as pessoas.",chefiaTxt:"Órgão autônomo de assessoria: não tem chefia imediata e atende todos os setores."},
+ {id:"confis",sigla:"CONFIS",nome:"Conselho Fiscal",grupo:"Conselhos",cor:"#fdb241",geral:1,resumo:"Fiscaliza as contas: examina balancetes, livros e documentos de receitas e despesas da COAF e emite parecer técnico anual para a Assembleia Geral aprovar ou rejeitar.",necessidade:"Dar controle independente sobre o dinheiro da Liga.",chefiaTxt:"Órgão autônomo e permanente: atua independente da COAF e responde à Assembleia Geral."},
+ {id:"cprof",sigla:"CPROF",nome:"Conselho de Professores",grupo:"Conselhos",cor:"#fdb241",geral:1,resumo:"As atribuições deste conselho ainda não constam no Estatuto e no Regimento Interno publicados e serão informadas aqui.",necessidade:"Órgão colegiado da LADH, com participação docente.",chefiaTxt:"A definir."},
+ {id:"celei",sigla:"CELEI",nome:"Conselho Eleitoral",grupo:"Conselhos",cor:"#fdb241",geral:1,resumo:"As atribuições deste conselho ainda não constam no Estatuto e no Regimento Interno publicados e serão informadas aqui.",necessidade:"Órgão colegiado da LADH, ligado às eleições.",chefiaTxt:"A definir."}
 ];
-// Campos opcionais de um setor: descricao:"texto", email:"setor@id.uff.br"
+// Campos de um setor: resumo (o que faz), necessidade (por que existe), chefia (código do setor superior) ou chefiaTxt (texto livre). Opcional: email:"setor@id.uff.br". Em MEMBROS, lider:1 marca quem chefia o setor.
 
 /* Tipos de documento: Portaria, Ato normativo, Ofício enviado, Resposta de ofício, Ata de reunião, Relatório */
 const DOCUMENTOS=[
@@ -272,7 +297,58 @@ const ATIVIDADES=[];
 
 /* Membros: {setor,nome,cargo,email,foto}. A foto é opcional: se faltar, aparecem as iniciais.
    Foto esperada em fotos/membros/nome-do-membro.jpg (ou informe o caminho em "foto"). */
-const MEMBROS=[];
+const MEMBROS=[
+ {setor:"pres",nome:"Alan Gabri’El Targaryen de Souza Araújo",cargo:"Presidente",email:"atargaryen@id.uff.br",lider:1},
+ {setor:"vice",nome:"Amanda de Jesus Gratz de Oliveira",cargo:"Vice-Presidente",email:"agratz@id.uff.br",lider:1},
+ {setor:"cgab",nome:"Camille Yasmim Mattos Duarte",cargo:"Chefe de Gabinete",email:"c_duarte@id.uff.br",lider:1},
+ {setor:"seger",nome:"Gabrielle Rabelo Moreira Mateus",cargo:"Secretária-Geral",email:"grabelo@id.uff.br",lider:1},
+ {setor:"ccom",nome:"Francisco de Assis Custodio de Oliveira",cargo:"Coordenação de Comunicação",email:"fcustodio@id.uff.br"},
+ {setor:"ccom",nome:"Gabriela Farias de Carvalho",cargo:"Coordenação de Comunicação",email:"gabrielafarias@id.uff.br"},
+ {setor:"ccom",nome:"Carolinne Amorim Mariano",cargo:"Coordenação de Comunicação",email:"carolinnemariano@id.uff.br"},
+ {setor:"coad",nome:"Gabrielly Cristine Andrade Barbosa",cargo:"Coordenadora",email:"ga_cristine@id.uff.br",lider:1},
+ {setor:"coad",nome:"Melissa Freires de Andrade",cargo:"Subcoordenadora",email:"melissa_freires@id.uff.br"},
+ {setor:"dag",nome:"Maria Eduarda Santos Oliveira",cargo:"Chefia da DAG",email:"m_e_s_oliveira@id.uff.br",lider:1},
+ {setor:"dca",nome:"Arthur da Fonseca Bezerra Portugal",cargo:"Membro",email:"afbportugal@id.uff.br"},
+ {setor:"dca",nome:"Anna Beatriz Farias Santos de Araujo",cargo:"Membro",email:"annafarias@id.uff.br"},
+ {setor:"coaf",nome:"Julia Diniz do Nascimento",cargo:"Coordenadora",email:"juliadn@id.uff.br",lider:1},
+ {setor:"coaf",nome:"Mirelly Rodrigues de Souza",cargo:"Subcoordenadora",email:"mirellysouza@id.uff.br"},
+ {setor:"coaf",nome:"Marina Freire Siqueira",cargo:"Agente de Patrimônio",email:"marinafreire@id.uff.br"},
+ {setor:"confis",nome:"Rebeca Maria Barros Gomes",cargo:"Membro",email:"re_maria@id.uff.br"},
+ {setor:"digep",nome:"Larissa Martins de Araujo",cargo:"Diretora",email:"laaraujo@id.uff.br",lider:1},
+ {setor:"digep",nome:"Lorena Ferreira Rodrigues",cargo:"Vice-Diretora",email:"lorenafr@id.uff.br"},
+ {setor:"digep",nome:"Beatriz Dutra da Paz",cargo:"Secretária"},
+ {setor:"arcp",nome:"Rebeca De Jesus Brandão",cargo:"Chefia",email:"rebecabrandao@id.uff.br",lider:1},
+ {setor:"arcp",nome:"Maria Isabela de Barros Davi",cargo:"Membro",email:"maisabela@id.uff.br"},
+ {setor:"apdis",nome:"Camilla Cristine Almeida da Conceição",cargo:"Chefia",email:"camillaa@id.uff.br",lider:1},
+ {setor:"apdis",nome:"Maitê Rodrigues Leal",cargo:"Membro",email:"maiteleal@id.uff.br"},
+ {setor:"dsi",nome:"Marcela Gabrielly Drumond Lima",cargo:"Membro",email:"mdrumond@id.uff.br"},
+ {setor:"dsi",nome:"Júlia de Oliveira Freitas",cargo:"Membro",email:"julia_f@id.uff.br"},
+ {setor:"dien",nome:"Julia Pereira Barreto Domingues da Silva",cargo:"Diretora",email:"dominguesjulia@id.uff.br",lider:1},
+ {setor:"dien",nome:"Dandara Amazzi Lucas Pinho",cargo:"Membro",email:"dandaralp@id.uff.br"},
+ {setor:"dien",nome:"Iago Borges Quintanilha",cargo:"Membro",email:"iagobq@id.uff.br"},
+ {setor:"dien",nome:"Gabriel Barreto Altoé",cargo:"Membro",email:"galtoe@id.uff.br"},
+ {setor:"dien",nome:"Geowana Ribeiro Rodrigues",cargo:"Membro Efetivo",email:"geowanarodrigues@id.uff.br"},
+ {setor:"dipe",nome:"Dulce Silva Carvalho",cargo:"Diretora",email:"dulcesilva@id.uff.br",lider:1},
+ {setor:"dipe",nome:"Maria Clara Teixeira Sampaio do Amaral",cargo:"Membro",email:"maria_amaral@id.uff.br"},
+ {setor:"dipe",nome:"Maria Clara Francisco Oliveira",cargo:"Membro",email:"ma_claraoliveira@id.uff.br"},
+ {setor:"dipe",nome:"Emilly Rodrigues Da Silva Ribeiro",cargo:"Membro",email:"emillyribeiro@id.uff.br"},
+ {setor:"dipe",nome:"Pedro Lyra Magalhães Ribeiro",cargo:"Membro",email:"pedrolyra@id.uff.br"},
+ {setor:"dipe",nome:"Renan Lauermann Pinto",cargo:"Membro",email:"renanlp@id.uff.br"},
+ {setor:"dipe",nome:"Eduarda Vitória Silva das Neves",cargo:"Membro",email:"eduardavsn@id.uff.br"},
+ {setor:"diex",nome:"Andréia Paula Lima da Silva",cargo:"Diretora",email:"andreiapls@id.uff.br",lider:1},
+ {setor:"diex",nome:"Julyana Pereira de Freitas",cargo:"Secretária",email:"julyanapf@id.uff.br"},
+ {setor:"diex",nome:"Ana Carolina Queiroz de Almeida",cargo:"Membro",email:"anaqueiroz@id.uff.br"},
+ {setor:"diex",nome:"Emilly Victória da Silva",cargo:"Membro",email:"evsilva@id.uff.br"},
+ {setor:"diex",nome:"Ester Nagime Barros Carvalho",cargo:"Membro",email:"esternbc@id.uff.br"},
+ {setor:"diex",nome:"João Paulo Magalhães de Assis",cargo:"Membro",email:"jpmassis@id.uff.br"},
+ {setor:"dieve",nome:"Madalena Muniz Bezerra de Melo",cargo:"Diretora",email:"madalenambm@id.uff.br",lider:1},
+ {setor:"dieve",nome:"Marcos Felipe Vieira Monteiro",cargo:"Subcoordenador",email:"marcos_m@id.uff.br"},
+ {setor:"dieve",nome:"Maria Luiza Siqueira de Souza",cargo:"Agente Interna",email:"masiqueira@id.uff.br"},
+ {setor:"dicer",nome:"Maria Fernanda Azevedo Cavalcante Santos",cargo:"Chefia",email:"macavalcante@id.uff.br",lider:1},
+ {setor:"dicer",nome:"Debora Roque Vaz",cargo:"Membro",email:"roquedebora@id.uff.br"},
+ {setor:"dicer",nome:"Marina Marinho Arêdes",cargo:"Membro",email:"aredesmarina@id.uff.br"},
+ {setor:"dicer",nome:"Roberto Junior Miranda da Silva",cargo:"Membro",email:"rjmirandasilva@id.uff.br"}
+];
 
 const CONTRIBUICAO_MINIMA=5; // Portaria COAF nº 03/2026
 const REQUERIMENTOS=[
@@ -346,28 +422,35 @@ const EMO={"Equipamentos e tecnologia":"🎤","Identificação":"🪪","Adesivos
 const totalReq=r=>r.itens.reduce((s,i)=>s+i[2],0);
 
 /* peças visuais */
-function badge(s){return IMG[s.id]?'<img src="'+IMG[s.id]+'" alt="Selo da '+esc(s.nome)+'" loading="lazy">':'<span class="cbadge" style="--c:'+corDe(s)+'"><b>'+esc(s.sigla)+'</b><small>'+esc(s.nome)+'</small></span>'}
+function badge(s){if(s.geral)return'<span class="gbadge"><img src="'+IMG.logo+'" alt="Logo geral da LADH"><b>'+esc(s.nome)+'</b><small>LADH · UFF</small></span>';const im=IMG[s.id];return im?'<img src="'+im+'" alt="Selo da '+esc(s.nome)+'" loading="lazy">':'<span class="cbadge" style="--c:'+corDe(s)+'"><b>'+esc(s.sigla)+'</b><small>'+esc(s.nome)+'</small></span>'}
 function schip(id){const s=byId[id];if(!s)return"";const c=corDe(s);return'<a class="schip" href="'+L("/setor/"+id)+'" style="--c:'+c+';--ci:'+onC(c)+'">'+esc(s.sigla)+"</a>"}
 const vazio=t=>'<div class="vazio">'+t+"</div>";
 function contagem(id){const D=dados(),ids=subtree(id);return{docs:D.docs.filter(d=>ids.includes(d.setor)).length,mem:D.mem.filter(m=>ids.includes(m.setor)).length}}
+function chefiaDe(s){
+ if(s.chefia){const c=byId[s.chefia],l=MEMBROS.find(m=>m.setor===c.id&&m.lider);return{unid:c.nome+" ("+c.sigla+")",pessoa:l?l.nome+", "+l.cargo:""}}
+ return{unid:s.chefiaTxt||"",pessoa:""}}
+function liderDe(s){const l=MEMBROS.find(m=>m.setor===s.id&&m.lider);return l?l.nome+", "+l.cargo:""}
+function dica(s){const c=chefiaDe(s),l=liderDe(s);
+ return'<b class="tt">'+esc(s.nome)+' <i>'+esc(s.sigla)+'</i></b><p><em>O que faz</em>'+esc(s.resumo||"")+'</p><p><em>Por que existe</em>'+esc(s.necessidade||"")+'</p><p><em>Chefia imediata</em>'+esc(c.unid||"Não informada")+(c.pessoa?'<span>'+esc(c.pessoa)+'</span>':"")+'</p>'+(l?'<p class="lid"><em>Liderança do setor</em>'+esc(l)+'</p>':"")+'<small>Clique para abrir a página do setor</small>'}
 function tile(s){const c=contagem(s.id);return'<a class="tile" href="'+L("/setor/"+s.id)+'" aria-label="'+esc(s.nome)+'">'+badge(s)+'<span class="tm">'+c.docs+" documentos · "+c.mem+" membros</span></a>"}
-const GRUPOS=[["Presidência",s=>s.id==="pres"||subtree("pres").includes(s.id)],["Diretorias",s=>["digep","dien","dipe","diex","dieve"].some(d=>subtree(d).includes(s.id))],["Comissões",s=>s.id==="cia"]];
+const GRUPOS=[["Presidência",s=>s.id==="pres"||subtree("pres").includes(s.id)],["Diretorias",s=>["digep","dien","dipe","diex","dieve"].some(d=>subtree(d).includes(s.id))],["Comissões",s=>s.id==="cia"],["Conselhos",s=>s.geral==1]];
 function tilesHtml(){return GRUPOS.map(([g,f])=>'<div class="grp"><h3>'+g+'</h3></div><div class="tiles">'+SETORES.filter(f).map(tile).join("")+"</div>").join("")}
 
 /* mapa em rede */
 function grafo(){
  const C={x:470,y:367},P={pres:{x:250,y:367}};
  ["vice","cgab","seger","ccom","coad","coaf","corc"].forEach((k,i)=>{const a=(100+i*(160/6))*Math.PI/180;P[k]={x:250+175*Math.cos(a),y:367+175*Math.sin(a)}});
- const ca=Math.atan2(P.coad.y-367,P.coad.x-250);P.dca={x:P.coad.x+66*Math.cos(ca),y:P.coad.y+66*Math.sin(ca)};
+ const ca=Math.atan2(P.coad.y-367,P.coad.x-250),bx=P.coad.x+56*Math.cos(ca),by=P.coad.y+56*Math.sin(ca),px=-Math.sin(ca)*24,py=Math.cos(ca)*24;P.dca={x:bx+px,y:by+py};P.dag={x:bx-px,y:by-py};
+ ["confis","cprof","celei"].forEach((k,i)=>P[k]={x:200+i*140,y:665});
  const col=["digep","dien","dipe","diex","dieve","cia"];col.forEach((k,i)=>P[k]={x:640,y:105+i*105});
  [["arcp",-40],["apdis",0],["dsi",40]].forEach(([k,dy])=>P[k]={x:800,y:P.digep.y+dy});P.dicer={x:800,y:P.dieve.y};
  let e="",n="";
  e+='<path class="e" d="M'+C.x+","+C.y+"L"+P.pres.x+","+P.pres.y+'"/>';
- col.forEach(k=>{const p=P[k];e+='<path class="e" d="M'+C.x+","+C.y+" C"+(C.x+90)+","+C.y+" "+(p.x-110)+","+p.y+" "+p.x+","+p.y+'"/>'});
+ col.concat(["confis","cprof","celei"]).forEach(k=>{const p=P[k];e+='<path class="e" d="M'+C.x+","+C.y+" C"+(C.x+90)+","+C.y+" "+(p.x-110)+","+p.y+" "+p.x+","+p.y+'"/>'});
  SETORES.filter(s=>s.pai&&P[s.id]&&P[s.pai]).forEach(s=>e+='<path class="e" d="M'+P[s.pai].x+","+P[s.pai].y+"L"+P[s.id].x+","+P[s.id].y+'"/>');
  SETORES.forEach(s=>{const p=P[s.id];if(!p)return;const c=corDe(s),r=s.id==="pres"?32:s.pai?(s.pai==="pres"?25:21):29;
-  n+='<a class="gn" href="'+L("/setor/"+s.id)+'" data-n="'+esc(s.nome)+'"><circle cx="'+p.x.toFixed(1)+'" cy="'+p.y.toFixed(1)+'" r="'+r+'" fill="'+c+'"/><text x="'+p.x.toFixed(1)+'" y="'+p.y.toFixed(1)+'" fill="'+onC(c)+'" style="font-size:'+(s.sigla.length>4?9.5:11.5)+'px">'+esc(s.sigla)+"</text><title>"+esc(s.nome)+"</title></a>"});
- return'<svg class="graph" viewBox="10 30 830 680" role="group" aria-label="Mapa da estrutura da LADH. Cada círculo leva à página do setor."><g>'+e+'</g><circle cx="'+C.x+'" cy="'+C.y+'" r="56" fill="#fff" stroke="#fdb241" stroke-width="3"/><image href="'+IMG.logo+'" x="'+(C.x-50)+'" y="'+(C.y-50)+'" width="100" height="100" clip-path="circle(50px at 50px 50px)"/>'+n+'</svg><div id="gcap">Passe o mouse ou use o teclado sobre um setor para ver o nome completo.</div>'
+  n+='<a class="gn" href="'+L("/setor/"+s.id)+'" data-n="'+esc(s.nome)+'" data-id="'+s.id+'"><circle cx="'+p.x.toFixed(1)+'" cy="'+p.y.toFixed(1)+'" r="'+r+'" fill="'+c+'"/><text x="'+p.x.toFixed(1)+'" y="'+p.y.toFixed(1)+'" fill="'+onC(c)+'" style="font-size:'+(s.sigla.length>4?9.5:11.5)+'px">'+esc(s.sigla)+"</text><title>"+esc(s.nome)+"</title></a>"});
+ return'<div class="gwrap"><svg class="graph" viewBox="5 30 835 680" role="group" aria-label="Mapa da estrutura da LADH. Cada círculo leva à página do setor."><g>'+e+'</g><circle cx="'+C.x+'" cy="'+C.y+'" r="56" fill="#fff" stroke="#fdb241" stroke-width="3"/><image href="'+IMG.logo+'" x="'+(C.x-50)+'" y="'+(C.y-50)+'" width="100" height="100" clip-path="circle(50px at 50px 50px)"/>'+n+'</svg><div id="gtip" role="tooltip" hidden></div></div><div id="gcap">Passe o mouse ou use o teclado sobre um setor para ver o que ele faz e quem é a chefia imediata.</div>'
 }
 
 /* documentos */
@@ -455,7 +538,7 @@ function vSetor(id){
  if(ex.includes("aquisicoes"))nav.push(["aquisicoes","Aquisições",REQUERIMENTOS.length]);
  if(ex.includes("patrimonio"))nav.push(["patrimonio","Patrimônio",PIT.length]);
  if(fl.length)nav.push(["vinculados","Setores vinculados",fl.length]);
- return'<div class="page" style="--sc:'+c+";--sc-ink:"+onC(c)+'"><section class="shead"><div class="wrap"><div><div class="crumbs"><a href="'+L("/")+'">Início</a> › <a href="'+L("/estrutura")+'">Estrutura</a>'+(pai?" › <a href=\""+L("/setor/"+pai.id)+'">'+esc(pai.sigla)+"</a>":"")+" › "+esc(s.sigla)+'</div><span class="sig">'+esc(s.sigla)+"</span><h1>"+esc(s.nome)+"</h1>"+(s.descricao?"<p>"+esc(s.descricao)+"</p>":"")+(s.email?'<p>Contato do setor: <a style="color:var(--gold)" href="mailto:'+esc(s.email)+'">'+esc(s.email)+"</a></p>":"")+'</div><div>'+badge(s)+'</div></div></section><div class="snav"><div class="wrap">'+nav.map(n=>'<button class="chip" data-sc="'+n[0]+'" aria-pressed="false">'+n[1]+" <small>"+n[2]+"</small></button>").join("")+"</div></div>"+
+ return'<div class="page" style="--sc:'+c+";--sc-ink:"+onC(c)+'"><section class="shead"><div class="wrap"><div><div class="crumbs"><a href="'+L("/")+'">Início</a> › <a href="'+L("/estrutura")+'">Estrutura</a>'+(pai?" › <a href=\""+L("/setor/"+pai.id)+'">'+esc(pai.sigla)+"</a>":"")+" › "+esc(s.sigla)+'</div><span class="sig">'+esc(s.sigla)+"</span><h1>"+esc(s.nome)+"</h1>"+((s.resumo||s.descricao)?"<p>"+esc(s.resumo||s.descricao)+"</p>":"")+(s.necessidade?'<p class="shn"><b>Por que existe:</b> '+esc(s.necessidade)+"</p>":"")+(()=>{const c=chefiaDe(s);return c.unid?'<p class="shn"><b>Chefia imediata:</b> '+(s.chefia?'<a style="color:var(--gold)" href="'+L("/setor/"+s.chefia)+'">'+esc(c.unid)+"</a>":esc(c.unid))+(c.pessoa?" · "+esc(c.pessoa):"")+"</p>":""})()+(s.email?'<p>Contato do setor: <a style="color:var(--gold)" href="mailto:'+esc(s.email)+'">'+esc(s.email)+"</a></p>":"")+'</div><div>'+badge(s)+'</div></div></section><div class="snav"><div class="wrap">'+nav.map(n=>'<button class="chip" data-sc="'+n[0]+'" aria-pressed="false">'+n[1]+" <small>"+n[2]+"</small></button>").join("")+"</div></div>"+
  '<section class="blk" id="equipe"><div class="wrap"><div class="sech"><h2>Equipe</h2></div><p class="sub">Quem faz parte'+(ids.length>1?" deste setor e dos setores vinculados":" deste setor")+", com o contato institucional.</p>"+secEquipe(ids)+"</div></section>"+
  '<section class="blk alt" id="atividades"><div class="wrap"><h2>Atividades e eventos</h2><p class="sub">O que o setor está fazendo e o que vem por aí.</p>'+secAtv(ids)+"</div></section>"+
  '<section class="blk" id="documentos"><div class="wrap"><h2>Documentos</h2><p class="sub">Portarias, atos e demais documentos do setor'+(ids.length>1?" e dos vinculados":"")+".</p>"+secDocs(ids,s.tipos,ids.length>1)+"</div></section>"+
@@ -538,8 +621,16 @@ document.addEventListener("keydown",e=>{
  if((e.key==="/"&&!digitando)||(e.ctrlKey&&e.key.toLowerCase()==="k")){e.preventDefault();if(!$("#pal").open)abrirPal()}
  if(e.key==="Escape")$("#mega").hidden=true;
 });
-document.addEventListener("mouseover",e=>{const g=e.target.closest(".gn");if(g&&$("#gcap"))$("#gcap").textContent=g.dataset.n});
-document.addEventListener("focusin",e=>{const g=e.target.closest&&e.target.closest(".gn");if(g&&$("#gcap"))$("#gcap").textContent=g.dataset.n});
+function mostraDica(g){const tip=$("#gtip"),w=g&&g.closest(".gwrap");if(!tip||!w)return;const s=byId[g.dataset.id];if(!s)return;
+ tip.innerHTML=dica(s);tip.hidden=false;if($("#gcap"))$("#gcap").textContent=s.nome;
+ const wr=w.getBoundingClientRect(),cr=g.querySelector("circle").getBoundingClientRect(),tw=tip.offsetWidth,th=tip.offsetHeight,cx=cr.left+cr.width/2-wr.left,cy=cr.top+cr.height/2-wr.top;
+ let x=cx>wr.width/2?cx-cr.width/2-tw-14:cx+cr.width/2+14;x=Math.max(6,Math.min(x,wr.width-tw-6));
+ let y=Math.max(6,Math.min(cy-th/2,wr.height-th-6));tip.style.left=x+"px";tip.style.top=y+"px"}
+function escondeDica(){const t=$("#gtip");if(t)t.hidden=true}
+document.addEventListener("mouseover",e=>{const g=e.target.closest&&e.target.closest(".gn");if(g)mostraDica(g);else if(!e.target.closest||!e.target.closest("#gtip"))escondeDica()});
+document.addEventListener("focusin",e=>{const g=e.target.closest&&e.target.closest(".gn");if(g)mostraDica(g)});
+document.addEventListener("focusout",e=>{if(e.target.closest&&e.target.closest(".gn"))escondeDica()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")escondeDica()});
 $("#dclose").onclick=()=>$("#dlg").close();
 $("#tema").onclick=()=>{const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=dark?"light":"dark"};
 /* menu de setores */
