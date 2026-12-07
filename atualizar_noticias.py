@@ -8,19 +8,29 @@ from email.utils import parsedate_to_datetime
 
 # (nome do veículo, idioma, endereço do feed, filtrar por palavras-chave?)
 FEEDS = [
-    ("ONU News", "Português", "https://news.un.org/feed/subscribe/pt/news/topic/human-rights/feed/rss.xml", False),
-    ("UN News", "English", "https://news.un.org/feed/subscribe/en/news/topic/human-rights/feed/rss.xml", False),
-    ("The Guardian", "English", "https://www.theguardian.com/law/human-rights/rss", False),
+    ("ONU News", "Português", "https://news.un.org/feed/subscribe/pt/news/topic/human-rights/feed/rss.xml", True),
+    ("UN News", "English", "https://news.un.org/feed/subscribe/en/news/topic/human-rights/feed/rss.xml", True),
+    ("The Guardian", "English", "https://www.theguardian.com/law/human-rights/rss", True),
     ("Al Jazeera", "English", "https://www.aljazeera.com/xml/rss/all.xml", True),
     ("BBC News", "English", "https://feeds.bbci.co.uk/news/world/rss.xml", True),
     ("DW Brasil", "Português", "https://rss.dw.com/rdf/rss-br-all", True),
     ("Agência Brasil", "Português", "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml", True),
+    ("Conjur", "Português", "https://www.conjur.com.br/rss.xml", True),
 ]
-PALAVRAS = ["direitos humanos", "human rights", "racismo", "racism", "tortura", "torture", "refugiad", "refugee",
-            "discriminacao", "discrimination", "trabalho escravo", "slavery", "indigena", "indigenous",
+# Só entra notícia que tenha pelo menos uma destas palavras (sem acento, minúsculas).
+PALAVRAS = ["direitos humanos", "human rights", "direitos fundamentais", "fundamental rights", "constituicao", "constitution",
+            "constitucional", "stf", "supremo tribunal", "supreme court", "tribunal", "justica", "justice", "defensoria",
+            "ministerio publico", "cidadania", "democracia", "racismo", "racism", "tortura", "torture", "refugiad", "refugee",
+            "discriminacao", "discrimination", "trabalho escravo", "slavery", "indigena", "indigenous", "quilombola",
             "genocid", "liberdade de expressao", "freedom of expression", "liberdade de imprensa", "press freedom",
             "migrante", "migrant", "crimes de guerra", "war crime", "humanitari", "violencia contra a mulher",
-            "feminicid", "femicid", "lgbt", "violencia policial", "police violence", "desigualdade", "asylum", "asilo"]
+            "feminicid", "femicid", "lgbt", "violencia policial", "police violence", "asylum", "asilo",
+            "sistema prisional", "encarceramento", "prison", "direitos das mulheres", "women's rights", "direito do trabalho"]
+# Notícia com qualquer uma destas palavras é descartada, mesmo que tenha palavra acima (esporte e entretenimento).
+BLOQUEIO = ["futebol", "football", "soccer", "brasileirao", "campeonato", "libertadores", "copa do mundo", "world cup",
+            "rodada", "gol ", "goleada", "tecnico do", "flamengo", "corinthians", "palmeiras", "vasco", "fluminense", "botafogo",
+            "formula 1", "nba", "olimpiada", "olympic", "tenis", "tennis", "celebridade", "celebrity", "novela", "reality show",
+            "big brother", "horoscopo", "premier league", "champions league", "transfer window", "mercado da bola"]
 POR_FONTE = 6
 TOTAL = 24
 
@@ -86,6 +96,7 @@ def main():
         except Exception as e:
             print("FALHOU:", nome, "-", e)
             continue
+        itens = [i for i in itens if not any(b in norm(i["titulo"] + " " + i["resumo"]) for b in BLOQUEIO)]
         if filtrar:
             itens = [i for i in itens if any(p in norm(i["titulo"] + " " + i["resumo"]) for p in PALAVRAS)]
         itens.sort(key=lambda i: i["quando"], reverse=True)
