@@ -1,5 +1,37 @@
 [
  {
+  "titulo": "New Yorkers march to honour immigrant chef killed in subway attack",
+  "fonte": "BBC News",
+  "idioma": "English",
+  "data": "2026-12-07",
+  "resumo": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+  "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "titulo": "Direito e Justiça do Trabalho: desafios, renovação e compromisso institucional",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-07",
+  "resumo": "*Artigo publicado no Anuário da Justiça do Trabalho 2026, lançado na última semana. A edição está à venda na Livraria ConJur. O mundo do trabalho atravessa profundas transformações. O desenvolvimento tecnológico, as…",
+  "link": "https://conjur.com.br/2026-dez-07/douglas-alencar-rodrigues-desafio-renovacao-e-compromisso-da-justica-do-trabalho/"
+ },
+ {
+  "titulo": "HRW accuses UAE of training Colombian fighters in Sudan: What we know",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-07",
+  "resumo": "Human Rights Watch Emirates in RSF crimes in Sudan war; Abu Dhabi has long denied involvement in the conflict.",
+  "link": "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know?traffic_source=rss"
+ },
+ {
+  "titulo": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+  "fonte": "BBC News",
+  "idioma": "English",
+  "data": "2026-12-07",
+  "resumo": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
+  "link": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss"
+ },
+ {
   "titulo": "Malaysia sends migrants back to war-torn Myanmar",
   "fonte": "Al Jazeera",
   "idioma": "English",
@@ -16,20 +48,44 @@
   "link": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss"
  },
  {
-  "titulo": "Britain’s seas and fishing communities can thrive together | Letters",
-  "fonte": "The Guardian",
-  "idioma": "English",
+  "titulo": "Prisão preventiva em outro processo não impede progressão de regime",
+  "fonte": "Conjur",
+  "idioma": "Português",
   "data": "2026-12-06",
-  "resumo": "The government must consult fishers to address the social and ecological challenges of marine protection, say Alistair Carmichael MP and Melanie Onn MP , while Chris Williams says they face labour exploitation George…",
-  "link": "https://www.theguardian.com/business/2026/dec/06/britains-seas-and-fishing-communities-can-thrive-together"
+  "resumo": "A existência de uma prisão preventiva não obsta a progressão de regime do apenado em um processo alheio àquele, isto porque, constitucionalmente, a presunção de inocência atua a favor do réu. Além disso, a cautelar tem…",
+  "link": "https://conjur.com.br/2026-dez-06/prisao-preventiva-em-outro-processo-nao-impede-progressao-de-regime/"
  },
  {
-  "titulo": "New Yorkers march to honour immigrant chef killed in subway attack",
-  "fonte": "BBC News",
-  "idioma": "English",
+  "titulo": "Justiça comum deve julgar ato disciplinar de servidor celetista em matéria administrativa",
+  "fonte": "Conjur",
+  "idioma": "Português",
   "data": "2026-12-06",
-  "resumo": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-  "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+  "resumo": "Cabe à Justiça comum julgar ações que questionam a legalidade de processos administrativos disciplinares, mesmo quando os empregados públicos são contratados pelo regime da Consolidação das Leis do Trabalho (CLT)…",
+  "link": "https://conjur.com.br/2026-dez-06/justica-comum-deve-julgar-ato-disciplinar-de-servidor-celetista-em-materia-administrativa/"
+ },
+ {
+  "titulo": "STF forma maioria a favor da Lei da Dosimetria",
+  "fonte": "Agência Brasil",
+  "idioma": "Português",
+  "data": "2026-12-06",
+  "resumo": "O Supremo Tribunal Federal (STF) formou maioria, neste domingo (6), a favor da Lei da Dosimetria . A norma deve beneficiar os condenados pela trama golpista ligada aos atos de 8 de janeiro de 2023 , incluindo o…",
+  "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-favor-da-lei-da-dosimetria"
+ },
+ {
+  "titulo": "Erro em regras de reconhecimento fotográfico invalida condenação",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-06",
+  "resumo": "As regras do artigo 226 do Código de Processo Penal (CPP) são de observância obrigatória, sob pena de invalidade da prova, segundo o Tema 1.258 do Superior Tribunal de Justiça. O dispositivo reforça que o reconhecimento…",
+  "link": "https://conjur.com.br/2026-dez-06/falha-em-regras-de-reconhecimento-fotografico-invalida-condenacao/"
+ },
+ {
+  "titulo": "STF tem maioria a favor de lei que pode reduzir pena de Bolsonaro",
+  "fonte": "DW Brasil",
+  "idioma": "Português",
+  "data": "2026-12-06",
+  "resumo": "Norma contestada por partidos pode beneficiar centenas de condenados pelos ataques de 8 de janeiro, com impacto no cálculo das sanções e na passagem para regimes menos rigorosos.",
+  "link": "https://www.dw.com/pt-br/stf-tem-maioria-a-favor-de-lei-que-pode-reduzir-pena-de-bolsonaro/a-80127433?maca=bra-rss-br-all-1030-rdf"
  },
  {
   "titulo": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
@@ -40,12 +96,20 @@
   "link": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling"
  },
  {
-  "titulo": "O Brasileirão perdeu a graça?",
+  "titulo": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+  "fonte": "BBC News",
+  "idioma": "English",
+  "data": "2026-12-05",
+  "resumo": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+  "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "titulo": "Os principais desafios do quarto mandato de Lula",
   "fonte": "DW Brasil",
   "idioma": "Português",
-  "data": "2026-12-05",
-  "resumo": "Hegemonia de Flamengo e Palmeiras aproxima Brasileirão da realidade das ligas europeias, dominadas por poucas equipes. Profissionalização de clubes e desigualdade financeira ajudam a explicar perda da imprevisibilidade.",
-  "link": "https://www.dw.com/pt-br/o-brasileirão-perdeu-a-graça/a-80132076?maca=bra-rss-br-all-1030-rdf"
+  "data": "2026-12-04",
+  "resumo": "Presidente toma posse em janeiro tendo que lidar com novos e velhos problemas, entre eles garantir uma base com um Congresso que pendeu mais à direita, negociar com Trump e a crise do STF, além de preparar sucessor.",
+  "link": "https://www.dw.com/pt-br/os-principais-desafios-do-quarto-mandato-de-lula/a-80093290?maca=bra-rss-br-all-1030-rdf"
  },
  {
   "titulo": "Na ONU, Comitê contra a Tortura recomenda a Angola aperfeiçoamento legislativo",
@@ -72,52 +136,28 @@
   "link": "https://news.un.org/feed/view/pt/story/2026/12/1855069"
  },
  {
-  "titulo": "Nas redes sociais, portuguesa combate os preconceitos sobre a deficiência",
-  "fonte": "ONU News",
-  "idioma": "Português",
-  "data": "2026-12-03",
-  "resumo": "Inflamação na medula mudou a vida de Catarina Oliveira, que passou a deslocar-se em cadeira de rodas. No Dia Internacional das Pessoas com Deficiência, ativista alerta para o capacitismo e distância entre os direitos…",
-  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855057"
- },
- {
-  "titulo": "Dia Internacional das Pessoas com Deficiência marca 20º aniversário da Convenção",
-  "fonte": "ONU News",
-  "idioma": "Português",
-  "data": "2026-12-03",
-  "resumo": "Cerca de 1,3 bilhão vivem com alguma forma de deficiência; embora 90% disponham de legislações sobre o tema, progressos são desiguais; em mensagem secretário-geral da ONU pede inclusão e oportunidades para as pessoas…",
-  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855063"
- },
- {
-  "titulo": "‘Here I work like a slave’: football star’s letter to Brazilian president from Russian penal colony",
-  "fonte": "The Guardian",
+  "titulo": "New plan centres persons with disabilities at heart of aid response",
+  "fonte": "UN News",
   "idioma": "English",
   "data": "2026-12-03",
-  "resumo": "Letícia Villar, who says she trains in the prison bathroom, is the subject of an international tug of war after drug conviction Once the world’s third-best female beach football player, the Brazilian star Letícia Villar…",
-  "link": "https://www.theguardian.com/world/2026/dec/03/football-star-letter-brazilian-president-russian-prison-leticia-villar"
+  "resumo": "Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten…",
+  "link": "https://news.un.org/feed/view/en/story/2026/12/1168921"
  },
  {
-  "titulo": "Young people across Europe have been let down – I am offering to put their demands to those in power | Alain Berset",
+  "titulo": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+  "fonte": "UN News",
+  "idioma": "English",
+  "data": "2026-12-01",
+  "resumo": "UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other…",
+  "link": "https://news.un.org/feed/view/en/story/2026/12/1168906"
+ },
+ {
+  "titulo": "UN group accuses Israel of crimes against humanity in Lebanon",
   "fonte": "The Guardian",
   "idioma": "English",
-  "data": "2026-12-03",
-  "resumo": "From Paris to Berlin to Madrid, the political extremes are feeding on the discontent of under-25s. People like me have to start listening Alain Berset is secretary general of the Council of Europe Europeans aged under…",
-  "link": "https://www.theguardian.com/commentisfree/2026/dec/03/young-people-across-europe-have-been-let-down-i-am-offering-to-put-their-demands-to-those-in-power"
- },
- {
-  "titulo": "Iran’s leaders vow to break US naval blockade as government braces for protests",
-  "fonte": "The Guardian",
-  "idioma": "English",
-  "data": "2026-12-02",
-  "resumo": "Regime nervous about unrest at anniversary of January’s fatal protests amid strait of Hormuz stalemate Iran’s leaders have vowed to break the US naval blockade in the strait of Hormuz as the government braces itself for…",
-  "link": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests"
- },
- {
-  "titulo": "Escravidão moderna afeta 50 milhões de pessoas no mundo",
-  "fonte": "ONU News",
-  "idioma": "Português",
-  "data": "2026-12-02",
-  "resumo": "No Dia Internacional para a Abolição da Escravidão, mundo marca centenário de convenção sobre o tema; quase um em cada oito trabalhadores forçados são crianças, mais da metade delas são vítimas de exploração sexual…",
-  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855052"
+  "data": "2026-12-01",
+  "resumo": "Human rights body cites forcible transfer and intentional killing of civilians, as it also accuses Hezbollah of war crimes The UN human rights body has said that it has “reasonable grounds” to believe Israel has…",
+  "link": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights"
  },
  {
   "titulo": "Garimpo de ouro leva tráfico humano à Amazônia, alerta ONU",
@@ -128,43 +168,27 @@
   "link": "https://www.dw.com/pt-br/garimpo-de-ouro-leva-tráfico-humano-à-amazônia-alerta-onu/a-80097784?maca=bra-rss-br-all-1030-rdf"
  },
  {
+  "titulo": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
+  "fonte": "UN News",
+  "idioma": "English",
+  "data": "2026-11-30",
+  "resumo": "UN human rights chief Volker Türk on Monday said he is appalled that Myanmar’s military rulers are continuing their campaign of violence, including dozens of deadly airstrikes, despite a ruling by the UN’s top court…",
+  "link": "https://news.un.org/feed/view/en/story/2026/11/1168905"
+ },
+ {
+  "titulo": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+  "fonte": "UN News",
+  "idioma": "English",
+  "data": "2026-11-30",
+  "resumo": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Monday.",
+  "link": "https://news.un.org/feed/view/en/story/2026/11/1168897"
+ },
+ {
   "titulo": "Ex-coronel é preso por massacre de indígenas na Guatemala nos anos 1980",
   "fonte": "DW Brasil",
   "idioma": "Português",
   "data": "2026-11-29",
   "resumo": "Militar reformado foi detido por envolvimento na morte de cerca de 400 indígenas guatemaltecos em 1982, durante a longa guerra civil do país.",
   "link": "https://www.dw.com/pt-br/ex-coronel-é-preso-por-massacre-de-indígenas-na-guatemala-nos-anos-1980/a-80091411?maca=bra-rss-br-all-1030-rdf"
- },
- {
-  "titulo": "Na ONU, Angola reafirma compromisso com reconciliação nacional e direitos humanos",
-  "fonte": "ONU News",
-  "idioma": "Português",
-  "data": "2026-11-27",
-  "resumo": "Comitê contra a Tortura da ONU revela preocupação com relatos de uso excessivo e letal da força policial durante manifestações; delegação angolana revela criação de mecanismos de memória para honrar vítimas dos antigos…",
-  "link": "https://news.un.org/feed/view/pt/story/2026/11/1855027"
- },
- {
-  "titulo": "Na Amazônia, Leão 14 condena \"exploração irresponsável\" da floresta",
-  "fonte": "DW Brasil",
-  "idioma": "Português",
-  "data": "2026-11-15",
-  "resumo": "Pontífice citou produção de ouro e petróleo e pediu esclarecimento de assassinatos de lideranças indígenas. Viagem do chefe do Vaticano ao país adotivo causa alvoroço.",
-  "link": "https://www.dw.com/pt-br/na-amazônia-leão-14-condena-exploração-irresponsável-da-floresta/a-79953690?maca=bra-rss-br-all-1030-rdf"
- },
- {
-  "titulo": "Alemanha vai investir 15 milhões de euros na proteção e preservação de terras indígenas no Brasil",
-  "fonte": "DW Brasil",
-  "idioma": "Português",
-  "data": "2026-11-10",
-  "resumo": "Repasse prometido na COP30 foi oficializado durante a COP31 em Antália, na Turquia. Fundo gerido por entidades indígenas vai decidir como aplicar recursos.",
-  "link": "https://www.dw.com/pt-br/alemanha-vai-investir-15-milhões-de-euros-na-proteção-e-preservação-de-terras-indígenas-no-brasil/a-79910794?maca=bra-rss-br-all-1030-rdf"
- },
- {
-  "titulo": "\"Veneno na água\": cresce ameaça a indígenas após reeleição de Lula",
-  "fonte": "DW Brasil",
-  "idioma": "Português",
-  "data": "2026-10-31",
-  "resumo": "Comunidade Guarani e Kaiowá tem sido alvo de violência política devido à vitória eleitoral do PT. Além de suposto envenenamento, ruralistas estão tentando atropelar indígenas, diz liderança local.",
-  "link": "https://www.dw.com/pt-br/veneno-na-água-cresce-ameaça-a-indígenas-após-reeleição-de-lula/a-79815753?maca=bra-rss-br-all-1030-rdf"
  }
 ]
