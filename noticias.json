@@ -1,5 +1,29 @@
 [
  {
+  "titulo": "California sentences Park Fire arsonist to 34 years to life in prison",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-08",
+  "resumo": "Judge hands down one of the harshest sentences in a state wildfire arson case under three-strikes law.",
+  "link": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss"
+ },
+ {
+  "titulo": "New York subway teens face murder over Chinese immigrant death",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-08",
+  "resumo": "New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’.",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss"
+ },
+ {
+  "titulo": "TJ-SC vê discriminação indireta em regra que atrasou promoção de militar grávida",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-08",
+  "resumo": "A 4ª Câmara de Direito Público do Tribunal de Justiça de Santa Catarina reconheceu o direito de uma militar estadual ao ressarcimento por preterição após seu afastamento do Curso de Formação de Sargentos em razão de sua…",
+  "link": "https://conjur.com.br/2026-dez-07/afastamento-por-gravidez-nao-pode-prejudicar-carreira-militar-da-mulher/"
+ },
+ {
   "titulo": "Agronegócio na reforma sobre o consumo pelo prisma da equidade fiscal",
   "fonte": "Conjur",
   "idioma": "Português",
@@ -48,7 +72,7 @@
   "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/negros-sao-maioria-no-servico-publico-mas-ainda-ganham-menos"
  },
  {
-  "titulo": "Ligação com grupo criminoso armado justifica cassação em RCED, decide TSE",
+  "titulo": "Ligação com grupo criminoso armado justifica cassação em recurso, decide TSE",
   "fonte": "Conjur",
   "idioma": "Português",
   "data": "2026-12-07",
@@ -64,28 +88,12 @@
   "link": "https://conjur.com.br/2026-dez-07/arrecadacao-de-irrf-pelos-entes-municipais-o-que-diz-a-constituicao/"
  },
  {
-  "titulo": "STJ sedia lançamento da nova edição do Anuário da Justiça Federal",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-07",
-  "resumo": "O Superior Tribunal de Justiça vai sediar o evento de lançamento da nova edição do Anuário da Justiça Federal, publicação da revista eletrônica Consultor Jurídico. A cerimônia ocorrerá nesta quinta-feira (10/12), às…",
-  "link": "https://conjur.com.br/2026-dez-07/stj-sedia-lancamento-da-nova-edicao-do-anuario-da-justica-federal/"
- },
- {
   "titulo": "What we know about New York subway killing of chef Liang Jie Cai",
   "fonte": "BBC News",
   "idioma": "English",
   "data": "2026-12-07",
   "resumo": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
   "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
- },
- {
-  "titulo": "Murderer swaps places with daughter to escape Belgian prison",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-07",
-  "resumo": "The 44-year-old Jessica Lancini walked out of the prison after swapping clothes with her 15-year-old daughter.",
-  "link": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss"
  },
  {
   "titulo": "Belgian murderer swaps clothes with daughter to escape prison",
@@ -182,13 +190,5 @@
   "data": "2026-11-30",
   "resumo": "Quatro a cada dez trabalhadores do setor são potenciais vítimas. Comunidades indígenas também estão vulneráveis ao aliciamento para atividade ilegal nos seus territórios.",
   "link": "https://www.dw.com/pt-br/garimpo-de-ouro-leva-tráfico-humano-à-amazônia-alerta-onu/a-80097784?maca=bra-rss-br-all-1030-rdf"
- },
- {
-  "titulo": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
-  "fonte": "UN News",
-  "idioma": "English",
-  "data": "2026-11-30",
-  "resumo": "UN human rights chief Volker Türk on Monday said he is appalled that Myanmar’s military rulers are continuing their campaign of violence, including dozens of deadly airstrikes, despite a ruling by the UN’s top court…",
-  "link": "https://news.un.org/feed/view/en/story/2026/11/1168905"
  }
 ]
