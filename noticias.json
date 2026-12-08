@@ -1,43 +1,83 @@
 [
  {
+  "titulo": "US government accuses executive of diverting Nvidia AI chips to China",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-08",
+  "resumo": "Department of Justice accuses several businessmen of seeking to circumvent US export controls to send chips to China.",
+  "link": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss"
+ },
+ {
+  "titulo": "Convicted murderer escapes Belgian prison dressed as her daughter",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-08",
+  "resumo": "A manhunt is underway in Belgium for a convicted murderer who escaped prison after swapping places with her daughter.",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/convicted-murderer-escapes-belgian-prison-dressed-as-her-daughter?traffic_source=rss"
+ },
+ {
+  "titulo": "STJ ajusta critérios temporais para fixação de indenizações por desapropriação",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-08",
+  "resumo": "​A 1ª Seção do Superior Tribunal de Justiça ajustou as teses que estabelecem os critérios para determinar a data de referência do valor de indenizações por desapropriação de imóveis. A posição foi fixada no julgamento…",
+  "link": "https://conjur.com.br/2026-dez-08/stj-ajusta-criterios-de-tese-sobre-preco-em-expropriacao-de-terras/"
+ },
+ {
+  "titulo": "Ultradireita chega ao poder num estado alemão pela 1ª vez desde 1945",
+  "fonte": "DW Brasil",
+  "idioma": "Português",
+  "data": "2026-12-08",
+  "resumo": "Ulrich Siegmund, da AfD, consegue votos para governar estado da Saxônia-Anhalt. Partido de ultradireita fala em \"dia histórico\" e chanceler Friedrich Merz tenta acalmar situação falando que democracia alemã é \"forte\".",
+  "link": "https://www.dw.com/pt-br/ultradireita-chega-ao-poder-num-estado-alemão-pela-1ª-vez-desde-1945/a-80169853?maca=bra-rss-br-all-1030-rdf"
+ },
+ {
+  "titulo": "Prisão preventiva ‘automática’ (?) após a PEC da Segurança Pública",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-08",
+  "resumo": "O Congresso promulgou, no último dia 3 de dezembro, a Emenda Constitucional nº 142, originada da PEC 18/2025, conhecida como PEC da Segurança Pública. Entre as inúmeras matérias tratadas, encontra-se a autorização para…",
+  "link": "https://conjur.com.br/2026-dez-08/prisao-preventiva-automatica-apos-a-pec-da-seguranca-publica/"
+ },
+ {
+  "titulo": "ADPF é cabível em pedido de segundo turno no Rio, defende Gilmar",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-08",
+  "resumo": "O ministro Gilmar Mendes, decano do Supremo Tribunal Federal, votou para que o plenário da corte analise a arguição de descumprimento de preceito fundamental ajuizada pelo Partido Social Democrático (PSD) que pede a…",
+  "link": "https://conjur.com.br/2026-dez-08/gilmar-diverge-de-zanin-e-vota-para-que-stf-analise-pedido-de-2o-turno-no-rj/"
+ },
+ {
+  "titulo": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-08",
+  "resumo": "Democratic lawmaker Jerry Nadler made the remarks in an exit interview as he prepares to leave the US Congress.",
+  "link": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss"
+ },
+ {
+  "titulo": "AGU vê litigância abusiva em mais de 3 mil processos previdenciários",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-08",
+  "resumo": "A Advocacia-Geral da União informou ter identificado mais de 3 mil indícios de irregularidades em processos previdenciários que tramitam na Justiça Federal. O dado consta de relatório do Centro de Inteligência contra a…",
+  "link": "https://conjur.com.br/2026-dez-08/agu-ve-litigancia-abusiva-em-mais-de-3-mil-processos-previdenciarios/"
+ },
+ {
+  "titulo": "STJ autoriza ação que pede registro de gênero não binário em cartórios de GO",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-08",
+  "resumo": "É possível processar o corregedor-geral de Justiça do estado com o objetivo de obrigá-lo a editar ato normativo que orienta os cartórios a averbar a identidade de gênero não binária. A conclusão, por maioria de votos, é…",
+  "link": "https://conjur.com.br/2026-dez-08/stj-autoriza-acao-que-pede-registro-de-genero-nao-binario-em-cartorios-de-go/"
+ },
+ {
   "titulo": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
   "fonte": "BBC News",
   "idioma": "English",
   "data": "2026-12-08",
   "resumo": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
   "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss"
- },
- {
-  "titulo": "Comissão pode votar parecer que reduz maioridade penal nesta terça",
-  "fonte": "Agência Brasil",
-  "idioma": "Português",
-  "data": "2026-12-08",
-  "resumo": "A comissão especial da Câmara dos Deputados que analisa a proposta de emenda à Constituição (PEC) 32/15 – que reduz a maioridade penal para 16 anos, se reúne na manhã desta terça-feira (8) para discutir e votar o…",
-  "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-pode-votar-parecer-que-reduz-maioridade-penal-nesta-terca"
- },
- {
-  "titulo": "Se Ministério Público usou recurso incabível, defesa pode usar o mesmo, decide TSE",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-08",
-  "resumo": "O princípio da isonomia impede que partes em situação processual idêntica recebam tratamentos jurídicos distintos, inclusive quando se trata do uso de recurso incabível em ação penal eleitoral. Com esse entendimento, o…",
-  "link": "https://conjur.com.br/2026-dez-08/se-o-mp-usou-recurso-incabivel-tre-deve-admiti-lo-para-a-defesa/"
- },
- {
-  "titulo": "Contribuição após morte do segurado não afasta pensão ao dependente",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-08",
-  "resumo": "A 2ª Turma do Tribunal Regional Federal da 1ª Região manteve a concessão de pensão por morte ao filho menor de um trabalhador, embora parte das contribuições previdenciárias só tenha sido recolhida pelo empregador…",
-  "link": "https://conjur.com.br/2026-dez-08/contribuicao-apos-morte-do-segurado-nao-afasta-pensao-ao-dependente/"
- },
- {
-  "titulo": "As inconstitucionalidades da Súmula 252 do Carf",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-08",
-  "resumo": "Uma empresa do grupo recebe hoje. Outra precisa pagar fornecedores amanhã. Com uma tesouraria centralizada, o grupo consegue administrar esses desencontros sem manter recursos ociosos em cada sociedade ou recorrer ao…",
-  "link": "https://conjur.com.br/2026-dez-08/as-inconstitucionalidades-da-sumula-252-do-carf/"
  },
  {
   "titulo": "Kenya court declares $2.5bn US health deal unconstitutional",
@@ -48,28 +88,12 @@
   "link": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss"
  },
  {
-  "titulo": "California sentences Park Fire arsonist to 34 years to life in prison",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-08",
-  "resumo": "Judge hands down one of the harshest sentences in a state wildfire arson case under three-strikes law.",
-  "link": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss"
- },
- {
   "titulo": "Indigenous deaths in custody jump to record level in Australia",
   "fonte": "BBC News",
   "idioma": "English",
   "data": "2026-12-08",
   "resumo": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
   "link": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss"
- },
- {
-  "titulo": "Big techs concentram poder e ameaçam democracia, diz relatório",
-  "fonte": "Agência Brasil",
-  "idioma": "Português",
-  "data": "2026-12-07",
-  "resumo": "A concentração de poder das grandes empresas de tecnologia, as chamadas big techs, é uma ameaça à democracia, à autonomia digital dos Estados e à autodeterminação digital dos indivíduos. Esse fenômeno se manifesta na…",
-  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/big-techs-concentram-poder-e-ameacam-democracia-diz-relatorio"
  },
  {
   "titulo": "What we know about New York subway killing of chef Liang Jie Cai",
@@ -86,22 +110,6 @@
   "data": "2026-12-07",
   "resumo": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
   "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
- },
- {
-  "titulo": "Chuvas transformam acampamentos de Gaza em áreas de desastre",
-  "fonte": "DW Brasil",
-  "idioma": "Português",
-  "data": "2026-12-07",
-  "resumo": "Mais de 100 mil tendas foram inundadas ou danificadas, afetando mais de 220 mil pessoas em meio à crise humanitária no território palestino sob cerco de Israel.",
-  "link": "https://www.dw.com/pt-br/chuvas-transformam-acampamentos-de-gaza-em-áreas-de-desastre/a-80160691?maca=bra-rss-br-all-1030-rdf"
- },
- {
-  "titulo": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
-  "fonte": "UN News",
-  "idioma": "English",
-  "data": "2026-12-07",
-  "resumo": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators mandated by the UN Human Rights Council…",
-  "link": "https://news.un.org/feed/view/en/story/2026/12/1168945"
  },
  {
   "titulo": "STF tem maioria a favor de lei que pode reduzir pena de Bolsonaro",
@@ -136,22 +144,6 @@
   "link": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine"
  },
  {
-  "titulo": "New plan centres persons with disabilities at heart of aid response",
-  "fonte": "UN News",
-  "idioma": "English",
-  "data": "2026-12-03",
-  "resumo": "Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten…",
-  "link": "https://news.un.org/feed/view/en/story/2026/12/1168921"
- },
- {
-  "titulo": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
-  "fonte": "UN News",
-  "idioma": "English",
-  "data": "2026-12-01",
-  "resumo": "UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other…",
-  "link": "https://news.un.org/feed/view/en/story/2026/12/1168906"
- },
- {
   "titulo": "UN group accuses Israel of crimes against humanity in Lebanon",
   "fonte": "The Guardian",
   "idioma": "English",
@@ -168,27 +160,35 @@
   "link": "https://www.dw.com/pt-br/garimpo-de-ouro-leva-tráfico-humano-à-amazônia-alerta-onu/a-80097784?maca=bra-rss-br-all-1030-rdf"
  },
  {
-  "titulo": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
-  "fonte": "UN News",
-  "idioma": "English",
-  "data": "2026-11-30",
-  "resumo": "UN human rights chief Volker Türk on Monday said he is appalled that Myanmar’s military rulers are continuing their campaign of violence, including dozens of deadly airstrikes, despite a ruling by the UN’s top court…",
-  "link": "https://news.un.org/feed/view/en/story/2026/11/1168905"
- },
- {
-  "titulo": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
-  "fonte": "UN News",
-  "idioma": "English",
-  "data": "2026-11-30",
-  "resumo": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Monday.",
-  "link": "https://news.un.org/feed/view/en/story/2026/11/1168897"
- },
- {
   "titulo": "Ex-coronel é preso por massacre de indígenas na Guatemala nos anos 1980",
   "fonte": "DW Brasil",
   "idioma": "Português",
   "data": "2026-11-29",
   "resumo": "Militar reformado foi detido por envolvimento na morte de cerca de 400 indígenas guatemaltecos em 1982, durante a longa guerra civil do país.",
   "link": "https://www.dw.com/pt-br/ex-coronel-é-preso-por-massacre-de-indígenas-na-guatemala-nos-anos-1980/a-80091411?maca=bra-rss-br-all-1030-rdf"
+ },
+ {
+  "titulo": "‘Systematic assault’: paramedics blocked and attacked by Israeli settlers and soldiers in West Bank",
+  "fonte": "The Guardian",
+  "idioma": "English",
+  "data": "2026-11-27",
+  "resumo": "Human rights groups report increasing attacks on Palestinian healthcare workers Yousef Diriyeh and his son Hadi, both paramedics in the occupied West Bank, were lifting a wounded young woman into their ambulance when…",
+  "link": "https://www.theguardian.com/world/2026/nov/27/paramedics-blocked-attacked-by-settlers-west-bank"
+ },
+ {
+  "titulo": "Israel ‘officially sanctions’ torture of Palestinian prisoners to extract confessions, report concludes",
+  "fonte": "The Guardian",
+  "idioma": "English",
+  "data": "2026-11-26",
+  "resumo": "Public Committee Against Torture in Israel examined 42 complaints against Shin Bet interrogators over past decade Israel has institutionalised the use of torture to extract confessions from Palestinian prisoners…",
+  "link": "https://www.theguardian.com/world/2026/nov/26/israel-officially-sanctions-torture-palestinian-prisoners-confessions-report"
+ },
+ {
+  "titulo": "Malaysia to send thousands of migrants back to Myanmar as PM acknowledges junta’s ‘atrocities’",
+  "fonte": "The Guardian",
+  "idioma": "English",
+  "data": "2026-11-24",
+  "resumo": "Prime minister Anwar Ibrahim’s announcement comes days after the ICJ found Myanmar had committed genocide against the Rohingya minority Malaysia says it will send thousands of migrants and refugees back to Myanmar…",
+  "link": "https://www.theguardian.com/world/2026/nov/24/malaysia-to-send-thousands-of-migrants-back-to-myanmar"
  }
 ]
