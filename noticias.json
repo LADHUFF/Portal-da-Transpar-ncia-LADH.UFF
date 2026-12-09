@@ -1,43 +1,59 @@
 [
  {
-  "titulo": "Spanish commentator apologises after racist remarks allegation about Gukesh",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
+  "titulo": "Supremo da Espanha confirma absolvição de Daniel Alves",
+  "fonte": "DW Brasil",
+  "idioma": "Português",
   "data": "2026-12-09",
-  "resumo": "Chess.com’s Spanish commentator accused of racism after using an exaggerated Indian accent while making remarks.",
-  "link": "https://www.aljazeera.com/sports/2026/12/9/chesscom-spanish-commentator-racist-remark-gukesh-dommaraju-india-world-championship?traffic_source=rss"
+  "resumo": "Tribunal confirma revogação da condenação do ex-lateral da seleção brasileira por agressão sexual a quatro anos e meio de prisão.",
+  "link": "https://www.dw.com/pt-br/supremo-da-espanha-confirma-absolvição-de-daniel-alves/a-80180514?maca=bra-rss-br-all-1030-rdf"
  },
  {
-  "titulo": "South Korea’s governing party files motion to impeach chief justice",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-09",
-  "resumo": "Democratic Party has accused Supreme Court Chief Justice Jo Hee-de of constitutional violations.",
-  "link": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss"
- },
- {
-  "titulo": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-09",
-  "resumo": "Republicans have largely backed the requirements, while advocacy groups warn they could disenfranchise eligible voters.",
-  "link": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss"
- },
- {
-  "titulo": "TJ-SP valida demissão de professora de escola municipal por humilhar alunos",
+  "titulo": "Juiz multa mineradora por não sanar danos em exploração de lítio em MG",
   "fonte": "Conjur",
   "idioma": "Português",
   "data": "2026-12-09",
-  "resumo": "A 3ª Câmara de Direito Público do Tribunal de Justiça de São Paulo ratificou a decisão da 2ª Vara da Fazenda Pública de São Bernardo do Campo (SP), proferida pela juíza Ida Inês Del Cid, que validou o processo…",
-  "link": "https://conjur.com.br/2026-dez-08/tj-sp-valida-demissao-de-professora-de-escola-municipal-por-humilhar-alunos/"
+  "resumo": "A 1ª Vara Cível, Criminal e de Execuções Criminais da Comarca de Araçuaí (MG), no âmbito da ação civil pública movida pelo Ministério Público de Minas Gerais, acolheu apenas correções materiais no recurso da mineradora…",
+  "link": "https://conjur.com.br/2026-dez-09/juiz-multa-mineradora-por-nao-sanar-danos-de-exploracao-de-litio-em-mg/"
  },
  {
-  "titulo": "Prompt injection gera multa por ato atentatório à dignidade da Justiça",
+  "titulo": "They exposed alleged corruption, now two Nigerian journalists face prison",
+  "fonte": "BBC News",
+  "idioma": "English",
+  "data": "2026-12-09",
+  "resumo": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them.",
+  "link": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "titulo": "Ministro propõe mudar lei para colegiado julgar mortes por domínio de facções",
   "fonte": "Conjur",
   "idioma": "Português",
   "data": "2026-12-09",
-  "resumo": "A 18ª Turma do Tribunal Regional do Trabalho da 2ª Região (Grande São Paulo e litoral paulista) multou uma empresa de benefícios corporativos (segunda ré) por ato atentatório à dignidade da Justiça. A multa foi de 10%…",
-  "link": "https://conjur.com.br/2026-dez-08/prompt-injection-gera-multa-por-ato-atentatorio-a-dignidade-da-justica/"
+  "resumo": "O ministro Teodoro Silva Santos, do Superior Tribunal de Justiça, propõe uma alteração na Lei Antifacção (Lei 15.358/2026) para criar o tipo penal do homicídio instrumental — em que há demonstração concreta do emprego…",
+  "link": "https://conjur.com.br/2026-dez-09/ministro-do-stj-sugere-mudar-lei-sobre-homicidio-instrumental-de-faccoes/"
+ },
+ {
+  "titulo": "RSF warns 20-year low in journalist deaths hides growing global risks",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-09",
+  "resumo": "Press freedom NGO says decline highlights &#039;staggering&#039; number of journalists killed in Gaza in previous years.",
+  "link": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss"
+ },
+ {
+  "titulo": "Relevância, ano 1: o balanço que o STJ deixa por fazer",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-09",
+  "resumo": "O recesso forense começa em 20 de dezembro, e o Superior Tribunal de Justiça só volta a julgar em fevereiro [1]. Para o recurso especial, 2026 termina como o ano em que a relevância da questão de direito federal deixou…",
+  "link": "https://conjur.com.br/2026-dez-09/relevancia-ano-um-o-balanco-que-o-stj-deixa-por-fazer/"
+ },
+ {
+  "titulo": "Os desafios do devido processo tecnológico na Justiça do Trabalho",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-09",
+  "resumo": "O Tribunal de Contas da União concluiu, em outubro deste ano, uma auditoria que revela a dimensão da transformação tecnológica em curso na Justiça do Trabalho. O Galileu, ferramenta de inteligência artificial…",
+  "link": "https://conjur.com.br/2026-dez-09/os-desafios-do-devido-processo-tecnologico-na-justica-do-trabalho/"
  },
  {
   "titulo": "Entenda o que muda com a PEC que reduz a maioridade penal",
@@ -48,52 +64,12 @@
   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/entenda-o-que-muda-com-pec-que-reduz-maioridade-penal"
  },
  {
-  "titulo": "Alexandre vota pelo uso de dados fiscais sem aval judicial em apuração eleitoral",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-08",
-  "resumo": "A prova obtida por meio do compartilhamento de dados fiscais entre a Receita Federal e o Ministério Público Eleitoral, sem a necessidade de autorização judicial prévia, é lícita para a fiscalização do cumprimento dos…",
-  "link": "https://conjur.com.br/2026-dez-08/moraes-vota-pelo-uso-de-dados-fiscais-sem-aval-judicial-em-apuracao-eleitoral/"
- },
- {
-  "titulo": "Maioria das mulheres já sofreu assédio ou violência no trabalho",
-  "fonte": "Agência Brasil",
-  "idioma": "Português",
-  "data": "2026-12-08",
-  "resumo": "Mais da metade das brasileiras (55%) afirma já ter sofrido discriminação, constrangimento, violência ou assédio no trabalho pelo fato de ser mulher, e em metade dos casos (50%) o agressor não sofreu punição. Os dados…",
-  "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho"
- },
- {
   "titulo": "What we know about New York subway killing of chef Liang Jie Cai",
   "fonte": "BBC News",
   "idioma": "English",
   "data": "2026-12-08",
   "resumo": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
   "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
- },
- {
-  "titulo": "Comissão da Câmara aprova redução da maioridade penal para 16 anos",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-08",
-  "resumo": "A comissão especial da Câmara dos Deputados que analisa a proposta de emenda à Constituição sobre a redução da maioridade penal aprovou, nesta terça-feira (8/12), o parecer favorável à responsabilização criminal para…",
-  "link": "https://conjur.com.br/2026-dez-08/comissao-da-camara-aprova-reducao-da-maioridade-penal-para-16-anos/"
- },
- {
-  "titulo": "BRB: grande demais para quebrar",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-08",
-  "resumo": "Na sexta-feira do dia 27 de novembro, terminaria o contrato do Tribunal de Justiça da Bahia com o BRB para administrar depósitos judiciais, mas o ministro Luiz Fux decidiu prorrogá-lo pela segunda vez, por mais 15 dias…",
-  "link": "https://conjur.com.br/2026-dez-08/brb-grande-demais-para-quebrar/"
- },
- {
-  "titulo": "Antonio José Campos Moreira é indicado para mais dois anos como PGJ do Rio",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-08",
-  "resumo": "O procurador-geral de Justiça do Rio de Janeiro, Antonio José Campos Moreira, foi indicado para ser reconduzido ao cargo em votação promovida nesta segunda-feira (7/12). Ele recebeu 790 votos, o equivalente a 90,49% dos…",
-  "link": "https://conjur.com.br/2026-dez-08/antonio-campos-moreira-e-reeleito-procurador-geral-de-justica-do-rio/"
  },
  {
   "titulo": "Ultradireita chega ao poder num estado alemão pela 1ª vez desde 1945",
@@ -160,14 +136,6 @@
   "link": "https://www.dw.com/pt-br/os-principais-desafios-do-quarto-mandato-de-lula/a-80093290?maca=bra-rss-br-all-1030-rdf"
  },
  {
-  "titulo": "Na ONU, Comitê contra a Tortura recomenda a Angola aperfeiçoamento legislativo",
-  "fonte": "ONU News",
-  "idioma": "Português",
-  "data": "2026-12-04",
-  "resumo": "Peritos independentes* pedem reforço de salvaguardas policiais, investigações livres, responsabilização e capacitação em direitos humanos; medidas incluem rever uso de equipamentos de controle de multidões e proibir…",
-  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855081"
- },
- {
   "titulo": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
   "fonte": "The Guardian",
   "idioma": "English",
@@ -176,19 +144,51 @@
   "link": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine"
  },
  {
-  "titulo": "Sudão: Ataque de drone atinge alojamento humanitário em Nyala e deixa feridos",
-  "fonte": "ONU News",
-  "idioma": "Português",
-  "data": "2026-12-03",
-  "resumo": "ONU levou auxílio com equipes de ONGs parceiras após ofensiva; chefe humanitária alerta que setor deve ser protegido assim como os civis e funcionários; nação africana está em guerra desde abril de 2023.",
-  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855069"
- },
- {
   "titulo": "UN group accuses Israel of crimes against humanity in Lebanon",
   "fonte": "The Guardian",
   "idioma": "English",
   "data": "2026-12-01",
   "resumo": "Human rights body cites forcible transfer and intentional killing of civilians, as it also accuses Hezbollah of war crimes The UN human rights body has said that it has “reasonable grounds” to believe Israel has…",
   "link": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights"
+ },
+ {
+  "titulo": "Garimpo de ouro leva tráfico humano à Amazônia, alerta ONU",
+  "fonte": "DW Brasil",
+  "idioma": "Português",
+  "data": "2026-11-30",
+  "resumo": "Quatro a cada dez trabalhadores do setor são potenciais vítimas. Comunidades indígenas também estão vulneráveis ao aliciamento para atividade ilegal nos seus territórios.",
+  "link": "https://www.dw.com/pt-br/garimpo-de-ouro-leva-tráfico-humano-à-amazônia-alerta-onu/a-80097784?maca=bra-rss-br-all-1030-rdf"
+ },
+ {
+  "titulo": "Ex-coronel é preso por massacre de indígenas na Guatemala nos anos 1980",
+  "fonte": "DW Brasil",
+  "idioma": "Português",
+  "data": "2026-11-29",
+  "resumo": "Militar reformado foi detido por envolvimento na morte de cerca de 400 indígenas guatemaltecos em 1982, durante a longa guerra civil do país.",
+  "link": "https://www.dw.com/pt-br/ex-coronel-é-preso-por-massacre-de-indígenas-na-guatemala-nos-anos-1980/a-80091411?maca=bra-rss-br-all-1030-rdf"
+ },
+ {
+  "titulo": "‘Systematic assault’: paramedics blocked and attacked by Israeli settlers and soldiers in West Bank",
+  "fonte": "The Guardian",
+  "idioma": "English",
+  "data": "2026-11-27",
+  "resumo": "Human rights groups report increasing attacks on Palestinian healthcare workers Yousef Diriyeh and his son Hadi, both paramedics in the occupied West Bank, were lifting a wounded young woman into their ambulance when…",
+  "link": "https://www.theguardian.com/world/2026/nov/27/paramedics-blocked-attacked-by-settlers-west-bank"
+ },
+ {
+  "titulo": "Israel ‘officially sanctions’ torture of Palestinian prisoners to extract confessions, report concludes",
+  "fonte": "The Guardian",
+  "idioma": "English",
+  "data": "2026-11-26",
+  "resumo": "Public Committee Against Torture in Israel examined 42 complaints against Shin Bet interrogators over past decade Israel has institutionalised the use of torture to extract confessions from Palestinian prisoners…",
+  "link": "https://www.theguardian.com/world/2026/nov/26/israel-officially-sanctions-torture-palestinian-prisoners-confessions-report"
+ },
+ {
+  "titulo": "Malaysia to send thousands of migrants back to Myanmar as PM acknowledges junta’s ‘atrocities’",
+  "fonte": "The Guardian",
+  "idioma": "English",
+  "data": "2026-11-24",
+  "resumo": "Prime minister Anwar Ibrahim’s announcement comes days after the ICJ found Myanmar had committed genocide against the Rohingya minority Malaysia says it will send thousands of migrants and refugees back to Myanmar…",
+  "link": "https://www.theguardian.com/world/2026/nov/24/malaysia-to-send-thousands-of-migrants-back-to-myanmar"
  }
 ]
