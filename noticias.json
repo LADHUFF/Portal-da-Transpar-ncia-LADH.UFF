@@ -1,27 +1,67 @@
 [
  {
-  "titulo": "Provas digitais exigem ampla capacitação da Justiça do Trabalho, diz juíza",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-10",
-  "resumo": "O avanço de tecnologias para monitorar a atividade e a localização de empregados exige capacitação rigorosa da Justiça do Trabalho. Para supervisionar a fiabilidade e a cadeia de custódia destas provas digitais, o…",
-  "link": "https://conjur.com.br/2026-dez-10/provas-digitais-exigem-ampla-capacitacao-da-justica-do-trabalho-diz-juiza/"
- },
- {
-  "titulo": "South Korea parliament votes to impeach Supreme Court chief justice",
+  "titulo": "Trump signs new US crime orders after fatal beating of Chinese immigrant",
   "fonte": "Al Jazeera",
   "idioma": "English",
   "data": "2026-12-10",
-  "resumo": "Chaos unfolds in parliament, as top judge Jo Hee-de impeached over martial law cases, a first in South Korea&#039;s history.",
-  "link": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss"
+  "resumo": "The US president&#039;s largely symbolic executive order includes a host of measures aimed at addressing violent offences.",
+  "link": "https://www.aljazeera.com/news/2026/12/10/trump-signs-new-us-crime-orders-after-fatal-beating-of-chinese-immigrant?traffic_source=rss"
  },
  {
-  "titulo": "A universalidade dos direitos humanos se prova na aplicação",
+  "titulo": "Senado aprova PEC do ajuste fiscal; texto segue para Câmara",
+  "fonte": "Agência Brasil",
+  "idioma": "Português",
+  "data": "2026-12-10",
+  "resumo": "O Senado aprovou nesta quinta-feira (10), em dois turnos, a proposta de Emenda à Constituição (PEC) 26/2026 que trata do ajuste fiscal. O texto muda regras fiscais, orçamentárias e administrativas, a fim de controlar o…",
+  "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-camara"
+ },
+ {
+  "titulo": "Ministra defende direitos humanos como base de sociedade justa",
+  "fonte": "Agência Brasil",
+  "idioma": "Português",
+  "data": "2026-12-10",
+  "resumo": "No Dia Internacional dos Direitos Humanos, celebrado nesta quinta-feira, 10 de dezembro, a ministra dos Direitos Humanos e da Cidadania (MDHC), Janine Mello, destacou que o tema não é abstrato, mas é a base de uma…",
+  "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ministra-defende-direitos-humanos-como-base-de-sociedade-justa"
+ },
+ {
+  "titulo": "Regime especial de trabalho não depende da condição de lactante",
   "fonte": "Conjur",
   "idioma": "Português",
   "data": "2026-12-10",
-  "resumo": "Em 10 de dezembro, a comunidade internacional celebra o Dia dos Direitos Humanos, data que recorda a adoção da Declaração Universal dos Direitos Humanos, em 1948. Nascida da experiência devastadora da Segunda Guerra…",
-  "link": "https://conjur.com.br/2026-dez-10/a-universalidade-dos-direitos-humanos-se-prova-na-aplicacao/"
+  "resumo": "O Plenário Virtual do Conselho Nacional de Justiça aprovou por unanimidade a proposta de alteração da Resolução CNJ 343/2020, substituindo o critério da lactação por prazos vinculados à idade da criança e ao término da…",
+  "link": "https://conjur.com.br/2026-dez-10/cnj-acaba-com-exigencia-de-atestado-de-lactacao-para-estender-licenca-maternidade/"
+ },
+ {
+  "titulo": "Navi Pillay receives 2026 Nobel Peace Prize for human rights work",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-10",
+  "resumo": "Former UN human rights chief and International Criminal Court judge Navi Pillay receives the 2026 Nobel Peace Prize.",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize?traffic_source=rss"
+ },
+ {
+  "titulo": "Um em cada três adultos se sente solitário na Alemanha",
+  "fonte": "DW Brasil",
+  "idioma": "Português",
+  "data": "2026-12-10",
+  "resumo": "Pesquisa mostra altos índices de solidão entre alemães de 21 a 53 anos. Jovens, pessoas com menor escolaridade e migrantes estão entre os mais afetados.",
+  "link": "https://www.dw.com/pt-br/um-em-cada-três-adultos-se-sente-solitário-na-alemanha/a-80190261?maca=bra-rss-br-all-1030-rdf"
+ },
+ {
+  "titulo": "Um ano de disputas pelas isenções fiscais no terceiro setor",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-10",
+  "resumo": "O terceiro setor é um campo essencial e diferenciado. É por meio dele que boa parte da sociedade civil ganha voz, se organiza e participa do debate democrático. Em 2026, não faltaram acontecimentos. O Supremo Tribunal…",
+  "link": "https://conjur.com.br/2026-dez-10/um-ano-de-disputas-pelas-isencoes-fiscais-no-terceiro-setor/"
+ },
+ {
+  "titulo": "Senado aprova projeto de lei que torna feminicídio e estupro imprescritíveis",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-10",
+  "resumo": "A Comissão de Constituição e Justiça (CCJ) do Senado aprovou nesta quarta-feira (9/12), em decisão terminativa, o projeto de lei que torna imprescritíveis os crimes de estupro, estupro de vulnerável e feminicídio. Agora…",
+  "link": "https://conjur.com.br/2026-dez-10/senado-aprova-projeto-de-lei-que-torna-feminicidio-e-estupro-imprescritiveis/"
  },
  {
   "titulo": "Nigeria demands justice after citizen is shot dead by South African police",
@@ -32,68 +72,12 @@
   "link": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss"
  },
  {
-  "titulo": "Brasil fere tratado ao encerrar apurações sobre crimes cometidos pela ditadura",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-10",
-  "resumo": "O Estado brasileiro fere a Convenção Americana sobre Direitos Humanos ao deixar de aplicar as diretrizes estabelecidas pela Corte Interamericana de Direitos Humanos em casos envolvendo crimes contra a humanidade no…",
-  "link": "https://conjur.com.br/2026-dez-10/brasil-fere-tratado-ao-usar-lei-da-anistia-para-enterrar-acoes-da-ditadura/"
- },
- {
-  "titulo": "Anuário da Justiça Federal 2026 será lançado hoje no STJ",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-10",
-  "resumo": "A 13ª edição do Anuário da Justiça Federal será lançada hoje (10/12), às 18 horas, no Espaço Cultural do Superior Tribunal de Justiça, em Brasília. O evento, que encerra a série de lançamentos de Anuários em 2026…",
-  "link": "https://conjur.com.br/2026-dez-10/anuario-da-justica-federal-2026-e-lancado-nesta-quinta-feira-10/"
- },
- {
-  "titulo": "Multa automática por compensação não homologada é inconstitucional",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-10",
-  "resumo": "O juiz José Carlos Motta, da 19ª Vara Cível Federal de São Paulo, aplicou o Tema 736 do Supremo Tribunal Federal e anulou multas isoladas impostas pela Receita Federal contra uma empresa. O mandado de segurança foi…",
-  "link": "https://conjur.com.br/2026-dez-10/multa-por-compensacao-nao-homologada-pela-receita-e-inconstitucional/"
- },
- {
-  "titulo": "A biografia do julgador é uma teoria da decisão?",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-10",
-  "resumo": "O professor e advogado Thiago Amparo escreveu na Folha de S.Paulo (18/11/2026) um artigo com um título provocativo: “Não há homem branco apto para o STF”. Sua provocação toca em algo que venho discutindo nas últimas…",
-  "link": "https://conjur.com.br/2026-dez-10/a-biografia-do-julgador-e-uma-teoria-da-decisao/"
- },
- {
-  "titulo": "MPRJ acompanha investigações sobre morte do prefeito de Rio Bonito",
-  "fonte": "Agência Brasil",
-  "idioma": "Português",
-  "data": "2026-12-10",
-  "resumo": "A 3ª Promotoria de Justiça de Rio Bonito (RJ) acompanha as investigações sobre a morte do prefeito da cidade, Marcos Abrahão, ocorrida na manhã dessa quarta-feira (9), na Avenida Manuel Duarte, no bairro Bela Vista. O…",
-  "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mprj-acompanha-investigacoes-sobre-morte-do-prefeito-de-rio-bonito"
- },
- {
-  "titulo": "Índia busca tigre em fuga com elefantes, cabras e drones",
-  "fonte": "DW Brasil",
-  "idioma": "Português",
-  "data": "2026-12-09",
-  "resumo": "Megaoperação de recaptura ocorre em meio a pânico no sul do país. Felino que fugiu de Zoo no fim de semana já foi associado a pelo menos duas mortes antes de captura anterior. Justiça determina que abate seja evitado.",
-  "link": "https://www.dw.com/pt-br/índia-busca-tigre-em-fuga-com-elefantes-cabras-e-drones/a-80182883?maca=bra-rss-br-all-1030-rdf"
- },
- {
   "titulo": "Supremo da Espanha confirma absolvição de Daniel Alves",
   "fonte": "DW Brasil",
   "idioma": "Português",
   "data": "2026-12-09",
   "resumo": "Tribunal confirma revogação da condenação do ex-lateral da seleção brasileira por agressão sexual a quatro anos e meio de prisão.",
   "link": "https://www.dw.com/pt-br/supremo-da-espanha-confirma-absolvição-de-daniel-alves/a-80180514?maca=bra-rss-br-all-1030-rdf"
- },
- {
-  "titulo": "Ultradireita chega ao poder num estado alemão pela 1ª vez desde 1945",
-  "fonte": "DW Brasil",
-  "idioma": "Português",
-  "data": "2026-12-08",
-  "resumo": "Ulrich Siegmund, da AfD, consegue votos para governar estado da Saxônia-Anhalt. Partido de ultradireita fala em \"dia histórico\" e chanceler Friedrich Merz tenta acalmar situação falando que democracia alemã é \"forte\".",
-  "link": "https://www.dw.com/pt-br/ultradireita-chega-ao-poder-num-estado-alemão-pela-1ª-vez-desde-1945/a-80169853?maca=bra-rss-br-all-1030-rdf"
  },
  {
   "titulo": "STF tem maioria a favor de lei que pode reduzir pena de Bolsonaro",
@@ -142,6 +126,14 @@
   "data": "2026-11-30",
   "resumo": "Quatro a cada dez trabalhadores do setor são potenciais vítimas. Comunidades indígenas também estão vulneráveis ao aliciamento para atividade ilegal nos seus territórios.",
   "link": "https://www.dw.com/pt-br/garimpo-de-ouro-leva-tráfico-humano-à-amazônia-alerta-onu/a-80097784?maca=bra-rss-br-all-1030-rdf"
+ },
+ {
+  "titulo": "Ex-coronel é preso por massacre de indígenas na Guatemala nos anos 1980",
+  "fonte": "DW Brasil",
+  "idioma": "Português",
+  "data": "2026-11-29",
+  "resumo": "Militar reformado foi detido por envolvimento na morte de cerca de 400 indígenas guatemaltecos em 1982, durante a longa guerra civil do país.",
+  "link": "https://www.dw.com/pt-br/ex-coronel-é-preso-por-massacre-de-indígenas-na-guatemala-nos-anos-1980/a-80091411?maca=bra-rss-br-all-1030-rdf"
  },
  {
   "titulo": "‘Systematic assault’: paramedics blocked and attacked by Israeli settlers and soldiers in West Bank",
