@@ -1,11 +1,35 @@
 [
  {
+  "titulo": "Thousands of migrant children were detained in Europe, some alone",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-11",
+  "resumo": "Report says more than 23,000 were held over a five-year period, raising alarm among human rights groups.",
+  "link": "https://www.aljazeera.com/news/2026/12/11/migrant-children-detained-in-europe?traffic_source=rss"
+ },
+ {
+  "titulo": "Fachin devolve relatoria de inquérito do caso Master a André Mendonça",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-11",
+  "resumo": "O presidente do Supremo Tribunal Federal, Edson Fachin, devolveu nesta quinta-feira (10/12) ao ministro André Mendonça a relatoria das investigações do caso Master. O processo estava sob responsabilidade da Presidência…",
+  "link": "https://conjur.com.br/2026-dez-10/fachin-devolve-relatoria-de-inquerito-do-caso-master-a-andre-mendonca/"
+ },
+ {
   "titulo": "Fachin reafirma compromisso do STF com promoção e proteção dos direitos humanos",
   "fonte": "Conjur",
   "idioma": "Português",
   "data": "2026-12-11",
   "resumo": "O presidente do Supremo Tribunal Federal, ministro Edson Fachin, reafirmou, nesta quinta-feira (10/12), o compromisso da corte e do Conselho Nacional de Justiça com a promoção e a proteção dos direitos humanos. Em…",
   "link": "https://conjur.com.br/2026-dez-10/fachin-reafirma-compromisso-do-stf-com-promocao-e-protecao-dos-direitos-humanos/"
+ },
+ {
+  "titulo": "Câmara começa a analisar PEC do ajuste fiscal",
+  "fonte": "Agência Brasil",
+  "idioma": "Português",
+  "data": "2026-12-10",
+  "resumo": "A Câmara dos Deputados começou há pouco a análise da proposta de Emenda à Constituição (PEC) 26/2026, que trata do ajuste fiscal. O texto, que foi aprovado pelo Senado no início da tarde desta quinta-feira (10), muda…",
+  "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal"
  },
  {
   "titulo": "Veja imagens do evento de lançamento do Anuário da Justiça Federal",
@@ -56,52 +80,12 @@
   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/lula-tem-fe-inabalavel-na-democracia-diz-nunes-marques-em-diplomacao"
  },
  {
-  "titulo": "Filtro de relevância no STJ é avanço da política de precedentes, diz diretor da ConJur",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-10",
-  "resumo": "A consolidação da política de precedentes qualificados permeia todos os ramos e instâncias do sistema de Justiça brasileiro, e seu exemplo mais recente está no Superior Tribunal de Justiça, com o fil tro de relevância…",
-  "link": "https://conjur.com.br/2026-dez-10/anuario-filtro-de-relevancia-no-stj-reflete-avanco-da-politica-de-precedentes-diz-diretor-da-conjur/"
- },
- {
-  "titulo": "Indígenas marcam ato na sexta contra o marco temporal em frente ao STF",
-  "fonte": "Agência Brasil",
-  "idioma": "Português",
-  "data": "2026-12-10",
-  "resumo": "Com cantos sagrados e rituais, lideranças indígenas de povos de todas as regiões do país realizam um ato nesta sexta-feira (11), em frente ao Supremo Tribunal Federal (STF), em Brasília, contra a Lei do Marco Temporal (…",
-  "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/indigenas-marcam-ato-na-sexta-contra-o-marco-temporal-em-frente-ao-stf"
- },
- {
-  "titulo": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-10",
-  "resumo": "Pillay extolled UN genocide report criticised by US, Israel during Nobel Peace Prize ceremony in Oslo.",
-  "link": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss"
- },
- {
   "titulo": "Eisenkot toma posse em Israel e encerra era Netanyahu",
   "fonte": "DW Brasil",
   "idioma": "Português",
   "data": "2026-12-10",
   "resumo": "Frágil coalizão ascende com apoio de parlamentares árabes e judeus ultraortodoxos. Ex-general afirma que pretende \"restaurar a posição internacional\" do país entre democracias e europeus.",
   "link": "https://www.dw.com/pt-br/eisenkot-toma-posse-em-israel-e-encerra-era-netanyahu/a-80195511?maca=bra-rss-br-all-1030-rdf"
- },
- {
-  "titulo": "Women in Yemen face growing hardship as war rages on",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-10",
-  "resumo": "Millions of people in Yemen are enduring a humanitarian crisis as fighting escalates.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss"
- },
- {
-  "titulo": "Trump speaks to Xi about murder of Chinese immigrant on NYC subway",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-10",
-  "resumo": "US Pres. Donald Trump says he spoke to President Xi Jinping about the beating death of a Chinese man in New York City.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/trump-speaks-to-xi-about-murder-of-chinese-immigrant-on-nyc-subway?traffic_source=rss"
  },
  {
   "titulo": "Um em cada três adultos se sente solitário na Alemanha",
@@ -112,20 +96,36 @@
   "link": "https://www.dw.com/pt-br/um-em-cada-três-adultos-se-sente-solitário-na-alemanha/a-80190261?maca=bra-rss-br-all-1030-rdf"
  },
  {
-  "titulo": "Nigeria demands justice after citizen is shot dead by South African police",
-  "fonte": "BBC News",
-  "idioma": "English",
-  "data": "2026-12-10",
-  "resumo": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
-  "link": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss"
- },
- {
   "titulo": "Supremo da Espanha confirma absolvição de Daniel Alves",
   "fonte": "DW Brasil",
   "idioma": "Português",
   "data": "2026-12-09",
   "resumo": "Tribunal confirma revogação da condenação do ex-lateral da seleção brasileira por agressão sexual a quatro anos e meio de prisão.",
   "link": "https://www.dw.com/pt-br/supremo-da-espanha-confirma-absolvição-de-daniel-alves/a-80180514?maca=bra-rss-br-all-1030-rdf"
+ },
+ {
+  "titulo": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+  "fonte": "UN News",
+  "idioma": "English",
+  "data": "2026-12-09",
+  "resumo": "Civilians had gathered in an underground school in Komyshuvakha, a frontline settlement in Ukraine’s Zaporizhzhia region, to collect humanitarian aid on 2 November when Russian aerial glide bombs struck, collapsing the…",
+  "link": "https://news.un.org/feed/view/en/story/2026/12/1168969"
+ },
+ {
+  "titulo": "UN rights chief warns of worsening conflicts, shrinking freedoms",
+  "fonte": "UN News",
+  "idioma": "English",
+  "data": "2026-12-09",
+  "resumo": "From Sudanese youngsters risking their lives to deliver aid to an Indigenous radio journalist in Mexico who survived an assassination attempt, human rights activists are showing extraordinary courage amid growing…",
+  "link": "https://news.un.org/feed/view/en/story/2026/12/1168967"
+ },
+ {
+  "titulo": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+  "fonte": "UN News",
+  "idioma": "English",
+  "data": "2026-12-07",
+  "resumo": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators mandated by the UN Human Rights Council…",
+  "link": "https://news.un.org/feed/view/en/story/2026/12/1168945"
  },
  {
   "titulo": "STF tem maioria a favor de lei que pode reduzir pena de Bolsonaro",
@@ -160,6 +160,22 @@
   "link": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine"
  },
  {
+  "titulo": "New plan centres persons with disabilities at heart of aid response",
+  "fonte": "UN News",
+  "idioma": "English",
+  "data": "2026-12-03",
+  "resumo": "Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten…",
+  "link": "https://news.un.org/feed/view/en/story/2026/12/1168921"
+ },
+ {
+  "titulo": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+  "fonte": "UN News",
+  "idioma": "English",
+  "data": "2026-12-01",
+  "resumo": "UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other…",
+  "link": "https://news.un.org/feed/view/en/story/2026/12/1168906"
+ },
+ {
   "titulo": "UN group accuses Israel of crimes against humanity in Lebanon",
   "fonte": "The Guardian",
   "idioma": "English",
@@ -174,21 +190,5 @@
   "data": "2026-11-30",
   "resumo": "Quatro a cada dez trabalhadores do setor são potenciais vítimas. Comunidades indígenas também estão vulneráveis ao aliciamento para atividade ilegal nos seus territórios.",
   "link": "https://www.dw.com/pt-br/garimpo-de-ouro-leva-tráfico-humano-à-amazônia-alerta-onu/a-80097784?maca=bra-rss-br-all-1030-rdf"
- },
- {
-  "titulo": "‘Systematic assault’: paramedics blocked and attacked by Israeli settlers and soldiers in West Bank",
-  "fonte": "The Guardian",
-  "idioma": "English",
-  "data": "2026-11-27",
-  "resumo": "Human rights groups report increasing attacks on Palestinian healthcare workers Yousef Diriyeh and his son Hadi, both paramedics in the occupied West Bank, were lifting a wounded young woman into their ambulance when…",
-  "link": "https://www.theguardian.com/world/2026/nov/27/paramedics-blocked-attacked-by-settlers-west-bank"
- },
- {
-  "titulo": "Israel ‘officially sanctions’ torture of Palestinian prisoners to extract confessions, report concludes",
-  "fonte": "The Guardian",
-  "idioma": "English",
-  "data": "2026-11-26",
-  "resumo": "Public Committee Against Torture in Israel examined 42 complaints against Shin Bet interrogators over past decade Israel has institutionalised the use of torture to extract confessions from Palestinian prisoners…",
-  "link": "https://www.theguardian.com/world/2026/nov/26/israel-officially-sanctions-torture-palestinian-prisoners-confessions-report"
  }
 ]
