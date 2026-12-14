@@ -1025,6 +1025,14 @@ $("#megainner").innerHTML='<div class="megapages"><h4>Páginas</h4><a href="#">I
 $("#hlogo").src=IMG.logo;$("link[rel=icon]").href=IMG.logo;
 window.addEventListener("hashchange",render);
 render();
+/* publicações autorizadas pela Presidência no SEI entram aqui sozinhas (sem editar este arquivo) */
+(function(){var U="https://mtxmrbhxnlgahituwdia.supabase.co",K="sb_publishable_lDN5QAr1MrsQ-RKkJxyRRA_CnFxUHyN";
+ fetch(U+"/rest/v1/publicacoes_publicas?select=tipo,setor,titulo,data,orgao,arquivo_pub&order=data.desc",{headers:{apikey:K,Authorization:"Bearer "+K}})
+ .then(function(r){return r.ok?r.json():[]}).then(function(a){
+  if(!Array.isArray(a)||!a.length)return;
+  a.forEach(function(x){if(x.arquivo_pub)DOCUMENTOS.push({tipo:x.tipo,setor:x.setor,titulo:x.titulo,data:x.data,orgao:x.orgao||"",link:U+"/storage/v1/object/public/publico/"+encodeURI(x.arquivo_pub)})});
+  render()}).catch(function(){});
+})();
 fetch("noticias.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{if(Array.isArray(d)){const bl=["futebol","football","soccer","brasileirao","campeonato","libertadores","copa do mundo","world cup","rodada","goleada","flamengo","corinthians","palmeiras","vasco","botafogo","formula 1","nba","olimpiada","olympic","tennis","celebridade","celebrity","novela","reality show","big brother","premier league","champions league","mercado da bola"];noticias=d.filter(n=>!bl.some(b=>norm((n.titulo||"")+" "+(n.resumo||"")).includes(b)));if(noticias.length)render()}}).catch(()=>{});
 
 </script>
