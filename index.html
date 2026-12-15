@@ -408,7 +408,16 @@ html.intro-on body{overflow:hidden}
 @keyframes itBar{to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){html.intro-on #intro{display:none}html.intro-on body{overflow:auto}}
 
-</style>
+
+.jbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:22px}.jbar input{flex:1 1 260px;max-width:440px;padding:12px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:inherit}.jbar input:focus{outline:2px solid var(--gold);border-color:var(--green2)}.jy{display:flex;gap:8px;flex-wrap:wrap}
+.jg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:18px}
+.jn{display:flex;gap:18px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;transition:.15s}.jn:hover{border-color:var(--gold);box-shadow:var(--shadow)}
+.jc{flex:0 0 150px;aspect-ratio:3/4;border-radius:8px;overflow:hidden;background:linear-gradient(160deg,var(--green2),var(--green));display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.2);text-decoration:none}.jc canvas{width:100%;height:100%;object-fit:cover;display:block}
+.jfb{text-align:center;color:var(--gold);padding:10px}.jfb b{display:block;font-size:17px;letter-spacing:.02em}.jfb small{display:block;color:#c4d8ca;margin-top:6px}
+.jb{min-width:0;display:flex;flex-direction:column;gap:6px}.jb h3{margin:0;font-size:1.15rem;line-height:1.25}.jb time{color:var(--muted);font-size:14px}.jb p{margin:0;color:var(--ink);font-size:15px}.jt{align-self:flex-start;font-weight:700;font-size:12px;color:var(--sc-ink);background:var(--gold);border-radius:999px;padding:3px 10px}
+.jf{margin-top:auto!important;padding-top:8px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}.jd{color:var(--link);font-weight:600;font-size:14px}
+@media(max-width:560px){.jn{flex-direction:column}.jc{flex-basis:auto;width:150px}}
+.vazio[hidden]{display:none}</style>
 </head>
 <body>
 <div id="intro" role="presentation" aria-hidden="true"></div>
@@ -737,7 +746,7 @@ function cardProj(p){
  (p.ativ?'<details><summary>O que a ação faz</summary><ul>'+p.ativ.map(a=>"<li>"+esc(a)+"</li>").join("")+"</ul></details>":"")+
  (p.prelim?'<p class="pjn">Texto preliminar. O detalhamento oficial desta ação será publicado aqui.</p>':"")+
  (!liga&&DIRS.includes(p.vinc)?(()=>{const l=MEMBROS.find(m=>m.setor===p.vinc&&m.lider);return'<p class="pjn" style="font-style:normal">Chefia imediata: Direção da '+esc(v.sigla)+(l?", "+esc(l.nome)+" ("+esc(l.cargo)+")":"")+"</p>"})():"")+
- '<p class="pjf"><span>Vinculada a: '+(liga?"programa de extensão <b>LADH</b>":'<a href="'+L("/setor/"+p.vinc)+'"><b>'+esc(v.sigla)+"</b> · "+esc(v.nome)+"</a>")+"</span>"+(p.doc?'<a class="btn" href="'+p.doc+'" target="_blank" rel="noopener">Detalhamento (PDF)</a>':"")+"</p></div></article>"}
+ '<p class="pjf"><span>Vinculada a: '+(liga?"programa de extensão <b>LADH</b>":'<a href="'+L("/setor/"+p.vinc)+'"><b>'+esc(v.sigla)+"</b> · "+esc(v.nome)+"</a>")+"</span>"+(p.id==="jornal"?'<a class="btn" href="#jornal">Ler as edições</a>':"")+(p.doc?'<a class="btn" href="'+p.doc+'" target="_blank" rel="noopener">Detalhamento (PDF)</a>':"")+"</p></div></article>"}
 function secProj(vinc){const l=PROJETOS.filter(p=>p.vinc===vinc);return l.length?'<div class="pjg">'+l.map(cardProj).join("")+"</div>":""}
 function vProjetos(){
  const dirs=["diex","dien","dipe"].map(id=>byId[id]);
@@ -745,6 +754,44 @@ function vProjetos(){
  '<section class="blk"><div class="wrap"><div class="pjmap"><div class="pjm0"><b>LADH</b><small>Programa de extensão</small></div><div class="pjm1"><div><b>Ligas acadêmicas</b><small>ligadas diretamente à LADH</small></div>'+dirs.map(d=>"<div><b>"+esc(d.sigla)+"</b><small>"+esc(d.nome)+"</small></div>").join("")+"</div></div></div></section>"+
  '<section class="blk alt" id="lista-ligas"><div class="wrap"><h2>Ligas acadêmicas</h2><p class="sub">Cada liga estuda um campo do Direito e está ligada diretamente ao programa de extensão LADH.</p>'+secProj("pres")+"</div></section>"+
  dirs.map((d,i)=>'<section class="blk'+(i%2?" alt":"")+'" id="proj-'+d.id+'"><div class="wrap"><h2>Projetos da '+esc(d.sigla)+'</h2><p class="sub">'+esc(d.nome)+": "+esc(d.resumo)+' <a href="'+L("/setor/"+d.id)+'">Ver a página da '+esc(d.sigla)+"</a>.</p>"+secProj(d.id)+"</div></section>").join("")}
+
+
+/* ---------- Jornal EntreLinhas: biblioteca de edições (vem do SEI, com autorização da Presidência) ---------- */
+let JORNAL=[],JORNAL_OK=false;
+const MESJ=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+const dJ=d=>{const x=String(d).split("-");return x[2]+" de "+MESJ[+x[1]-1]+" de "+x[0]};
+function cardJ(e){return'<article class="jn"><a class="jc" href="'+esc(e.link)+'" target="_blank" rel="noopener" aria-label="Abrir '+esc(e.titulo)+'" data-pdf="'+esc(e.link)+'"><span class="jfb"><b>EntreLinhas</b><small>'+esc(e.edicao||"")+'</small></span></a><div class="jb">'+(e.edicao?'<span class="jt">'+esc(e.edicao)+'</span>':"")+'<h3>'+esc(e.titulo)+'</h3><time>'+dJ(e.data)+'</time>'+(e.resumo?'<p>'+esc(e.resumo)+'</p>':"")+'<p class="jf"><a class="btn" href="'+esc(e.link)+'" target="_blank" rel="noopener">Ler edição</a> <a class="jd" href="'+esc(e.link)+'" download>Baixar PDF</a></p></div></article>'}
+function vJornal(){
+ const anos=[...new Set(JORNAL.map(e=>String(e.data).slice(0,4)))].sort().reverse();
+ return'<section class="thead"><div class="wrap"><h1>Jornal EntreLinhas</h1><p>O jornal discente da LADH leva o debate sobre direitos humanos para além da universidade, em linguagem acessível. Aqui ficam todas as edições, para ler ou baixar.</p></div></section>'+
+ '<section class="blk"><div class="wrap"><div class="jbar"><input id="jq" type="search" placeholder="Buscar por título, edição ou assunto" aria-label="Buscar edições">'+
+ (anos.length>1?'<div id="jy" class="jy"><button class="chip" aria-pressed="true" data-y="">Todos os anos</button>'+anos.map(a=>'<button class="chip" aria-pressed="false" data-y="'+a+'">'+a+'</button>').join("")+'</div>':"")+'</div>'+
+ '<div id="jlist" class="jg">'+(JORNAL.length?JORNAL.map(cardJ).join(""):"")+'</div>'+
+ '<div id="jvazio" class="vazio"'+(JORNAL.length?" hidden":"")+'>'+(JORNAL_OK?"As edições serão publicadas aqui assim que forem autorizadas.":"Carregando as edições…")+'</div>'+
+ '<p class="sub" style="margin-top:22px"><a href="'+L("/ligas")+'">Voltar para Ligas e Projetos</a> · <a href="'+L("/setor/dipe")+'">Página da DIPE</a></p></div></section>'}
+function capasJ(){
+ const cs=$$(".jc[data-pdf]");if(!cs.length)return;
+ const carrega=()=>new Promise((ok,no)=>{
+  if(window.pdfjsLib)return ok(window.pdfjsLib);
+  const sc=document.createElement("script");sc.src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js";
+  sc.onload=()=>{window.pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js";ok(window.pdfjsLib)};sc.onerror=no;document.head.appendChild(sc)});
+ const desenha=async a=>{
+  if(a.dataset.ok)return;a.dataset.ok="1";
+  try{const lib=await carrega(),pdf=await lib.getDocument(a.dataset.pdf).promise,pg=await pdf.getPage(1),v0=pg.getViewport({scale:1}),sc=360/v0.width,vp=pg.getViewport({scale:sc}),cv=document.createElement("canvas");
+   cv.width=vp.width;cv.height=vp.height;await pg.render({canvasContext:cv.getContext("2d"),viewport:vp}).promise;cv.setAttribute("role","img");cv.setAttribute("aria-label","Capa da edição");a.textContent="";a.appendChild(cv)}catch(e){}
+ };
+ if(!("IntersectionObserver" in window)){cs.forEach(desenha);return}
+ const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){io.unobserve(x.target);desenha(x.target)}}),{rootMargin:"200px"});
+ cs.forEach(c=>io.observe(c));
+}
+function initJornal(){
+ const q=$("#jq");if(!q)return;let ano="";
+ const aplica=()=>{const t=q.value.trim().toLowerCase(),l=JORNAL.filter(e=>(!ano||String(e.data).startsWith(ano))&&(!t||(e.titulo+" "+(e.edicao||"")+" "+(e.resumo||"")).toLowerCase().includes(t)));
+  $("#jlist").innerHTML=l.map(cardJ).join("");$("#jvazio").hidden=l.length>0;if(!l.length)$("#jvazio").textContent=JORNAL.length?"Nenhuma edição encontrada com esse filtro.":"As edições serão publicadas aqui assim que forem autorizadas.";capasJ()};
+ q.oninput=aplica;
+ if($("#jy"))$("#jy").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;ano=b.dataset.y;$$("#jy .chip").forEach(c=>c.setAttribute("aria-pressed",c===b));aplica()};
+ capasJ();
+}
 
 /* peças visuais */
 function badge(s){if(s.geral)return'<span class="gbadge"><img src="'+IMG.logo+'" alt="Logo geral da LADH"><b>'+esc(s.nome)+'</b><small>LADH · UFF</small></span>';const im=IMG[s.id];return im?'<img src="'+im+'" alt="Selo da '+esc(s.nome)+'" loading="lazy">':'<span class="cbadge" style="--c:'+corDe(s)+'"><b>'+esc(s.sigla)+'</b><small>'+esc(s.nome)+'</small></span>'}
@@ -942,6 +989,7 @@ function render(){
  else if(p[0]==="setor"){html=vSetor(p[1]);on="";tit=(byId[p[1]]?byId[p[1]].sigla+" · ":"")+"LADH"}
  else if(p[0]==="transparencia"){html=vTransp(p[1]);on="transparencia";tit="Transparência · LADH"}
  else if(p[0]==="ligas"){html=vProjetos();on="ligas";tit="Ligas e Projetos · LADH"}
+ else if(p[0]==="jornal"){html=vJornal();on="ligas";tit="Jornal EntreLinhas · LADH"}
  else if(p[0]==="colid"){html=vColid();on="ligas";tit="Colegiado de Líderes · LADH"}
  else if(p[0]==="noticias"){html=vNoticias();on="noticias";tit="Notícias · LADH"}
  else html='<section class="blk"><div class="wrap">'+vazio("Página não encontrada. <a href=\""+L("/")+'">Voltar ao início</a>')+"</div></section>";
@@ -952,7 +1000,7 @@ function render(){
  document.title=tit;
  $$("nav.main a,nav.bnav a").forEach(a=>a.classList.toggle("on",a.dataset.r===on));
  $("#mega").hidden=true;$("#bmega").setAttribute("aria-expanded","false");
- initDocs();initPatri();foot();
+ initDocs();initPatri();foot();if(p[0]==="jornal")initJornal();
  {const gw=$(".gwrap");if(gw&&gw.scrollWidth>gw.clientWidth+4){gw.scrollLeft=gw.scrollWidth*.53-gw.clientWidth/2;gw.scrollTop=Math.max(0,gw.scrollHeight*.45-gw.clientHeight/2)}}
  $$("[data-n]",$("#app")).forEach(b=>{if(b.tagName==="B")animar(b,+b.dataset.n)});
  if(!p.length&&$("#atabs"))$("#atabs").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;$$("#atabs .chip").forEach(c=>c.setAttribute("aria-pressed",c===b));$$(".apanel").forEach(x=>x.hidden=x.id!==b.dataset.a)};
@@ -971,6 +1019,7 @@ function indice(){
  D.mem.forEach(m=>L2.push({tag:"Pessoa",t:m.nome,sub:byId[m.setor].sigla+" · "+(m.cargo||""),go:ir(L("/setor/"+m.setor))}));
  D.docs.forEach(d=>L2.push({tag:d.tipo,t:d.titulo,sub:byId[d.setor].sigla,go:d.link&&d.link!=="#"?()=>window.open(d.link,"_blank"):ir(L("/setor/"+d.setor))}));
  D.atv.forEach(a=>L2.push({tag:"Atividade",t:a.titulo,sub:byId[a.setor].sigla,go:ir(L("/setor/"+a.setor))}));
+ L2.push({tag:"Biblioteca",t:"Jornal EntreLinhas · edições",sub:"Todas as edições do jornal",go:ir(L("/jornal"))});
  PROJETOS.forEach(p=>L2.push({tag:p.tipo,t:p.sigla+" · "+p.nome,sub:p.resumo.slice(0,60),go:ir(L("/ligas"))}));
  REQUERIMENTOS.forEach(r=>r.itens.forEach(i=>L2.push({tag:"Aquisição",t:i[0],sub:r.codigo,go:ir(L("/transparencia/aquisicoes"))})));
  PIT.forEach(i=>L2.push({tag:"Patrimônio",t:i.nome,sub:"× "+i.qtd,go:()=>{window.__pend={q:i.nome};location.hash=L("/transparencia/patrimonio");if(lastPath&&lastPath.startsWith("transparencia-patrimonio")){S.pat.q=i.nome;render()}}}));
@@ -1027,11 +1076,13 @@ window.addEventListener("hashchange",render);
 render();
 /* publicações autorizadas pela Presidência no SEI entram aqui sozinhas (sem editar este arquivo) */
 (function(){var U="https://mtxmrbhxnlgahituwdia.supabase.co",K="sb_publishable_lDN5QAr1MrsQ-RKkJxyRRA_CnFxUHyN";
- fetch(U+"/rest/v1/publicacoes_publicas?select=tipo,setor,titulo,data,orgao,arquivo_pub&order=data.desc",{headers:{apikey:K,Authorization:"Bearer "+K}})
+ fetch(U+"/rest/v1/publicacoes_publicas?select=tipo,setor,titulo,data,orgao,arquivo_pub,edicao,resumo&order=data.desc",{headers:{apikey:K,Authorization:"Bearer "+K}})
  .then(function(r){return r.ok?r.json():[]}).then(function(a){
-  if(!Array.isArray(a)||!a.length)return;
-  a.forEach(function(x){if(x.arquivo_pub)DOCUMENTOS.push({tipo:x.tipo,setor:x.setor,titulo:x.titulo,data:x.data,orgao:x.orgao||"",link:U+"/storage/v1/object/public/publico/"+encodeURI(x.arquivo_pub)})});
-  render()}).catch(function(){});
+  JORNAL_OK=true;
+  if(!Array.isArray(a)||!a.length){if(/^#jornal/.test(location.hash))render();return}
+  JORNAL=a.filter(function(x){return x.tipo==="Jornal EntreLinhas"&&x.arquivo_pub}).map(function(x){return{titulo:x.titulo,data:x.data,edicao:x.edicao||"",resumo:x.resumo||"",link:U+"/storage/v1/object/public/publico/"+encodeURI(x.arquivo_pub)}});
+  a.forEach(function(x){if(x.arquivo_pub&&x.tipo!=="Jornal EntreLinhas")DOCUMENTOS.push({tipo:x.tipo,setor:x.setor,titulo:x.titulo,data:x.data,orgao:x.orgao||"",link:U+"/storage/v1/object/public/publico/"+encodeURI(x.arquivo_pub)})});
+  render()}).catch(function(){JORNAL_OK=true;if(/^#jornal/.test(location.hash))render()});
 })();
 fetch("noticias.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{if(Array.isArray(d)){const bl=["futebol","football","soccer","brasileirao","campeonato","libertadores","copa do mundo","world cup","rodada","goleada","flamengo","corinthians","palmeiras","vasco","botafogo","formula 1","nba","olimpiada","olympic","tennis","celebridade","celebrity","novela","reality show","big brother","premier league","champions league","mercado da bola"];noticias=d.filter(n=>!bl.some(b=>norm((n.titulo||"")+" "+(n.resumo||"")).includes(b)));if(noticias.length)render()}}).catch(()=>{});
 
