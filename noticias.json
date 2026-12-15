@@ -1,11 +1,51 @@
 [
  {
+  "titulo": "Venezuelan political prisoners freed after mass pardon",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-15",
+  "resumo": "There have been emotional reunions in Venezuela after the government freed hundreds of political detainees.",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss"
+ },
+ {
+  "titulo": "Mamdani vows justice after not guilty plea in subway killing",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-15",
+  "resumo": "New York Mayor Zohran Mamdani has pledged to pursue justice for the Chinese migrant who was beaten to death on a subway.",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mamdani-vows-justice-after-not-guilty-plea-in-subway-killing?traffic_source=rss"
+ },
+ {
+  "titulo": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+  "fonte": "BBC News",
+  "idioma": "English",
+  "data": "2026-12-15",
+  "resumo": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+  "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "titulo": "Judge throws out classified leak case against former FBI boss James Comey",
+  "fonte": "BBC News",
+  "idioma": "English",
+  "data": "2026-12-15",
+  "resumo": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled.",
+  "link": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss"
+ },
+ {
   "titulo": "Rede questiona lei mineira que limita exigências para repasse de emendas",
   "fonte": "Conjur",
   "idioma": "Português",
   "data": "2026-12-15",
   "resumo": "A Rede Sustentabilidade acionou o Supremo Tribunal Federal contra a lei de Minas Gerais que proíbe os municípios de exigir dos beneficiários de emendas parlamentares documentos ou condições além dos previstos no ato que…",
   "link": "https://conjur.com.br/2026-dez-14/rede-questiona-lei-mineira-que-limita-exigencias-para-repasse-de-emendas/"
+ },
+ {
+  "titulo": "Raoni ensinou que alegria também é forma de resistência, diz professor",
+  "fonte": "Agência Brasil",
+  "idioma": "Português",
+  "data": "2026-12-14",
+  "resumo": "Durante uma viagem ao Reino Unido, em 2020, o cacique Raoni Metuktire encontrou diferentes autoridades do governo e do parlamento para ampliar a visibilidade internacional das lutas indígenas. A agenda também fazia…",
+  "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/raoni-ensinou-que-alegria-tambem-e-forma-de-resistencia-diz-professor"
  },
  {
   "titulo": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
@@ -62,14 +102,6 @@
   "data": "2026-12-14",
   "resumo": "O Conselho Federal da Ordem dos Advogados do Brasil (OAB) acionou o Supremo Tribunal Federal contra dispositivos da Emenda Constitucional 143/2026 que alteram as regras de pagamento de precatórios e de concessão e…",
   "link": "https://conjur.com.br/2026-dez-14/oab-vai-ao-stf-contra-novas-regras-sobre-precatorios-e-beneficios-previdenciarios/"
- },
- {
-  "titulo": "US Supreme Court declines to hear challenge to displaying Ten Commandments",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-14",
-  "resumo": "Rights groups had hoped the high court would strike down state laws requiring schools to display religious texts.",
-  "link": "https://www.aljazeera.com/news/2026/12/14/us-supreme-court-declines-to-hear-challenge-to-displaying-ten-commandments?traffic_source=rss"
  },
  {
   "titulo": "Tema 1.348 definiu quem é imune ao ITBI, mas não quanto",
@@ -158,29 +190,5 @@
   "data": "2026-11-30",
   "resumo": "Quatro a cada dez trabalhadores do setor são potenciais vítimas. Comunidades indígenas também estão vulneráveis ao aliciamento para atividade ilegal nos seus territórios.",
   "link": "https://www.dw.com/pt-br/garimpo-de-ouro-leva-tráfico-humano-à-amazônia-alerta-onu/a-80097784?maca=bra-rss-br-all-1030-rdf"
- },
- {
-  "titulo": "Ex-coronel é preso por massacre de indígenas na Guatemala nos anos 1980",
-  "fonte": "DW Brasil",
-  "idioma": "Português",
-  "data": "2026-11-29",
-  "resumo": "Militar reformado foi detido por envolvimento na morte de cerca de 400 indígenas guatemaltecos em 1982, durante a longa guerra civil do país.",
-  "link": "https://www.dw.com/pt-br/ex-coronel-é-preso-por-massacre-de-indígenas-na-guatemala-nos-anos-1980/a-80091411?maca=bra-rss-br-all-1030-rdf"
- },
- {
-  "titulo": "‘Systematic assault’: paramedics blocked and attacked by Israeli settlers and soldiers in West Bank",
-  "fonte": "The Guardian",
-  "idioma": "English",
-  "data": "2026-11-27",
-  "resumo": "Human rights groups report increasing attacks on Palestinian healthcare workers Yousef Diriyeh and his son Hadi, both paramedics in the occupied West Bank, were lifting a wounded young woman into their ambulance when…",
-  "link": "https://www.theguardian.com/world/2026/nov/27/paramedics-blocked-attacked-by-settlers-west-bank"
- },
- {
-  "titulo": "Israel ‘officially sanctions’ torture of Palestinian prisoners to extract confessions, report concludes",
-  "fonte": "The Guardian",
-  "idioma": "English",
-  "data": "2026-11-26",
-  "resumo": "Public Committee Against Torture in Israel examined 42 complaints against Shin Bet interrogators over past decade Israel has institutionalised the use of torture to extract confessions from Palestinian prisoners…",
-  "link": "https://www.theguardian.com/world/2026/nov/26/israel-officially-sanctions-torture-palestinian-prisoners-confessions-report"
  }
 ]
