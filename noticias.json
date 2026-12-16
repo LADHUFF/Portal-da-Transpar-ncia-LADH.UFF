@@ -1,35 +1,99 @@
 [
  {
-  "titulo": "Indigenous protesters storm Indian state parliament",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
+  "titulo": "Fux derruba decisão de Dino e determina diplomação de Deltan ao Senado",
+  "fonte": "Conjur",
+  "idioma": "Português",
   "data": "2026-12-16",
-  "resumo": "Indigenous protesters stormed the Chhattisgarh Legislative Assembly in India.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/indigenous-protesters-storm-indian-state-parliament?traffic_source=rss"
+  "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal, suspendeu nesta quarta-feira (16/12) os efeitos da decisão do ministro Flávio Dino que havia impedido a diplomação do ex-procurador da República Deltan Dallagnol…",
+  "link": "https://conjur.com.br/2026-dez-16/fux-derruba-decisao-de-dino-e-determina-diplomacao-de-deltan-ao-senado/"
  },
  {
-  "titulo": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+  "titulo": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
   "fonte": "BBC News",
   "idioma": "English",
   "data": "2026-12-16",
-  "resumo": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+  "resumo": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+  "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "titulo": "Acordo da Vale por Brumadinho não permite execução individual de indenização",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-16",
+  "resumo": "As vítimas do rompimento da barragem de Brumadinho (MG) não têm legitimidade para cobrar individualmente a indenização prevista no termo de ajustamento de conduta (TAC) firmado pela Vale com a Defensoria Pública de…",
+  "link": "https://conjur.com.br/2026-dez-16/vitimas-de-brumadinho-nao-podem-cobrar-indenizacao-de-forma-individual/"
+ },
+ {
+  "titulo": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+  "fonte": "BBC News",
+  "idioma": "English",
+  "data": "2026-12-16",
+  "resumo": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+  "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "titulo": "Quem autorizou o STF a julgar a perda do cargo de todos os juízes?",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-16",
+  "resumo": "A extinção da aposentadoria compulsória como sanção disciplinar de magistrados representa um avanço republicano, sobretudo diante da dificuldade de justificar a concessão de aposentadoria como consequência de infrações…",
+  "link": "https://conjur.com.br/2026-dez-16/quem-autorizou-o-stf-a-julgar-a-perda-do-cargo-de-todos-os-juizes/"
+ },
+ {
+  "titulo": "STJ julga se tempo de domiciliar conta quando preso descumpriu condições",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-16",
+  "resumo": "A 3ª Seção do Superior Tribunal de Justiça vai definir se o tempo de prisão domiciliar deve ser computado como pena cumprida nos casos em que o preso descumpre as condições impostas. O colegiado afetou a questão de…",
+  "link": "https://conjur.com.br/2026-dez-16/stj-julga-se-tempo-de-domiciliar-conta-quando-preso-descumpriu-condicoes/"
+ },
+ {
+  "titulo": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-16",
+  "resumo": "A British court sentenced Robinson, whose real name is Stephen Yaxley-Lennon, for harassing two journalists.",
+  "link": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss"
+ },
+ {
+  "titulo": "Dino suspende diplomação de Deltan Dallagnol como senador pelo PR",
+  "fonte": "Agência Brasil",
+  "idioma": "Português",
+  "data": "2026-12-16",
+  "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), ordenou nesta quarta-feira (16) a suspensão da diplomação do ex-procurador Deltan Dallagnol (Novo) como senador eleito pelo Paraná. A cerimônia estava marcada…",
+  "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador-pelo-pr"
+ },
+ {
+  "titulo": "Cuba announces pardons for 709 prisoners ahead of Christmas",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-16",
+  "resumo": "Cuba announces pardons for 709 prisoners, citing health, behaviour and offence types ahead of Christmas celebrations.",
+  "link": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss"
+ },
+ {
+  "titulo": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+  "fonte": "BBC News",
+  "idioma": "English",
+  "data": "2026-12-16",
+  "resumo": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
  },
  {
-  "titulo": "De Mariana às enchentes do RS: ações de alta complexidade da Justiça Federal",
-  "fonte": "Conjur",
+  "titulo": "Toffoli nega liminar para adiar implementação de reforma tributária",
+  "fonte": "Agência Brasil",
   "idioma": "Português",
   "data": "2026-12-16",
-  "resumo": "*Reportagem publicada no Anuário da Justiça Federal 2026, lançado em 10 de dezembro no STJ. A edição está à venda na Livraria ConJur. Quase 323,5 mil acordos homologados e R$ 17 bilhões transacionados — tudo com o apoio…",
-  "link": "https://conjur.com.br/2026-dez-16/justica-federal-grandes-desastres-mariana-rs/"
+  "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou nesta quarta-feira (16) uma liminar (decisão provisória) para adiar a entrada em vigor de uma das principais etapas da reforma tributária, mantendo o…",
+  "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria"
  },
  {
-  "titulo": "Imunidade de ITBI alcança todo o capital integralizado, afirma juíza",
-  "fonte": "Conjur",
+  "titulo": "STF conclui julgamento sobre escala 5x2 com flexibilização de regra",
+  "fonte": "Agência Brasil",
   "idioma": "Português",
   "data": "2026-12-16",
-  "resumo": "Conforme a tese fixada pelo Supremo Tribunal Federal no julgamento do Tema 1.348, a imunidade do Imposto sobre Transmissão de Bens Imóveis (ITBI) na integralização de capital social não pode mais ser condicionada à…",
-  "link": "https://conjur.com.br/2026-dez-16/fisco-deve-comprovar-excedente-para-tributar-itbi-de-empresa-imune-diz-juiza/"
+  "resumo": "O plenário do Supremo Tribunal Federal (STF) decidiu, por 8 votos a 2, manter a entrada em vigor nesta quarta-feira (16) da nova escala 5x2, com cinco dias de trabalho e dois dias de folga na semana e uma jornada…",
+  "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-conclui-julgamento-sobre-escala-5x2-com-flexibilizacao-de-regra"
  },
  {
   "titulo": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
@@ -40,44 +104,12 @@
   "link": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel"
  },
  {
-  "titulo": "MP e Polícia Civil combatem tráfico de animais silvestres no Rio",
-  "fonte": "Agência Brasil",
-  "idioma": "Português",
-  "data": "2026-12-16",
-  "resumo": "O Ministério Público do Estado do Rio de Janeiro (MPRJ) e a Delegacia de Proteção ao Meio Ambiente (DPMA) da Polícia Civil realizaram, nessa terça-feira (15), uma ação para o cumprimento de 21 mandados de busca e…",
-  "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mp-e-policia-civil-combatem-trafico-de-animais-silvestres-no-rio"
- },
- {
-  "titulo": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-16",
-  "resumo": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.",
-  "link": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss"
- },
- {
-  "titulo": "Inconstitucionalidade na incidência de IBS e CBS sobre prestação de serviços por pessoas físicas",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-16",
-  "resumo": "A Emenda Constitucional 132/2023, embora tenha sido aprovada sob a promessa de simplificação do sistema tributário nacional, tornou-o certamente mais complexo. No plano infraconstitucional, a Lei Complementar 214/2025…",
-  "link": "https://conjur.com.br/2026-dez-16/incidencia-de-ibs-e-cbs-sobre-a-prestacao-de-servicos-por-pessoas-fisicas-inconstitucionalidade/"
- },
- {
   "titulo": "Estanho da Amazônia sob suspeita abastece gigante alemã Thyssenkrupp",
   "fonte": "DW Brasil",
   "idioma": "Português",
   "data": "2026-12-16",
   "resumo": "Investigação da DW e Repórter Brasil mostra que siderúrgica alemã continuou importando minério mesmo após denúncias de contaminação de rios em território indígena.",
   "link": "https://www.dw.com/pt-br/estanho-da-amazônia-sob-suspeita-abastece-gigante-alemã-thyssenkrupp/a-80231253?maca=bra-rss-br-all-1030-rdf"
- },
- {
-  "titulo": "Genocide is Israel’s crime, not Netanyahu’s alone",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-16",
-  "resumo": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
-  "link": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss"
  },
  {
   "titulo": "Israel’s new security minister vows prison reforms amid scabies outbreak",
@@ -88,14 +120,6 @@
   "link": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak"
  },
  {
-  "titulo": "Supremo nega pedido por segundo turno nas eleições do Rio de Janeiro",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-16",
-  "resumo": "Uma Arguição de Descumprimento de Preceito Fundamental não pode ser usada para recorrer de decisão judicial se as instâncias recursais do tribunal anterior não tiverem se esgotado. Neste caso, havendo embargos de…",
-  "link": "https://conjur.com.br/2026-dez-15/stf-forma-maioria-para-negar-realizacao-de-2o-turno-nas-eleicoes-do-rj/"
- },
- {
   "titulo": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
   "fonte": "BBC News",
   "idioma": "English",
@@ -104,28 +128,12 @@
   "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss"
  },
  {
-  "titulo": "Russia and Ukraine begin largest prisoner exchange of the war",
-  "fonte": "BBC News",
-  "idioma": "English",
-  "data": "2026-12-15",
-  "resumo": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-  "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
- },
- {
   "titulo": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
   "fonte": "BBC News",
   "idioma": "English",
   "data": "2026-12-15",
   "resumo": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
   "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss"
- },
- {
-  "titulo": "UN decries Haiti raids that killed nearly 300 people",
-  "fonte": "BBC News",
-  "idioma": "English",
-  "data": "2026-12-15",
-  "resumo": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
-  "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss"
  },
  {
   "titulo": "AfD premier plans office to organise 'remigration' from eastern German state",
@@ -182,13 +190,5 @@
   "data": "2026-12-14",
   "resumo": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts…",
   "link": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told"
- },
- {
-  "titulo": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
-  "fonte": "UN News",
-  "idioma": "English",
-  "data": "2026-12-11",
-  "resumo": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN…",
-  "link": "https://news.un.org/feed/view/en/story/2026/12/1168993"
  }
 ]
