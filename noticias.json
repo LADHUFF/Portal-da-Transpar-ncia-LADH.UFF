@@ -1,5 +1,29 @@
 [
  {
+  "titulo": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-16",
+  "resumo": "Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss"
+ },
+ {
+  "titulo": "Supremo forma maioria para negar segundo turno nas eleições do Rio de Janeiro",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-16",
+  "resumo": "O Supremo Tribunal Federal formou maioria, na noite desta terça-feira (15/12), para rejeitar um pedido de segundo turno nas eleições para o governo do Rio de Janeiro. O caso é analisado em sessão do Plenário virtual que…",
+  "link": "https://conjur.com.br/2026-dez-15/stf-forma-maioria-para-negar-realizacao-de-2o-turno-nas-eleicoes-do-rj/"
+ },
+ {
+  "titulo": "Juiz que recebe denúncia sem atuar no inquérito pode julgar ação penal, diz TRF-1",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-16",
+  "resumo": "A 2ª Seção do Tribunal Regional Federal da 1ª Região declarou a 12ª Vara Federal do Distrito Federal competente para julgar uma ação penal por calúnia movida pelo Ministério Público Federal. O colegiado resolveu um…",
+  "link": "https://conjur.com.br/2026-dez-15/juiz-que-recebe-denuncia-sem-atuar-no-inquerito-pode-julgar-a-acao-penal/"
+ },
+ {
   "titulo": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
   "fonte": "BBC News",
   "idioma": "English",
@@ -54,38 +78,6 @@
   "data": "2026-12-15",
   "resumo": "A previdência e a assistência social constituem direitos fundamentais assegurados expressamente no artigo 6º, da Constituição. Sua finalidade é proteger as pessoas diante de contingências que comprometem a subsistência…",
   "link": "https://conjur.com.br/2026-dez-15/cnj-e-o-tratamento-adequado-dos-conflitos-previdenciarios-e-assistenciais/"
- },
- {
-  "titulo": "CCTV footage of teen suspects on subway before fatal attack on Chinese immi",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-15",
-  "resumo": "Newly released surveillance footage shows the moments before a fatal attack on Chinese immigrant chef Jie Cai Liang.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/cctv-footage-of-teen-suspects-on-subway-before-fatal-attack-on-chinese-immi?traffic_source=rss"
- },
- {
-  "titulo": "Fux retira de pauta julgamento sobre afastamento de diretor-geral da PF",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-15",
-  "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal, retirou da pauta da 2ª Turma da corte, nesta terça-feira (15/12), a continuidade do julgamento sobre o afastamento do diretor-geral da Polícia Federal, Andrei Rodrigues…",
-  "link": "https://conjur.com.br/2026-dez-15/fux-retira-de-pauta-julgamento-sobre-afastamento-de-diretor-geral-da-pf/"
- },
- {
-  "titulo": "Russia and Ukraine free 1,000 prisoners of war",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-15",
-  "resumo": "Russia and Ukraine released 1,000 prisoners of war in Belarus following mediation by the US and the UAE.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss"
- },
- {
-  "titulo": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-15",
-  "resumo": "Israeli forces killed Abdulkarim Saqqa by beating him during a raid of the Balata refugee camp in eastern Nablus.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss"
  },
  {
   "titulo": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
@@ -190,5 +182,13 @@
   "data": "2026-12-10",
   "resumo": "The international community must invest more in preventing genocide amid rising global tensions, rapid technological change and challenges to the international legal order, the UN’s Special Adviser on the Prevention of…",
   "link": "https://news.un.org/feed/view/en/story/2026/12/1168982"
+ },
+ {
+  "titulo": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+  "fonte": "UN News",
+  "idioma": "English",
+  "data": "2026-12-10",
+  "resumo": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure. The warning issued on…",
+  "link": "https://news.un.org/feed/view/en/story/2026/12/1168981"
  }
 ]
