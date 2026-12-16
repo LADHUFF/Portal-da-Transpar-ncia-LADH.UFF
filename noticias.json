@@ -1,27 +1,99 @@
 [
  {
-  "titulo": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+  "titulo": "Indigenous protesters storm Indian state parliament",
   "fonte": "Al Jazeera",
   "idioma": "English",
   "data": "2026-12-16",
-  "resumo": "Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss"
+  "resumo": "Indigenous protesters stormed the Chhattisgarh Legislative Assembly in India.",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/indigenous-protesters-storm-indian-state-parliament?traffic_source=rss"
  },
  {
-  "titulo": "Supremo forma maioria para negar segundo turno nas eleições do Rio de Janeiro",
+  "titulo": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+  "fonte": "BBC News",
+  "idioma": "English",
+  "data": "2026-12-16",
+  "resumo": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+  "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "titulo": "De Mariana às enchentes do RS: ações de alta complexidade da Justiça Federal",
   "fonte": "Conjur",
   "idioma": "Português",
   "data": "2026-12-16",
-  "resumo": "O Supremo Tribunal Federal formou maioria, na noite desta terça-feira (15/12), para rejeitar um pedido de segundo turno nas eleições para o governo do Rio de Janeiro. O caso é analisado em sessão do Plenário virtual que…",
+  "resumo": "*Reportagem publicada no Anuário da Justiça Federal 2026, lançado em 10 de dezembro no STJ. A edição está à venda na Livraria ConJur. Quase 323,5 mil acordos homologados e R$ 17 bilhões transacionados — tudo com o apoio…",
+  "link": "https://conjur.com.br/2026-dez-16/justica-federal-grandes-desastres-mariana-rs/"
+ },
+ {
+  "titulo": "Imunidade de ITBI alcança todo o capital integralizado, afirma juíza",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-16",
+  "resumo": "Conforme a tese fixada pelo Supremo Tribunal Federal no julgamento do Tema 1.348, a imunidade do Imposto sobre Transmissão de Bens Imóveis (ITBI) na integralização de capital social não pode mais ser condicionada à…",
+  "link": "https://conjur.com.br/2026-dez-16/fisco-deve-comprovar-excedente-para-tributar-itbi-de-empresa-imune-diz-juiza/"
+ },
+ {
+  "titulo": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
+  "fonte": "The Guardian",
+  "idioma": "English",
+  "data": "2026-12-16",
+  "resumo": "Senators ask court to reject US bid to dismiss case that invokes Leahy law barring aid to foreign security forces that commit human rights violations Three Democratic senators have urged a federal judge to let…",
+  "link": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel"
+ },
+ {
+  "titulo": "MP e Polícia Civil combatem tráfico de animais silvestres no Rio",
+  "fonte": "Agência Brasil",
+  "idioma": "Português",
+  "data": "2026-12-16",
+  "resumo": "O Ministério Público do Estado do Rio de Janeiro (MPRJ) e a Delegacia de Proteção ao Meio Ambiente (DPMA) da Polícia Civil realizaram, nessa terça-feira (15), uma ação para o cumprimento de 21 mandados de busca e…",
+  "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mp-e-policia-civil-combatem-trafico-de-animais-silvestres-no-rio"
+ },
+ {
+  "titulo": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-16",
+  "resumo": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.",
+  "link": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss"
+ },
+ {
+  "titulo": "Inconstitucionalidade na incidência de IBS e CBS sobre prestação de serviços por pessoas físicas",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-16",
+  "resumo": "A Emenda Constitucional 132/2023, embora tenha sido aprovada sob a promessa de simplificação do sistema tributário nacional, tornou-o certamente mais complexo. No plano infraconstitucional, a Lei Complementar 214/2025…",
+  "link": "https://conjur.com.br/2026-dez-16/incidencia-de-ibs-e-cbs-sobre-a-prestacao-de-servicos-por-pessoas-fisicas-inconstitucionalidade/"
+ },
+ {
+  "titulo": "Estanho da Amazônia sob suspeita abastece gigante alemã Thyssenkrupp",
+  "fonte": "DW Brasil",
+  "idioma": "Português",
+  "data": "2026-12-16",
+  "resumo": "Investigação da DW e Repórter Brasil mostra que siderúrgica alemã continuou importando minério mesmo após denúncias de contaminação de rios em território indígena.",
+  "link": "https://www.dw.com/pt-br/estanho-da-amazônia-sob-suspeita-abastece-gigante-alemã-thyssenkrupp/a-80231253?maca=bra-rss-br-all-1030-rdf"
+ },
+ {
+  "titulo": "Genocide is Israel’s crime, not Netanyahu’s alone",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-16",
+  "resumo": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
+  "link": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss"
+ },
+ {
+  "titulo": "Israel’s new security minister vows prison reforms amid scabies outbreak",
+  "fonte": "The Guardian",
+  "idioma": "English",
+  "data": "2026-12-16",
+  "resumo": "Exclusive: Yair Golan to review detention policy after abuse of Palestinians normalised under far-right predecessor Israel’s new security minister has committed to improving conditions in prisons, as the country’s…",
+  "link": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak"
+ },
+ {
+  "titulo": "Supremo nega pedido por segundo turno nas eleições do Rio de Janeiro",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-16",
+  "resumo": "Uma Arguição de Descumprimento de Preceito Fundamental não pode ser usada para recorrer de decisão judicial se as instâncias recursais do tribunal anterior não tiverem se esgotado. Neste caso, havendo embargos de…",
   "link": "https://conjur.com.br/2026-dez-15/stf-forma-maioria-para-negar-realizacao-de-2o-turno-nas-eleicoes-do-rj/"
- },
- {
-  "titulo": "Juiz que recebe denúncia sem atuar no inquérito pode julgar ação penal, diz TRF-1",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-16",
-  "resumo": "A 2ª Seção do Tribunal Regional Federal da 1ª Região declarou a 12ª Vara Federal do Distrito Federal competente para julgar uma ação penal por calúnia movida pelo Ministério Público Federal. O colegiado resolveu um…",
-  "link": "https://conjur.com.br/2026-dez-15/juiz-que-recebe-denuncia-sem-atuar-no-inquerito-pode-julgar-a-acao-penal/"
  },
  {
   "titulo": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
@@ -32,52 +104,12 @@
   "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss"
  },
  {
-  "titulo": "União não precisa ser incluída em ações judiciais que pedem cirurgias pelo SUS",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-15",
-  "resumo": "Por unanimidade, a 1ª Turma do Supremo Tribunal Federal decidiu que não é obrigatório incluir a União como ré em ações judiciais que pedem cirurgias e procedimentos médicos pelo Sistema Único de Saúde (SUS). Na sessão…",
-  "link": "https://conjur.com.br/2026-dez-15/uniao-nao-precisa-ser-incluida-em-acoes-judiciais-que-pedem-cirurgias-pelo-sus/"
- },
- {
-  "titulo": "Inaplicabilidade da Súmula 291/TST e do Tema 137/STF à supressão de horas extras na EC nº 141",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-15",
-  "resumo": "A transição estrutural imposta pela Emenda Constitucional nº 141/2026 — que alterou o patamar constitucional da jornada de trabalho ao estabelecer a duração normal máxima de 44 horas semanais acompanhada de dois dias de…",
-  "link": "https://conjur.com.br/2026-dez-15/inaplicabilidade-da-sumula-291-do-tst/"
- },
- {
-  "titulo": "Com Cármem Lúcia a favor, votação da Dosimetria fica 7 a 0 no STF",
-  "fonte": "Agência Brasil",
-  "idioma": "Português",
-  "data": "2026-12-15",
-  "resumo": "A ministra Cármen Lúcia, do Supremo Tribunal Federal (STF), acompanhou a maioria da Corte e votou pela constitucionalidade da Lei da Dosimetria (Lei 15.402/2026) . O voto da ministra foi depositado nesta terça-feira…",
-  "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/com-carmem-lucia-favor-votacao-da-dosimemtria-fica-7-0-no-stf"
- },
- {
-  "titulo": "STF proíbe pagamento de auxílio-transporte a juízes e membros do MP do Rio",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-15",
-  "resumo": "Em sessão virtual, o Plenário do Supremo Tribunal Federal decidiu que juízes e membros do Ministério Público do Rio de Janeiro não podem receber auxílio mensal para custear o deslocamento entre a residência e o local de…",
-  "link": "https://conjur.com.br/2026-dez-15/stf-proibe-pagamento-de-auxilio-transporte-a-juizes-e-membros-do-mp-do-rio/"
- },
- {
   "titulo": "Russia and Ukraine begin largest prisoner exchange of the war",
   "fonte": "BBC News",
   "idioma": "English",
   "data": "2026-12-15",
   "resumo": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
- },
- {
-  "titulo": "CNJ e o tratamento adequado dos conflitos previdenciários e assistenciais",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-15",
-  "resumo": "A previdência e a assistência social constituem direitos fundamentais assegurados expressamente no artigo 6º, da Constituição. Sua finalidade é proteger as pessoas diante de contingências que comprometem a subsistência…",
-  "link": "https://conjur.com.br/2026-dez-15/cnj-e-o-tratamento-adequado-dos-conflitos-previdenciarios-e-assistenciais/"
  },
  {
   "titulo": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
@@ -110,22 +142,6 @@
   "data": "2026-12-15",
   "resumo": "Partido de ultradireita estreou controle do governo estadual na Saxônia Anhalt com moção para cancelar contrato de emissora pública regional, como parte de ofensiva contra sistema de mídia alemão concebido no pós-guerra.",
   "link": "https://www.dw.com/pt-br/afd-trava-guerra-contra-mídia-criada-para-reforçar-democracia-pós-1945/a-80228055?maca=bra-rss-br-all-1030-rdf"
- },
- {
-  "titulo": "Colômbia corta laços com Cuba e Nicarágua em aceno aos EUA de Trump",
-  "fonte": "DW Brasil",
-  "idioma": "Português",
-  "data": "2026-12-15",
-  "resumo": "Ao romper relações, presidente Abelardo de la Espriella cita violações de direitos humanos em \"regimes autoritários\". Ultradireitista vem redesenhando alianças de Bogotá com apoio da Casa Branca.",
-  "link": "https://www.dw.com/pt-br/colômbia-corta-laços-com-cuba-e-nicarágua-em-aceno-aos-eua-de-trump/a-80229053?maca=bra-rss-br-all-1030-rdf"
- },
- {
-  "titulo": "South Africa's top court strikes down rape law in landmark ruling on consent",
-  "fonte": "BBC News",
-  "idioma": "English",
-  "data": "2026-12-15",
-  "resumo": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
-  "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss"
  },
  {
   "titulo": "Após morte de Raoni, imprensa mundial destaca legado de sua luta",
@@ -174,21 +190,5 @@
   "data": "2026-12-11",
   "resumo": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN…",
   "link": "https://news.un.org/feed/view/en/story/2026/12/1168993"
- },
- {
-  "titulo": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
-  "fonte": "UN News",
-  "idioma": "English",
-  "data": "2026-12-10",
-  "resumo": "The international community must invest more in preventing genocide amid rising global tensions, rapid technological change and challenges to the international legal order, the UN’s Special Adviser on the Prevention of…",
-  "link": "https://news.un.org/feed/view/en/story/2026/12/1168982"
- },
- {
-  "titulo": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
-  "fonte": "UN News",
-  "idioma": "English",
-  "data": "2026-12-10",
-  "resumo": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure. The warning issued on…",
-  "link": "https://news.un.org/feed/view/en/story/2026/12/1168981"
  }
 ]
