@@ -1,11 +1,91 @@
 [
  {
-  "titulo": "Fux derruba decisão de Dino e determina diplomação de Deltan ao Senado",
+  "titulo": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-17",
+  "resumo": "Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.",
+  "link": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss"
+ },
+ {
+  "titulo": "STJ analisa se cabe auxílio-acidente por lesão sofrida ao cometer crime",
   "fonte": "Conjur",
   "idioma": "Português",
   "data": "2026-12-16",
-  "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal, suspendeu nesta quarta-feira (16/12) os efeitos da decisão do ministro Flávio Dino que havia impedido a diplomação do ex-procurador da República Deltan Dallagnol…",
-  "link": "https://conjur.com.br/2026-dez-16/fux-derruba-decisao-de-dino-e-determina-diplomacao-de-deltan-ao-senado/"
+  "resumo": "A 1ª Turma do Superior Tribunal de Justiça começou a julgar nesta terça-feira (15/12) se o INSS deve pagar auxílio-acidente ao segurado que se lesionou na tentativa de praticar um crime. Relator do recurso especial, o…",
+  "link": "https://conjur.com.br/2026-dez-16/stj-analisa-se-cabe-auxilio-por-lesao-ao-explodir-caixa-eletronico/"
+ },
+ {
+  "titulo": "Revogação de liminar sobre inelegibilidade impede diplomação de candidato eleito",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-16",
+  "resumo": "A revogação da decisão liminar que suspendia a inelegibilidade do candidato autoriza que o registro de sua candidatura seja indeferido e impede a diplomação. Essa conclusão é do Tribunal Regional Eleitoral de Roraima…",
+  "link": "https://conjur.com.br/2026-dez-16/revogacao-de-liminar-sobre-inelegibilidade-impede-diplomacao-de-eleito/"
+ },
+ {
+  "titulo": "STJ julga se condenação por associação ao tráfico afasta redutor de pena",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-16",
+  "resumo": "A 3ª Seção do Superior Tribunal de Justiça vai decidir se a condenação pelo delito de associação ao tráfico de drogas é suficiente para, por si só, afastar a incidência do redutor de pena chamado de tráfico…",
+  "link": "https://conjur.com.br/2026-dez-16/stj-julga-se-condenacao-por-associacao-ao-trafico-afasta-redutor-de-pena/"
+ },
+ {
+  "titulo": "Partidos questionam arrendondamento do TSE para aferir cláusula de barreira",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-16",
+  "resumo": "Oito partidos e federações ajuizaram no Supremo Tribunal Federal uma ação para questionar a decisão do Tribunal Superior Eleitoral que definiu critérios de arredondamento de percentuais de votos válidos para fins de…",
+  "link": "https://conjur.com.br/2026-dez-16/partidos-questionam-arrendondamento-do-tse-para-aferir-clausula-de-barreira/"
+ },
+ {
+  "titulo": "Estado brasileiro é condenado por falhas em caso de morte de bebês",
+  "fonte": "Agência Brasil",
+  "idioma": "Português",
+  "data": "2026-12-16",
+  "resumo": "A Corte Interamericana de Direitos Humanos (Corte IDH) tornou pública nesta quarta-feira (16) uma sentença responsabilizando o Estado brasileiro pelas violações de direitos humanos no caso relacionado às mortes de…",
+  "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/estado-brasileiro-e-condenado-por-falhas-em-caso-da-morte-de-bebes"
+ },
+ {
+  "titulo": "US to end temporary legal status for Sudan despite humanitarian disaster",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-16",
+  "resumo": "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme&#039;s original intent.",
+  "link": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss"
+ },
+ {
+  "titulo": "STJ desatou nós do Direito Societário, mas ligou alerta de minoritários",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-16",
+  "resumo": "A Lei 6.404/1976 completou 50 anos em 15 de dezembro, e o aniversário convida a um balanço do que os tribunais fizeram com o Direito Societário em 2026. O saldo é misto: o Superior Tribunal de Justiça desatou nós…",
+  "link": "https://conjur.com.br/2026-dez-16/stj-desatou-nos-do-direito-societario-mas-ligou-alerta-de-minoritarios/"
+ },
+ {
+  "titulo": "STF suspende julgamento sobre cigarros com aditivos para tentativa de acordo",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-16",
+  "resumo": "O Plenário do Supremo Tribunal Federal suspendeu, nesta quarta-feira (16/12), o julgamento que discute a competência da Agência Nacional de Vigilância Sanitária (Anvisa) para proibir a comercialização de cigarros com…",
+  "link": "https://conjur.com.br/2026-dez-16/stf-suspende-julgamento-sobre-cigarros-com-aditivos-para-tentativa-de-acordo/"
+ },
+ {
+  "titulo": "US Supreme Court to review E Jean Carroll judgement against Trump",
+  "fonte": "BBC News",
+  "idioma": "English",
+  "data": "2026-12-16",
+  "resumo": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+  "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "titulo": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-16",
+  "resumo": "High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.",
+  "link": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss"
  },
  {
   "titulo": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
@@ -16,62 +96,6 @@
   "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
  },
  {
-  "titulo": "Acordo da Vale por Brumadinho não permite execução individual de indenização",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-16",
-  "resumo": "As vítimas do rompimento da barragem de Brumadinho (MG) não têm legitimidade para cobrar individualmente a indenização prevista no termo de ajustamento de conduta (TAC) firmado pela Vale com a Defensoria Pública de…",
-  "link": "https://conjur.com.br/2026-dez-16/vitimas-de-brumadinho-nao-podem-cobrar-indenizacao-de-forma-individual/"
- },
- {
-  "titulo": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-  "fonte": "BBC News",
-  "idioma": "English",
-  "data": "2026-12-16",
-  "resumo": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-  "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
- },
- {
-  "titulo": "Quem autorizou o STF a julgar a perda do cargo de todos os juízes?",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-16",
-  "resumo": "A extinção da aposentadoria compulsória como sanção disciplinar de magistrados representa um avanço republicano, sobretudo diante da dificuldade de justificar a concessão de aposentadoria como consequência de infrações…",
-  "link": "https://conjur.com.br/2026-dez-16/quem-autorizou-o-stf-a-julgar-a-perda-do-cargo-de-todos-os-juizes/"
- },
- {
-  "titulo": "STJ julga se tempo de domiciliar conta quando preso descumpriu condições",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-16",
-  "resumo": "A 3ª Seção do Superior Tribunal de Justiça vai definir se o tempo de prisão domiciliar deve ser computado como pena cumprida nos casos em que o preso descumpre as condições impostas. O colegiado afetou a questão de…",
-  "link": "https://conjur.com.br/2026-dez-16/stj-julga-se-tempo-de-domiciliar-conta-quando-preso-descumpriu-condicoes/"
- },
- {
-  "titulo": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-16",
-  "resumo": "A British court sentenced Robinson, whose real name is Stephen Yaxley-Lennon, for harassing two journalists.",
-  "link": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss"
- },
- {
-  "titulo": "Dino suspende diplomação de Deltan Dallagnol como senador pelo PR",
-  "fonte": "Agência Brasil",
-  "idioma": "Português",
-  "data": "2026-12-16",
-  "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), ordenou nesta quarta-feira (16) a suspensão da diplomação do ex-procurador Deltan Dallagnol (Novo) como senador eleito pelo Paraná. A cerimônia estava marcada…",
-  "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador-pelo-pr"
- },
- {
-  "titulo": "Cuba announces pardons for 709 prisoners ahead of Christmas",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-16",
-  "resumo": "Cuba announces pardons for 709 prisoners, citing health, behaviour and offence types ahead of Christmas celebrations.",
-  "link": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss"
- },
- {
   "titulo": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
   "fonte": "BBC News",
   "idioma": "English",
@@ -80,20 +104,12 @@
   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
  },
  {
-  "titulo": "Toffoli nega liminar para adiar implementação de reforma tributária",
-  "fonte": "Agência Brasil",
-  "idioma": "Português",
+  "titulo": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+  "fonte": "UN News",
+  "idioma": "English",
   "data": "2026-12-16",
-  "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou nesta quarta-feira (16) uma liminar (decisão provisória) para adiar a entrada em vigor de uma das principais etapas da reforma tributária, mantendo o…",
-  "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria"
- },
- {
-  "titulo": "STF conclui julgamento sobre escala 5x2 com flexibilização de regra",
-  "fonte": "Agência Brasil",
-  "idioma": "Português",
-  "data": "2026-12-16",
-  "resumo": "O plenário do Supremo Tribunal Federal (STF) decidiu, por 8 votos a 2, manter a entrada em vigor nesta quarta-feira (16) da nova escala 5x2, com cinco dias de trabalho e dois dias de folga na semana e uma jornada…",
-  "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-conclui-julgamento-sobre-escala-5x2-com-flexibilizacao-de-regra"
+  "resumo": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights…",
+  "link": "https://news.un.org/feed/view/en/story/2026/12/1169016"
  },
  {
   "titulo": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
@@ -126,22 +142,6 @@
   "data": "2026-12-16",
   "resumo": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
   "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss"
- },
- {
-  "titulo": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-  "fonte": "BBC News",
-  "idioma": "English",
-  "data": "2026-12-15",
-  "resumo": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-  "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss"
- },
- {
-  "titulo": "AfD premier plans office to organise 'remigration' from eastern German state",
-  "fonte": "BBC News",
-  "idioma": "English",
-  "data": "2026-12-15",
-  "resumo": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
-  "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
  },
  {
   "titulo": "AfD trava guerra contra mídia criada para reforçar democracia pós-1945",
