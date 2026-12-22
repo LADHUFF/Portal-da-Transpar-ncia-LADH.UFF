@@ -1,5 +1,45 @@
 [
  {
+  "titulo": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
+  "fonte": "The Guardian",
+  "idioma": "English",
+  "data": "2026-12-22",
+  "resumo": "UN panel says moving the 11 men to Yemen despite the dire security conditions would put their lives at grave risk A UN panel of human rights experts has called on Oman to halt the proposed deportation of 11 former…",
+  "link": "https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis"
+ },
+ {
+  "titulo": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-22",
+  "resumo": "Revised document sets out rules for Claude when working with other AI systems.",
+  "link": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss"
+ },
+ {
+  "titulo": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-22",
+  "resumo": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
+  "link": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss"
+ },
+ {
+  "titulo": "Cueva acolhe pedido para investigar redução de frota de ônibus nas eleições",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-22",
+  "resumo": "O corregedor-geral da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva, determinou a abertura de investigação judicial eleitoral para apurar se a redução da frota de ônibus em Salvador no dia do segundo turno das…",
+  "link": "https://conjur.com.br/2026-dez-21/cueva-acolhe-pedido-para-investigar-possivel-reducao-de-frota-de-onibus-nas-eleicoes/"
+ },
+ {
+  "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
+  "fonte": "Agência Brasil",
+  "idioma": "Português",
+  "data": "2026-12-21",
+  "resumo": "Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF). O ministro Flávio Dino pediu…",
+  "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
+ },
+ {
   "titulo": "STF aprova súmula vinculante contra ‘pautas-bomba’ do Congresso Nacional",
   "fonte": "Conjur",
   "idioma": "Português",
@@ -56,28 +96,12 @@
   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss"
  },
  {
-  "titulo": "Gilmar Mendes vota contra guerra de decisões monocráticas no STF",
-  "fonte": "Agência Brasil",
-  "idioma": "Português",
-  "data": "2026-12-21",
-  "resumo": "O ministro do Supremo Tribunal Federal (STF) Gilmar Mendes votou contra decisões monocráticas que cassem decisões anteriores de outros ministros da Corte. O julgamento sobre os limites das decisões monocráticas –…",
-  "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf"
- },
- {
   "titulo": "Gilmar vota para impedir que ministros do STF derrubem decisões de seus pares",
   "fonte": "Conjur",
   "idioma": "Português",
   "data": "2026-12-21",
   "resumo": "A inexistência de hierarquia entre os ministros do Supremo Tribunal Federal, a garantia constitucional do juiz natural e a necessidade de preservação da colegialidade impedem que um integrante da corte se valha de…",
   "link": "https://conjur.com.br/2026-dez-21/gilmar-vota-para-impedir-que-ministros-do-stf-derrubem-decisoes-de-seus-pares/"
- },
- {
-  "titulo": "Venezuela’s jailed dissidents absent from Christmas celebrations",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-21",
-  "resumo": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss"
  },
  {
   "titulo": "2026 no Tributário: o direito reconhecido e o desafio de fazê-lo valer",
@@ -94,14 +118,6 @@
   "data": "2026-12-21",
   "resumo": "O ministro Gilmar Mendes, do Supremo Tribunal Federal, homologou o acordo firmado entre a União e o estado de Rondônia que estabelece em R$ 1 bilhão o valor definitivo da obrigação pecuniária do governo federal com o…",
   "link": "https://conjur.com.br/2026-dez-21/gilmar-homologa-acordo-de-r-1-bilhao-entre-a-uniao-e-o-estado-de-rondonia/"
- },
- {
-  "titulo": "Toffoli homologa acordo que adia implementação da reforma tributária para março",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-21",
-  "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal, homologou nesta segunda-feira (21/12) um acordo firmado entre a União, o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e entidades representativas do setor…",
-  "link": "https://conjur.com.br/2026-dez-21/toffoli-homologa-acordo-que-adia-implementacao-da-reforma-tributaria-para-marco/"
  },
  {
   "titulo": "Ucraniano de 102 anos lembra fome sob Stalin que matou milhões",
@@ -174,21 +190,5 @@
   "data": "2026-12-16",
   "resumo": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights…",
   "link": "https://news.un.org/feed/view/en/story/2026/12/1169016"
- },
- {
-  "titulo": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
-  "fonte": "The Guardian",
-  "idioma": "English",
-  "data": "2026-12-16",
-  "resumo": "Senators ask court to reject US bid to dismiss case that invokes Leahy law barring aid to foreign security forces that commit human rights violations Three Democratic senators have urged a federal judge to let…",
-  "link": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel"
- },
- {
-  "titulo": "Estanho da Amazônia sob suspeita abastece gigante alemã Thyssenkrupp",
-  "fonte": "DW Brasil",
-  "idioma": "Português",
-  "data": "2026-12-16",
-  "resumo": "Investigação da DW e Repórter Brasil mostra que siderúrgica alemã continuou importando minério mesmo após denúncias de contaminação de rios em território indígena.",
-  "link": "https://www.dw.com/pt-br/estanho-da-amazônia-sob-suspeita-abastece-gigante-alemã-thyssenkrupp/a-80231253?maca=bra-rss-br-all-1030-rdf"
  }
 ]
