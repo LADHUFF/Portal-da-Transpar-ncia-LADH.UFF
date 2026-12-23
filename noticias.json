@@ -1,5 +1,29 @@
 [
  {
+  "titulo": "Casos de omissão de fundamento viram brecha para filtro da relevância no STJ",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-23",
+  "resumo": "Ao colocar em prática, a partir de 2027, os julgamentos de relevância da questão de direito federal com efeitos apenas para o caso concreto, o Superior Tribunal de Justiça terá que lidar com uma grande brecha nesse…",
+  "link": "https://conjur.com.br/2026-dez-23/casos-de-omissao-de-fundamento-viram-brecha-para-filtro-da-relevancia-no-stj/"
+ },
+ {
+  "titulo": "Vereadores não podem criar 13º para o mesmo mandato, decide juiz",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-23",
+  "resumo": "Vereadores não podem criar o 13º subsídio para receber o valor no mesmo mandato em que a lei foi aprovada. A Constituição exige que essa modalidade de remuneração comece a ser paga na legislatura seguinte, em respeito…",
+  "link": "https://conjur.com.br/2026-dez-23/vereadores-nao-podem-criar-13o-para-o-mesmo-mandato-decide-juiz/"
+ },
+ {
+  "titulo": "Inventário extrajudicial com testamento revogado: o que o CNJ não quis mudar",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-23",
+  "resumo": "A decisão do Conselho Nacional de Justiça de 18 de agosto de 2026 ficou conhecida como a decisão do ITCMD. No Pedido de Providências nº 0008622-24.2025.2.00.0000, relatado pelo ministro Mauro Campbell Marques, o…",
+  "link": "https://conjur.com.br/2026-dez-23/inventario-extrajudicial-com-testamento-revogado-o-que-o-cnj-nao-quis-mudar/"
+ },
+ {
   "titulo": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
   "fonte": "Al Jazeera",
   "idioma": "English",
@@ -48,30 +72,6 @@
   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais"
  },
  {
-  "titulo": "TST encerra 2026 com 578 mil julgamentos e acervo 2,7% menor",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-22",
-  "resumo": "O Tribunal Superior do Trabalho julgou 578.511 processos em 2026, 12,9% a mais do que no ano anterior, e reduziu seu acervo em 2,7%. Os dados foram apresentados pelo presidente do tribunal, ministro Vieira de Mello…",
-  "link": "https://conjur.com.br/2026-dez-22/tst-encerra-2026-com-578-mil-julgamentos-e-acervo-27-menor/"
- },
- {
-  "titulo": "Comissária não tem direito a indenização por ar-condicionado desligado em aeronave",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-22",
-  "resumo": "A 2ª Turma do Tribunal Superior do Trabalho negou provimento ao recurso de uma comissária de bordo de uma companhia aérea que pedia indenização por danos morais pela falta de ar-condicionado dentro das aeronaves durante…",
-  "link": "https://conjur.com.br/2026-dez-22/comissaria-nao-tem-direito-a-indenizacao-por-ar-condicionado-desligado-em-aeronave/"
- },
- {
-  "titulo": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-  "fonte": "BBC News",
-  "idioma": "English",
-  "data": "2026-12-22",
-  "resumo": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-  "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss"
- },
- {
   "titulo": "Merz rejeita criar comissão para estudar potencial proibição da AfD",
   "fonte": "DW Brasil",
   "idioma": "Português",
@@ -102,14 +102,6 @@
   "data": "2026-12-20",
   "resumo": "The ECHR provides an incontrovertible historical record to which we can turn when there is the political will, writes Philip Leach Your delving into the National Archives underscores two lessons to remember about human…",
   "link": "https://www.theguardian.com/law/2026/dec/20/we-must-support-the-european-court-of-human-rights"
- },
- {
-  "titulo": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-  "fonte": "BBC News",
-  "idioma": "English",
-  "data": "2026-12-19",
-  "resumo": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-  "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
  },
  {
   "titulo": "O legado de resistência de Raoni para a luta dos povos indígenas",
@@ -190,5 +182,13 @@
   "data": "2026-12-14",
   "resumo": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts…",
   "link": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told"
+ },
+ {
+  "titulo": "No Dia dos Direitos Humanos, ONU ressalta “bússola moral” pela justiça e paz",
+  "fonte": "ONU News",
+  "idioma": "Português",
+  "data": "2026-12-10",
+  "resumo": "Mensagem pela data enfatiza ataques deliberados e pede união global em defesa de valores fundamentais; vigilância crescente, repressão a protestos e retrocessos na igualdade de gênero e racial ameaçam bilhões de…",
+  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855134"
  }
 ]
