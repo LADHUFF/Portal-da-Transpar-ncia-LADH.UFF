@@ -1,19 +1,43 @@
 [
  {
-  "titulo": "US judge halts Trump administration’s bid to expel Somali refugees",
+  "titulo": "Missão de Apuração sobre Irã alerta para aumento da repressão",
+  "fonte": "ONU News",
+  "idioma": "Português",
+  "data": "2026-12-24",
+  "resumo": "Especialistas em direitos humanos divulgam comunicado um ano após protestos sobre crise econômica e a resposta brutal do governo; autoridades usam confrontos com Estados Unidos e Israel como “pretexto” para impor leis…",
+  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855237"
+ },
+ {
+  "titulo": "Padrão de Alexandre pode limitar dosimetria aplicada a Bolsonaro e ‘núcleo crucial’",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-24",
+  "resumo": "O mesmo padrão rigoroso aplicado pelo ministro Alexandre de Moraes, do Supremo Tribunal Federal, para rever as penas de condenados a sanções menores pelos atos golpistas tende a ser adotado para limitar a redução da…",
+  "link": "https://conjur.com.br/2026-dez-24/padrao-de-alexandre-pode-limitar-dosimetria-aplicada-a-bolsonaro-e-nucleo-crucial/"
+ },
+ {
+  "titulo": "Steinmeier: \"Democracia alemã é mais forte do que muitos pensam\"",
+  "fonte": "DW Brasil",
+  "idioma": "Português",
+  "data": "2026-12-24",
+  "resumo": "Em seu último discurso de Natal, presidente da Alemanha destaca papel da solidariedade e do engajamento dos cidadãos na defesa da democracia, em meio a preocupações com a segurança europeia e o avanço da ultradireita.",
+  "link": "https://www.dw.com/pt-br/steinmeier-democracia-alemã-é-mais-forte-do-que-muitos-pensam/a-80291884?maca=bra-rss-br-all-1030-rdf"
+ },
+ {
+  "titulo": "South Korean students protest against chief justice’s impeachment",
   "fonte": "Al Jazeera",
   "idioma": "English",
   "data": "2026-12-24",
-  "resumo": "Campaigners welcome stay order, describing the administration&#039;s bid to expel Somali refugees as a &#039;baseless attack&#039;.",
-  "link": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss"
+  "resumo": "The South Korean president&#039;s popularity ratings have fallen in the wake of the impeachment.",
+  "link": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss"
  },
  {
-  "titulo": "STF proíbe restrição do acesso de mulheres a cursos e estágios da Aeronáutica",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-23",
-  "resumo": "A natureza operacional das atividades militares, por si só, não justifica a reserva de vagas exclusivamente a homens. Distinções entre candidatos em razão do sexo devem estar previstas em lei e amparadas em critérios…",
-  "link": "https://conjur.com.br/2026-dez-23/stf-proibe-restricao-de-acesso-de-mulheres-a-cursos-e-estagios-da-aeronautica/"
+  "titulo": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-24",
+  "resumo": "Refugees collected testimonies of Myanmar&#039;s atrocities and travelled from Bangladeshi camps to The Hague for the trial.",
+  "link": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss"
  },
  {
   "titulo": "Fachin: ameaças a membros do STF afrontam independência do Judiciário",
@@ -24,46 +48,6 @@
   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-ameacas-membros-do-stf-afrontam-independencia-do-judiciario"
  },
  {
-  "titulo": "STF garante aposentadoria diferenciada a mulheres da Polícia Civil de SP",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-23",
-  "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal, suspendeu regras da reforma da Previdência do estado de São Paulo que igualaram os critérios de aposentadoria de policiais civis homens e mulheres. A liminar…",
-  "link": "https://conjur.com.br/2026-dez-23/stf-garante-aposentadoria-diferenciada-a-mulheres-da-policia-civil-de-sp/"
- },
- {
-  "titulo": "Guardas ou polícias municipais: desafios da transição após a EC 142/26",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-23",
-  "resumo": "A Emenda Constitucional nº 142/2026 inaugura uma nova etapa para a segurança pública municipal. Ao inserir as polícias municipais no desenho constitucional e estabelecer requisitos para sua criação, a mudança impõe aos…",
-  "link": "https://conjur.com.br/2026-dez-23/guardas-ou-policias-municipais-desafios-da-transicao-apos-a-ec-142-26/"
- },
- {
-  "titulo": "South Korean students protest ousting of Supreme Court chief justice",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-23",
-  "resumo": "Thousands of South Korean students protest the government&#039;s push to oust the Supreme Court chief justice.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss"
- },
- {
-  "titulo": "Mendonça defende remessa de ação a juízo competente quando STF não puder julgá-la",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-23",
-  "resumo": "O reconhecimento da incompetência absoluta do Supremo Tribunal Federal para processar e julgar uma ação de rito ordinário deve resultar na remessa dos autos ao juízo competente, e não simplesmente no encerramento do…",
-  "link": "https://conjur.com.br/2026-dez-23/mendonca-defende-remessa-de-acao-a-juizo-competente-quando-stf-nao-puder-julga-la/"
- },
- {
-  "titulo": "Beirut port blast: Are victims’ families closer to justice?",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-23",
-  "resumo": "A Lebanese judge has indicted more than 50 people, but the families could still wait years for a verdict.",
-  "link": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss"
- },
- {
   "titulo": "AfD nomeia condenado por atropelar manifestante a chefia de gabinete",
   "fonte": "DW Brasil",
   "idioma": "Português",
@@ -72,44 +56,12 @@
   "link": "https://www.dw.com/pt-br/afd-nomeia-condenado-por-atropelar-manifestante-a-chefia-de-gabinete/a-80289930?maca=bra-rss-br-all-1030-rdf"
  },
  {
-  "titulo": "Supremo valida lei que atualizou custas judiciais no Maranhão",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-23",
-  "resumo": "O Plenário do Supremo Tribunal Federal declarou constitucional a lei do Maranhão que atualiza os valores das custas judiciais nos tribunais do estado. A decisão foi tomada no julgamento de uma ação direta de…",
-  "link": "https://conjur.com.br/2026-dez-23/supremo-valida-lei-que-atualizou-custas-judiciais-no-maranhao/"
- },
- {
-  "titulo": "Trafegar em área de ocorrência policial não é motivo para abordagem e revista",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-23",
-  "resumo": "O fato de alguém trafegar nas proximidades de local de atuação policial voltada à recuperação de veículo furtado não é suficiente para autorizar busca pessoal e veicular. A conclusão é da 5ª Turma do Superior Tribunal…",
-  "link": "https://conjur.com.br/2026-dez-23/trafegar-em-area-de-ocorrencia-policial-nao-autoriza-abordagem-e-revista/"
- },
- {
   "titulo": "Sírias vivem há semanas em \"limbo\" no aeroporto de Munique",
   "fonte": "DW Brasil",
   "idioma": "Português",
   "data": "2026-12-23",
   "resumo": "Mulher síria e sua filha de 4 anos estão retidas desde 14 de novembro na área de trânsito do aeroporto alemão, em meio a uma disputa judicial e tentativa fracassada de deportação. Conselho de refugiados critica condições",
   "link": "https://www.dw.com/pt-br/sírias-vivem-há-semanas-em-limbo-no-aeroporto-de-munique/a-80288044?maca=bra-rss-br-all-1030-rdf"
- },
- {
-  "titulo": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-  "fonte": "BBC News",
-  "idioma": "English",
-  "data": "2026-12-23",
-  "resumo": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
-  "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss"
- },
- {
-  "titulo": "Merz rejeita criar comissão para estudar potencial proibição da AfD",
-  "fonte": "DW Brasil",
-  "idioma": "Português",
-  "data": "2026-12-22",
-  "resumo": "Proposta apoiada pela maioria dos estados alemães reage à ascensão da ultradireita a governo estadual. Para chanceler federal, partido deve ser derrotado nas urnas, e não na Justiça.",
-  "link": "https://www.dw.com/pt-br/merz-rejeita-criar-comissão-para-estudar-potencial-proibição-da-afd/a-80278998?maca=bra-rss-br-all-1030-rdf"
  },
  {
   "titulo": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
@@ -128,14 +80,6 @@
   "link": "https://www.theguardian.com/law/2026/dec/20/we-must-support-the-european-court-of-human-rights"
  },
  {
-  "titulo": "The courage to speak out and defend human rights",
-  "fonte": "UN News",
-  "idioma": "English",
-  "data": "2026-12-20",
-  "resumo": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
-  "link": "https://news.un.org/feed/view/en/story/2026/12/1169026"
- },
- {
   "titulo": "O legado de resistência de Raoni para a luta dos povos indígenas",
   "fonte": "DW Brasil",
   "idioma": "Português",
@@ -144,20 +88,12 @@
   "link": "https://www.dw.com/pt-br/o-legado-de-resistência-de-raoni-para-a-luta-dos-povos-indígenas/a-80261045?maca=bra-rss-br-all-1030-rdf"
  },
  {
-  "titulo": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-  "fonte": "UN News",
-  "idioma": "English",
+  "titulo": "Brasil tem que enfrentar desigualdades estruturais para vencer pobreza, diz relatora",
+  "fonte": "ONU News",
+  "idioma": "Português",
   "data": "2026-12-17",
-  "resumo": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
-  "link": "https://news.un.org/feed/view/en/story/2026/12/1169020"
- },
- {
-  "titulo": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-  "fonte": "UN News",
-  "idioma": "English",
-  "data": "2026-12-16",
-  "resumo": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights…",
-  "link": "https://news.un.org/feed/view/en/story/2026/12/1169016"
+  "resumo": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e…",
+  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855200"
  },
  {
   "titulo": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
@@ -184,11 +120,59 @@
   "link": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak"
  },
  {
+  "titulo": "Regime russo em escolas da Ucrânia foi crime contra humanidade, diz Comissão",
+  "fonte": "ONU News",
+  "idioma": "Português",
+  "data": "2026-12-15",
+  "resumo": "Segundo especialistas em direitos humanos, autoridades teriam praticado perseguição ao impor seu sistema pedagógico e uma educação patriótico-militar nas áreas ucranianas.",
+  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855173"
+ },
+ {
   "titulo": "Após morte de Raoni, imprensa mundial destaca legado de sua luta",
   "fonte": "DW Brasil",
   "idioma": "Português",
   "data": "2026-12-14",
   "resumo": "Veículos estrangeiros exaltam trajetória do cacique Kayapó e seu combate de décadas em defesa dos povos indígenas e pela Amazônia.",
   "link": "https://www.dw.com/pt-br/após-morte-de-raoni-imprensa-mundial-destaca-legado-de-sua-luta/a-80225149?maca=bra-rss-br-all-1030-rdf"
+ },
+ {
+  "titulo": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+  "fonte": "The Guardian",
+  "idioma": "English",
+  "data": "2026-12-14",
+  "resumo": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts…",
+  "link": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told"
+ },
+ {
+  "titulo": "No Dia dos Direitos Humanos, ONU ressalta “bússola moral” pela justiça e paz",
+  "fonte": "ONU News",
+  "idioma": "Português",
+  "data": "2026-12-10",
+  "resumo": "Mensagem pela data enfatiza ataques deliberados e pede união global em defesa de valores fundamentais; vigilância crescente, repressão a protestos e retrocessos na igualdade de gênero e racial ameaçam bilhões de…",
+  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855134"
+ },
+ {
+  "titulo": "Defensores de direitos humanos devem ser ouvidos, diz alto comissário da ONU",
+  "fonte": "ONU News",
+  "idioma": "Português",
+  "data": "2026-12-09",
+  "resumo": "Na véspera do Dia Mundial dos Direitos Humanos, Volker Turk fez balanço anual sobre o tema; ele homenageou todos que se arriscam para garantir dignidade, justiça e voz para vítimas de violações; discurso abordou…",
+  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855130"
+ },
+ {
+  "titulo": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
+  "fonte": "The Guardian",
+  "idioma": "English",
+  "data": "2026-12-06",
+  "resumo": "Ed Miliband urged to drop case against Kyaw Zwar Minn who refused to vacate London residence after backing Aung San Suu Kyi during 2021 military coup The UK’s prosecution of Myanmar’s ousted ambassador “undermines”…",
+  "link": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling"
+ },
+ {
+  "titulo": "Na ONU, Comitê contra a Tortura recomenda a Angola aperfeiçoamento legislativo",
+  "fonte": "ONU News",
+  "idioma": "Português",
+  "data": "2026-12-04",
+  "resumo": "Peritos independentes* pedem reforço de salvaguardas policiais, investigações livres, responsabilização e capacitação em direitos humanos; medidas incluem rever uso de equipamentos de controle de multidões e proibir…",
+  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855081"
  }
 ]
