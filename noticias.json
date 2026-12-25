@@ -1,11 +1,11 @@
 [
  {
-  "titulo": "Gaza’s Christians mark fourth Christmas amid genocide",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
+  "titulo": "O TST e o financiamento de atividades sindicais",
+  "fonte": "Conjur",
+  "idioma": "Português",
   "data": "2026-12-25",
-  "resumo": "Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss"
+  "resumo": "No último dia 25 de novembro, o Tribunal Pleno do Tribunal Superior do Trabalho enfrentou, no Tema 112, questão controvertida e relativa à contribuição de empresas para financiamento de atividades sindicais e decidiu de…",
+  "link": "https://conjur.com.br/2026-dez-25/o-tst-e-o-financiamento-de-atividades-sindicais/"
  },
  {
   "titulo": "Cuba vive clima de apreensão diante de rumores sobre ataque dos EUA",
@@ -40,28 +40,12 @@
   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida"
  },
  {
-  "titulo": "STJ julga se cremação exige prova de manifestação em vida",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-24",
-  "resumo": "A 4ª Turma do Superior Tribunal de Justiça registrou empate por dois votos a dois no julgamento que vai definir se a cremação de uma pessoa falecida exige prova de que ela manifestou expressamente essa vontade em vida…",
-  "link": "https://conjur.com.br/2026-dez-24/stj-julga-se-cremacao-exige-prova-de-manifestacao-em-vida/"
- },
- {
   "titulo": "Um Natal de muitas línguas e tradições em Berlim",
   "fonte": "DW Brasil",
   "idioma": "Português",
   "data": "2026-12-24",
   "resumo": "De refugiados sírios a estudantes coreanos e fiéis vietnamitas, cristãos de diferentes origens encontram nas igrejas da capital alemã um espaço para celebrar o Natal, preservar suas tradições e construir novos laços.",
   "link": "https://www.dw.com/pt-br/um-natal-de-muitas-línguas-e-tradições-em-berlim/a-80292880?maca=bra-rss-br-all-1030-rdf"
- },
- {
-  "titulo": "Holanda proíbe venda de óculos inteligentes da Meta",
-  "fonte": "DW Brasil",
-  "idioma": "Português",
-  "data": "2026-12-24",
-  "resumo": "Justiça do país europeu entendeu que uso de dispositivos pode provocar violação de privacidade. Organizações que moveram ação pela proibição celebram decisão. Outros países discutem banir equipamento.",
-  "link": "https://www.dw.com/pt-br/holanda-proíbe-venda-de-óculos-inteligentes-da-meta/a-80292901?maca=bra-rss-br-all-1030-rdf"
  },
  {
   "titulo": "Steinmeier: \"Democracia alemã é mais forte do que muitos pensam\"",
@@ -88,6 +72,14 @@
   "link": "https://www.dw.com/pt-br/sírias-vivem-há-semanas-em-limbo-no-aeroporto-de-munique/a-80288044?maca=bra-rss-br-all-1030-rdf"
  },
  {
+  "titulo": "Merz rejeita criar comissão para estudar potencial proibição da AfD",
+  "fonte": "DW Brasil",
+  "idioma": "Português",
+  "data": "2026-12-22",
+  "resumo": "Proposta apoiada pela maioria dos estados alemães reage à ascensão da ultradireita a governo estadual. Para chanceler federal, partido deve ser derrotado nas urnas, e não na Justiça.",
+  "link": "https://www.dw.com/pt-br/merz-rejeita-criar-comissão-para-estudar-potencial-proibição-da-afd/a-80278998?maca=bra-rss-br-all-1030-rdf"
+ },
+ {
   "titulo": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
   "fonte": "The Guardian",
   "idioma": "English",
@@ -102,6 +94,30 @@
   "data": "2026-12-20",
   "resumo": "The ECHR provides an incontrovertible historical record to which we can turn when there is the political will, writes Philip Leach Your delving into the National Archives underscores two lessons to remember about human…",
   "link": "https://www.theguardian.com/law/2026/dec/20/we-must-support-the-european-court-of-human-rights"
+ },
+ {
+  "titulo": "The courage to speak out and defend human rights",
+  "fonte": "UN News",
+  "idioma": "English",
+  "data": "2026-12-20",
+  "resumo": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
+  "link": "https://news.un.org/feed/view/en/story/2026/12/1169026"
+ },
+ {
+  "titulo": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+  "fonte": "UN News",
+  "idioma": "English",
+  "data": "2026-12-17",
+  "resumo": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
+  "link": "https://news.un.org/feed/view/en/story/2026/12/1169020"
+ },
+ {
+  "titulo": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+  "fonte": "UN News",
+  "idioma": "English",
+  "data": "2026-12-16",
+  "resumo": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights…",
+  "link": "https://news.un.org/feed/view/en/story/2026/12/1169016"
  },
  {
   "titulo": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
@@ -120,12 +136,36 @@
   "link": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak"
  },
  {
+  "titulo": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+  "fonte": "UN News",
+  "idioma": "English",
+  "data": "2026-12-14",
+  "resumo": "The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk said at the Interactive Dialogue on the human rights situation in Ukraine on…",
+  "link": "https://news.un.org/feed/view/en/story/2026/12/1169001"
+ },
+ {
   "titulo": "Human rights must not be afterthought in dealings with Gulf states, EU told",
   "fonte": "The Guardian",
   "idioma": "English",
   "data": "2026-12-14",
   "resumo": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts…",
   "link": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told"
+ },
+ {
+  "titulo": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
+  "fonte": "UN News",
+  "idioma": "English",
+  "data": "2026-12-11",
+  "resumo": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN…",
+  "link": "https://news.un.org/feed/view/en/story/2026/12/1168993"
+ },
+ {
+  "titulo": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+  "fonte": "UN News",
+  "idioma": "English",
+  "data": "2026-12-10",
+  "resumo": "The international community must invest more in preventing genocide amid rising global tensions, rapid technological change and challenges to the international legal order, the UN’s Special Adviser on the Prevention of…",
+  "link": "https://news.un.org/feed/view/en/story/2026/12/1168982"
  },
  {
   "titulo": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
