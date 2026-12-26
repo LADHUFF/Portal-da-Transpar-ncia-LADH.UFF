@@ -1,5 +1,37 @@
 [
  {
+  "titulo": "Sobreviventes da nova reforma tributária",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-26",
+  "resumo": "É fato reconhecido pela maioria dos tributaristas que a reforma tributária de 1965-1966 foi a melhor que já tivemos. Ela começou com a Emenda Constitucional nº 18/1965 e se completou com o Código Tributário Nacional…",
+  "link": "https://conjur.com.br/2026-dez-26/sobreviventes-da-nova-reforma-tributaria/"
+ },
+ {
+  "titulo": "STF invalida regras de Sergipe sobre adicional de ICMS para combate à pobreza",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-26",
+  "resumo": "O Plenário do Supremo Tribunal Federal declarou inconstitucional a cobrança, ocorrida entre abril e dezembro de 2023, de um adicional na alíquota do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) destinado ao…",
+  "link": "https://conjur.com.br/2026-dez-26/stf-invalida-regras-de-sergipe-sobre-adicional-de-icms-para-combate-a-pobreza/"
+ },
+ {
+  "titulo": "Acordo em jurisdição constitucional significa negociar a Constituição?",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-26",
+  "resumo": "Este foi um ano de grandes perdas para a pesquisa em Direito. Robert Alexy, João Maurício Adeodato, Richard Posner, Friedrich Müller e Jürgen Habermas se foram, mas as marcas de suas obras continuam, muitas vezes…",
+  "link": "https://conjur.com.br/2026-dez-26/acordo-em-jurisdicao-constitucional-significa-negociar-a-constituicao/"
+ },
+ {
+  "titulo": "Al Jazeera network banned from operating in Pakistan",
+  "fonte": "BBC News",
+  "idioma": "English",
+  "data": "2026-12-26",
+  "resumo": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+  "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
+ },
+ {
   "titulo": "O cerco internacional aos óculos inteligentes da Meta",
   "fonte": "DW Brasil",
   "idioma": "Português",
@@ -40,44 +72,12 @@
   "link": "https://conjur.com.br/2026-dez-25/stf-tem-cinco-votos-contra-defesa-obrigatoria-de-agentes-publicos-em-licitacoes/"
  },
  {
-  "titulo": "Locação por curta temporada em condomínio residencial: precedente da 2ª Seção e o Tema 1.443 do STJ",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-25",
-  "resumo": "A disseminação de plataformas digitais de hospedagem, como Airbnb e Booking, levou a 2ª Seção do Superior Tribunal de Justiça a enfrentar, em 2026, uma questão recorrente nos condomínios edilícios: a cláusula de…",
-  "link": "https://conjur.com.br/2026-dez-25/locacao-por-curta-temporada-em-condominio-residencial-precedente-da-2a-secao-e-o-tema-1-443-do-stj/"
- },
- {
-  "titulo": "Supremo rejeita ação do PL contra gestão fiscal do governo federal",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-25",
-  "resumo": "Sem analisar o mérito do pedido, o ministro Gilmar Mendes, do Supremo Tribunal Federal, rejeitou a ação em que o Partido Liberal (PL) questionava a condução da gestão fiscal do governo federal. Segundo o ministro, a…",
-  "link": "https://conjur.com.br/2026-dez-25/supremo-rejeita-acao-do-pl-contra-gestao-fiscal-do-governo-federal/"
- },
- {
-  "titulo": "STF modula decisão que afastou ICMS sobre subvenção da tarifa social de energia",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-25",
-  "resumo": "A decisão que afastou a incidência do ICMS sobre a subvenção econômica destinada à redução da tarifa de energia elétrica para consumidores de baixa renda deve produzir efeitos a partir da publicação da ata do julgamento…",
-  "link": "https://conjur.com.br/2026-dez-25/stf-modula-efeitos-de-decisao-que-afastou-icms-sobre-tarifa-social-de-energia/"
- },
- {
   "titulo": "Um Natal de muitas línguas e tradições em Berlim",
   "fonte": "DW Brasil",
   "idioma": "Português",
   "data": "2026-12-24",
   "resumo": "De refugiados sírios a estudantes coreanos e fiéis vietnamitas, cristãos de diferentes origens encontram nas igrejas da capital alemã um espaço para celebrar o Natal, preservar suas tradições e construir novos laços.",
   "link": "https://www.dw.com/pt-br/um-natal-de-muitas-línguas-e-tradições-em-berlim/a-80292880?maca=bra-rss-br-all-1030-rdf"
- },
- {
-  "titulo": "Steinmeier: \"Democracia alemã é mais forte do que muitos pensam\"",
-  "fonte": "DW Brasil",
-  "idioma": "Português",
-  "data": "2026-12-24",
-  "resumo": "Em seu último discurso de Natal, presidente da Alemanha destaca papel da solidariedade e do engajamento dos cidadãos na defesa da democracia, em meio a preocupações com a segurança europeia e o avanço da ultradireita.",
-  "link": "https://www.dw.com/pt-br/steinmeier-democracia-alemã-é-mais-forte-do-que-muitos-pensam/a-80291884?maca=bra-rss-br-all-1030-rdf"
  },
  {
   "titulo": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
@@ -134,6 +134,14 @@
   "data": "2026-12-14",
   "resumo": "Veículos estrangeiros exaltam trajetória do cacique Kayapó e seu combate de décadas em defesa dos povos indígenas e pela Amazônia.",
   "link": "https://www.dw.com/pt-br/após-morte-de-raoni-imprensa-mundial-destaca-legado-de-sua-luta/a-80225149?maca=bra-rss-br-all-1030-rdf"
+ },
+ {
+  "titulo": "Macron lamenta morte do cacique Raoni; Lula decreta luto de três dias",
+  "fonte": "DW Brasil",
+  "idioma": "Português",
+  "data": "2026-12-14",
+  "resumo": "Presidente francês, que em 2024 condecorou líder Kayapó com a Ordem da Legião de Honra, prometeu \"continuar a luta pelos povos indígenas e pelo planeta\".",
+  "link": "https://www.dw.com/pt-br/macron-lamenta-morte-do-cacique-raoni-lula-decreta-luto-de-três-dias/a-80224855?maca=bra-rss-br-all-1030-rdf"
  },
  {
   "titulo": "Human rights must not be afterthought in dealings with Gulf states, EU told",
