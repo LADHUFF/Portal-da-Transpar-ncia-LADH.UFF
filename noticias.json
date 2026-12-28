@@ -1,11 +1,27 @@
 [
  {
+  "titulo": "Japan executes two death-row inmates",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-28",
+  "resumo": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
+  "link": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss"
+ },
+ {
   "titulo": "Conseguir asilo ou cidadania na União Europeia está mais difícil",
   "fonte": "DW Brasil",
   "idioma": "Português",
   "data": "2026-12-27",
   "resumo": "Dez anos depois da crise de refugiados em 2015, maioria dos países da UE aprova menos pedidos de asilo, e ritmo de naturalizações caiu em sete de 18 países.",
   "link": "https://www.dw.com/pt-br/conseguir-asilo-ou-cidadania-na-união-europeia-está-mais-difícil/a-80302318?maca=bra-rss-br-all-1030-rdf"
+ },
+ {
+  "titulo": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
+  "fonte": "Agência Brasil",
+  "idioma": "Português",
+  "data": "2026-12-27",
+  "resumo": "Um artigo publicado por um grupo de pesquisadores brasileiros defende que a ciência indígena seja reconhecida como um campo de conhecimento autônomo em relação à ciência ocidental. Os autores do texto propõem um diálogo…",
+  "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/pesquisadores-brasileiros-propoem-reconhecimento-da-ciencia-indigena"
  },
  {
   "titulo": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
@@ -40,14 +56,6 @@
   "link": "https://conjur.com.br/2026-dez-27/tardio-mas-bem-vindo-o-acordo-da-reforma-tributaria-como-fato-superveniente-no-supremo/"
  },
  {
-  "titulo": "Gaza’s displaced children share their wishes for 2027",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-27",
-  "resumo": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss"
- },
- {
   "titulo": "OAB aciona STF para adiar implementação da reforma tributária para 2028",
   "fonte": "Conjur",
   "idioma": "Português",
@@ -70,14 +78,6 @@
   "data": "2026-12-24",
   "resumo": "De refugiados sírios a estudantes coreanos e fiéis vietnamitas, cristãos de diferentes origens encontram nas igrejas da capital alemã um espaço para celebrar o Natal, preservar suas tradições e construir novos laços.",
   "link": "https://www.dw.com/pt-br/um-natal-de-muitas-línguas-e-tradições-em-berlim/a-80292880?maca=bra-rss-br-all-1030-rdf"
- },
- {
-  "titulo": "Missão de Apuração sobre Irã alerta para aumento da repressão",
-  "fonte": "ONU News",
-  "idioma": "Português",
-  "data": "2026-12-24",
-  "resumo": "Especialistas em direitos humanos divulgam comunicado um ano após protestos sobre crise econômica e a resposta brutal do governo; autoridades usam confrontos com Estados Unidos e Israel como “pretexto” para impor leis…",
-  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855237"
  },
  {
   "titulo": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
@@ -104,14 +104,6 @@
   "link": "https://www.dw.com/pt-br/o-legado-de-resistência-de-raoni-para-a-luta-dos-povos-indígenas/a-80261045?maca=bra-rss-br-all-1030-rdf"
  },
  {
-  "titulo": "Brasil tem que enfrentar desigualdades estruturais para vencer pobreza, diz relatora",
-  "fonte": "ONU News",
-  "idioma": "Português",
-  "data": "2026-12-17",
-  "resumo": "Especialista em direitos humanos encerrou visita de nove dias ao país; Elena Díaz Galán lembra que mais de 52 milhões de brasileiros são pobres enquanto 9,8 milhões vivem em extrema pobreza; violência, discriminação e…",
-  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855200"
- },
- {
   "titulo": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
   "fonte": "The Guardian",
   "idioma": "English",
@@ -136,14 +128,6 @@
   "link": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak"
  },
  {
-  "titulo": "Regime russo em escolas da Ucrânia foi crime contra humanidade, diz Comissão",
-  "fonte": "ONU News",
-  "idioma": "Português",
-  "data": "2026-12-15",
-  "resumo": "Segundo especialistas em direitos humanos, autoridades teriam praticado perseguição ao impor seu sistema pedagógico e uma educação patriótico-militar nas áreas ucranianas.",
-  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855173"
- },
- {
   "titulo": "Após morte de Raoni, imprensa mundial destaca legado de sua luta",
   "fonte": "DW Brasil",
   "idioma": "Português",
@@ -160,35 +144,11 @@
   "link": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told"
  },
  {
-  "titulo": "No Dia dos Direitos Humanos, ONU ressalta “bússola moral” pela justiça e paz",
-  "fonte": "ONU News",
-  "idioma": "Português",
-  "data": "2026-12-10",
-  "resumo": "Mensagem pela data enfatiza ataques deliberados e pede união global em defesa de valores fundamentais; vigilância crescente, repressão a protestos e retrocessos na igualdade de gênero e racial ameaçam bilhões de…",
-  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855134"
- },
- {
-  "titulo": "Defensores de direitos humanos devem ser ouvidos, diz alto comissário da ONU",
-  "fonte": "ONU News",
-  "idioma": "Português",
-  "data": "2026-12-09",
-  "resumo": "Na véspera do Dia Mundial dos Direitos Humanos, Volker Turk fez balanço anual sobre o tema; ele homenageou todos que se arriscam para garantir dignidade, justiça e voz para vítimas de violações; discurso abordou…",
-  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855130"
- },
- {
   "titulo": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
   "fonte": "The Guardian",
   "idioma": "English",
   "data": "2026-12-06",
   "resumo": "Ed Miliband urged to drop case against Kyaw Zwar Minn who refused to vacate London residence after backing Aung San Suu Kyi during 2021 military coup The UK’s prosecution of Myanmar’s ousted ambassador “undermines”…",
   "link": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling"
- },
- {
-  "titulo": "Na ONU, Comitê contra a Tortura recomenda a Angola aperfeiçoamento legislativo",
-  "fonte": "ONU News",
-  "idioma": "Português",
-  "data": "2026-12-04",
-  "resumo": "Peritos independentes* pedem reforço de salvaguardas policiais, investigações livres, responsabilização e capacitação em direitos humanos; medidas incluem rever uso de equipamentos de controle de multidões e proibir…",
-  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855081"
  }
 ]
