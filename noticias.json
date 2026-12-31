@@ -1,19 +1,75 @@
 [
  {
-  "titulo": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
+  "titulo": "STJ julga fracking, modelo Airbnb e cessão de precatórios em 2027",
+  "fonte": "Conjur",
+  "idioma": "Português",
   "data": "2026-12-31",
-  "resumo": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.",
-  "link": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss"
+  "resumo": "Responsável por dar a última palavra na interpretação do Direito federal brasileiro, o Superior Tribunal de Justiça poderá julgar casos de enorme impacto econômico e social em 2027. O tribunal encerra o recesso judicial…",
+  "link": "https://conjur.com.br/2026-dez-31/stj-julga-fracking-modelo-airbnb-e-cessao-de-precatorios-em-2027/"
  },
  {
-  "titulo": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+  "titulo": "Em discurso de Ano-Novo, Merz alerta contra extremismo e xenofobia",
+  "fonte": "DW Brasil",
+  "idioma": "Português",
+  "data": "2026-12-31",
+  "resumo": "Mensagem do chanceler federal alemão é marcada por preocupações com a democracia e a economia, além de pedido de união e defesa de reformas na saúde e previdência. Guerra na Ucrânia também foi destaque.",
+  "link": "https://www.dw.com/pt-br/em-discurso-de-ano-novo-merz-alerta-contra-extremismo-e-xenofobia/a-80324784?maca=bra-rss-br-all-1030-rdf"
+ },
+ {
+  "titulo": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+  "fonte": "BBC News",
+  "idioma": "English",
+  "data": "2026-12-31",
+  "resumo": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+  "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "titulo": "STF manda União antecipar R$ 3 bi a sete estados em precatórios do Fundef",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-31",
+  "resumo": "O presidente do Supremo Tribunal Federal, ministro Edson Fachin, determinou nesta quarta-feira (30/12) a transferência de R$ 3,023 bilhões a sete estados como antecipação da última parcela de precatórios do antigo…",
+  "link": "https://conjur.com.br/2026-dez-31/stf-manda-uniao-antecipar-3-bilhoes-a-sete-estados-em-precatorios-do-fundef/"
+ },
+ {
+  "titulo": "Moro pede menos pena para golpistas, mas tenta endurecer prisões no Paraná",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-31",
+  "resumo": "O governador eleito do Paraná, Sergio Moro (PL), protestou na última quarta-feira (30/12) contra a aplicação da Lei da Dosimetria pelo Supremo Tribunal Federal. Em publicação no X, antigo Twitter, o ex-juiz da finada…",
+  "link": "https://conjur.com.br/2026-dez-31/moro-pede-reducao-de-pena-a-golpistas-enquanto-tenta-endurecer-prisoes-no-parana/"
+ },
+ {
+  "titulo": "Cinco estados criaram a própria ADPF, e o Supremo ainda não disse se podiam",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-31",
+  "resumo": "Um município mineiro cobrava taxas de pavimentação, limpeza e conservação de calçamento com base em lei de 1977. A norma é anterior à Constituição do estado, e a ação direta no Tribunal de Justiça não serve para atacar…",
+  "link": "https://conjur.com.br/2026-dez-31/cinco-estados-criaram-a-propria-adpf-e-o-supremo-ainda-nao-disse-se-podiam/"
+ },
+ {
+  "titulo": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
   "fonte": "Al Jazeera",
   "idioma": "English",
   "data": "2026-12-31",
-  "resumo": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss"
+  "resumo": "After more than three years of Israel’s genocidal war on Gaza, Palestinians are hoping 2027 brings peace and security.",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss"
+ },
+ {
+  "titulo": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-31",
+  "resumo": "Number of people ​dying or going missing rose by 15 percent to 2,233 on Mediterranean ​routes, UN data shows.",
+  "link": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss"
+ },
+ {
+  "titulo": "Former Liberia vice-president ordered back to prison over drug charges",
+  "fonte": "BBC News",
+  "idioma": "English",
+  "data": "2026-12-31",
+  "resumo": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+  "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss"
  },
  {
   "titulo": "TCE suspende pregões de limpeza e desassoreamento do Rio Tietê, em SP",
@@ -24,52 +80,12 @@
   "link": "https://conjur.com.br/2026-dez-30/tce-suspende-pregoes-de-limpeza-e-desassoreamento-do-rio-tiete-em-sp/"
  },
  {
-  "titulo": "Até onde vai a Súmula 7 do STJ na modulação de efeitos?",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-31",
-  "resumo": "Pode um Tribunal de Justiça dar efeitos apenas prospectivos à orientação que firma em incidente de assunção de competência (IAC)? A pergunta ficou em aberto no julgamento do Tema 1.476, em 7 de outubro de 2026, que…",
-  "link": "https://conjur.com.br/2026-dez-30/ate-onde-vai-a-sumula-7-na-modulacao-de-efeitos/"
- },
- {
   "titulo": "Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios",
   "fonte": "Agência Brasil",
   "idioma": "Português",
   "data": "2026-12-30",
   "resumo": "A Polícia Civil e o Ministério Público do Estado do Rio de Janeiro (MPRJ) informaram nesta quarta-feira (30) a abertura de investigações sobre o naufrágio de uma lancha em Armação dos Búzios, na Região dos Lagos, que…",
   "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/policia-civil-e-mprj-investigam-naufragio-com-quatro-mortes-em-buzios"
- },
- {
-  "titulo": "Israeli president condemns racism after attacks on Palestinian citizens",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2026-12-30",
-  "resumo": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
-  "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss"
- },
- {
-  "titulo": "Por risco de novos crimes, Justiça decreta prisão de suspeito de atear fogo a loja no Rio",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-30",
-  "resumo": "Devido à a gravidade dos fatos, o risco de reiteração delitiva e a necessidade de garantia da ordem pública, a Justiça do Rio de Janeiro decretou a prisão preventiva do suspeito de atear fogo a uma loja de decoração…",
-  "link": "https://conjur.com.br/2026-dez-30/por-risco-de-novos-crimes-justica-decreta-prisao-de-suspeito-de-atear-fogo-a-loja-no-rio/"
- },
- {
-  "titulo": "Proprietários, não inquilinos: oralidade, autonomia decisória e controle da IA na Justiça",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-30",
-  "resumo": "Imagine um agravo contra o indeferimento de uma tutela de urgência. A parte autora, que teve o requerimento indeferido, usa uma aplicação de IA Gen para preparar sua peça. No tribunal, uma ferramenta resume os autos e…",
-  "link": "https://conjur.com.br/2026-dez-30/owners-not-renters-oralidade-autonomia-decisoria-e-controle-da-ia-na-justica/"
- },
- {
-  "titulo": "Congresso pode suspender atos do CNJ, mas há receio de abusos",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-30",
-  "resumo": "Promulgada no início do mês, a Emenda Constitucional 142/2026, resultante da PEC da Segurança Pública, prevê que o Congresso tem competência para suspender atos normativos do Conselho Nacional de Justiça e do Conselho…",
-  "link": "https://conjur.com.br/2026-dez-30/congresso-pode-suspender-atos-do-cnj-mas-ha-receio-de-abusos/"
  },
  {
   "titulo": "Moraes mantém pena de Bolsonaro apesar da Lei da Dosimetria",
@@ -142,14 +158,6 @@
   "data": "2026-12-14",
   "resumo": "Presidente francês, que em 2024 condecorou líder Kayapó com a Ordem da Legião de Honra, prometeu \"continuar a luta pelos povos indígenas e pelo planeta\".",
   "link": "https://www.dw.com/pt-br/macron-lamenta-morte-do-cacique-raoni-lula-decreta-luto-de-três-dias/a-80224855?maca=bra-rss-br-all-1030-rdf"
- },
- {
-  "titulo": "Morre o cacique Raoni, voz global da luta indígena e da natureza",
-  "fonte": "DW Brasil",
-  "idioma": "Português",
-  "data": "2026-12-14",
-  "resumo": "Líder do povo Kayapó foi por décadas a principal voz da Amazônia no mundo e costumava ser recebido como chefe de Estado no exterior.",
-  "link": "https://www.dw.com/pt-br/morre-o-cacique-raoni-voz-global-da-luta-indígena-e-da-natureza/a-54264770?maca=bra-rss-br-all-1030-rdf"
  },
  {
   "titulo": "Human rights must not be afterthought in dealings with Gulf states, EU told",
