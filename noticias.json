@@ -1,19 +1,67 @@
 [
  {
-  "titulo": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-  "fonte": "BBC News",
-  "idioma": "English",
+  "titulo": "Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios",
+  "fonte": "Agência Brasil",
+  "idioma": "Português",
   "data": "2026-12-30",
-  "resumo": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-  "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+  "resumo": "A Polícia Civil e o Ministério Público do Estado do Rio de Janeiro (MPRJ) informaram nesta quarta-feira (30) a abertura de investigações sobre o naufrágio de uma lancha em Armação dos Búzios, na Região dos Lagos, que…",
+  "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/policia-civil-e-mprj-investigam-naufragio-com-quatro-mortes-em-buzios"
  },
  {
-  "titulo": "Presidência do TRF-1 barra desocupação prevista para as vésperas do Natal",
+  "titulo": "Israeli president condemns racism after attacks on Palestinian citizens",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2026-12-30",
+  "resumo": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
+  "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss"
+ },
+ {
+  "titulo": "Por risco de novos crimes, Justiça decreta prisão de suspeito de atear fogo a loja no Rio",
   "fonte": "Conjur",
   "idioma": "Português",
   "data": "2026-12-30",
-  "resumo": "A desocupação coletiva de um imóvel ou área deve observar as diretrizes estabelecidas pelo Supremo Tribunal Federal no julgamento da ADPF 828 e pela Resolução 510/2023 do Conselho Nacional de Justiça, que orientam…",
-  "link": "https://conjur.com.br/2026-dez-30/presidencia-do-trf-1-barra-desocupacao-prevista-para-as-vesperas-do-natal/"
+  "resumo": "Devido à a gravidade dos fatos, o risco de reiteração delitiva e a necessidade de garantia da ordem pública, a Justiça do Rio de Janeiro decretou a prisão preventiva do suspeito de atear fogo a uma loja de decoração…",
+  "link": "https://conjur.com.br/2026-dez-30/por-risco-de-novos-crimes-justica-decreta-prisao-de-suspeito-de-atear-fogo-a-loja-no-rio/"
+ },
+ {
+  "titulo": "Proprietários, não inquilinos: oralidade, autonomia decisória e controle da IA na Justiça",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-30",
+  "resumo": "Imagine um agravo contra o indeferimento de uma tutela de urgência. A parte autora, que teve o requerimento indeferido, usa uma aplicação de IA Gen para preparar sua peça. No tribunal, uma ferramenta resume os autos e…",
+  "link": "https://conjur.com.br/2026-dez-30/owners-not-renters-oralidade-autonomia-decisoria-e-controle-da-ia-na-justica/"
+ },
+ {
+  "titulo": "Congresso pode suspender atos do CNJ, mas há receio de abusos",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-30",
+  "resumo": "Promulgada no início do mês, a Emenda Constitucional 142/2026, resultante da PEC da Segurança Pública, prevê que o Congresso tem competência para suspender atos normativos do Conselho Nacional de Justiça e do Conselho…",
+  "link": "https://conjur.com.br/2026-dez-30/congresso-pode-suspender-atos-do-cnj-mas-ha-receio-de-abusos/"
+ },
+ {
+  "titulo": "Alexandre mantém pena de Bolsonaro e manda recalcular prazo para progressão",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-30",
+  "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal, negou nesta quarta-feira (30/12) o pedido da defesa do ex-presidente Jair Bolsonaro (PL) para reduzir a pena de 27 anos e três meses de prisão imposta pela…",
+  "link": "https://conjur.com.br/2026-dez-30/alexandre-mantem-pena-de-bolsonaro-e-manda-recalcular-prazo-para-progressao/"
+ },
+ {
+  "titulo": "O juiz é a boca das cortes superiores? A autoridade dos precedentes e o dever de julgar o caso seguinte",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2026-12-30",
+  "resumo": "Em 2008, a Universidade Federal de Goiás defendeu perante o Supremo Tribunal Federal a validade de uma taxa de matrícula destinada a financiar a assistência a estudantes de baixa renda. O STF manteve a decisão que…",
+  "link": "https://conjur.com.br/2026-dez-30/o-juiz-e-a-boca-das-cortes-superiores-a-autoridade-dos-precedentes-e-o-dever-de-julgar-o-caso-seguinte/"
+ },
+ {
+  "titulo": "Moraes mantém pena de Bolsonaro apesar da Lei da Dosimetria",
+  "fonte": "DW Brasil",
+  "idioma": "Português",
+  "data": "2026-12-30",
+  "resumo": "Ministro do STF rejeita pedido da defesa para reduzir condenação de 27 anos e três meses. Decisão considera que crimes foram cometidos em contextos distintos.",
+  "link": "https://www.dw.com/pt-br/moraes-mantém-pena-de-bolsonaro-apesar-da-lei-da-dosimetria/a-80323141?maca=bra-rss-br-all-1030-rdf"
  },
  {
   "titulo": "Record crises, eroding rules: Is the world becoming more unstable?",
@@ -22,38 +70,6 @@
   "data": "2026-12-30",
   "resumo": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
   "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss"
- },
- {
-  "titulo": "AGU restringe contestação de precatórios por parte do poder público",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-30",
-  "resumo": "A Advocacia-Geral da União (AGU) publicou uma portaria para restringir, por parte do poder público, o uso do incidente de conformidade no Conselho Nacional de Justiça (CNJ) para questionar o pagamento de precatórios…",
-  "link": "https://conjur.com.br/2026-dez-30/agu-restringe-contestacao-de-precatorios-por-parte-do-poder-publico/"
- },
- {
-  "titulo": "A obscenidade está no corpo ou nos olhos de quem julga? O STF e o Tema 989",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-30",
-  "resumo": "Tenho me ocupado, nos últimos anos, da moralidade que atravessa as decisões do Supremo Tribunal Federal em temas moralmente sensíveis. Nada me ocupa mais do que isso em minhas investigações. Escrevi para esta revista…",
-  "link": "https://conjur.com.br/2026-dez-30/a-obscenidade-esta-no-corpo-ou-nos-olhos-de-quem-julga-o-stf-e-o-tema-989/"
- },
- {
-  "titulo": "Justiça pede esclarecimentos sobre show de Roger Waters na posse de Lula",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-30",
-  "resumo": "A Justiça Federal em São Paulo intimou a União e o Ministério Público Federal para que se manifestem, no prazo de 48 horas, sobre a captação, a transmissão e a guarda de registros do show do músico britânico Roger…",
-  "link": "https://conjur.com.br/2026-dez-30/justica-manda-uniao-esclarecer-show-de-roger-waters-na-posse-de-lula/"
- },
- {
-  "titulo": "STF invalida auxílio escolar para filhos de servidores da Alerj",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2026-12-30",
-  "resumo": "O Supremo Tribunal Federal julgou inconstitucional a criação do auxílio-reforço escolar para servidores da Assembleia Legislativa do Estado do Rio de Janeiro (Alerj). A decisão foi tomada no julgamento da Ação Direta de…",
-  "link": "https://conjur.com.br/2026-dez-30/stf-invalida-auxilio-escolar-para-filhos-de-servidores-da-alerj/"
  },
  {
   "titulo": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
@@ -142,13 +158,5 @@
   "data": "2026-12-06",
   "resumo": "Ed Miliband urged to drop case against Kyaw Zwar Minn who refused to vacate London residence after backing Aung San Suu Kyi during 2021 military coup The UK’s prosecution of Myanmar’s ousted ambassador “undermines”…",
   "link": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling"
- },
- {
-  "titulo": "Garimpo de ouro leva tráfico humano à Amazônia, alerta ONU",
-  "fonte": "DW Brasil",
-  "idioma": "Português",
-  "data": "2026-11-30",
-  "resumo": "Quatro a cada dez trabalhadores do setor são potenciais vítimas. Comunidades indígenas também estão vulneráveis ao aliciamento para atividade ilegal nos seus territórios.",
-  "link": "https://www.dw.com/pt-br/garimpo-de-ouro-leva-tráfico-humano-à-amazônia-alerta-onu/a-80097784?maca=bra-rss-br-all-1030-rdf"
  }
 ]
