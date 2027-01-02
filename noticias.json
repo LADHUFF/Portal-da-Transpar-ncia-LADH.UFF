@@ -1,45 +1,5 @@
 [
  {
-  "titulo": "UK migrant crossings fall to lowest level in six years in 2026",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2027-01-01",
-  "resumo": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
-  "link": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss"
- },
- {
-  "titulo": "Fux propõe fim das turmas do STF e novos limites às decisões monocráticas",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2027-01-01",
-  "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal, apresentou proposta de alteração do Regimento Interno da corte para extinguir a 1ª e a 2ª Turmas e concentrar os julgamentos no plenário, estabelecer a maioria absoluta…",
-  "link": "https://conjur.com.br/2027-jan-01/fux-propoe-fim-das-turmas-do-stf-e-novos-limites-as-decisoes-monocraticas/"
- },
- {
-  "titulo": "Juiz condena Estado a pagar R$ 3,6 milhões por não conter ataque a indígenas",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2027-01-01",
-  "resumo": "A inércia estatal em fiscalizar a sua própria polícia, apesar de alertas reiterados de episódios de violência, e a teoria do risco administrativo, que impõe a responsabilidade objetiva do ente público pelos danos…",
-  "link": "https://conjur.com.br/2027-jan-01/estado-tera-que-pagar-r-36-milhoes-por-nao-conter-ataque-a-terra-indigena/"
- },
- {
-  "titulo": "Novas custas começam a valer no STJ; veja como calcular e fazer o pagamento",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2027-01-01",
-  "resumo": "​Com entrada em vigor em 1º de janeiro de 2027, o novo modelo de custas no Superior Tribunal de Justiça contará com um sistema atualizado para o cálculo de acordo com os critérios definidos pela Lei 15.498/2026 e…",
-  "link": "https://conjur.com.br/2027-jan-01/novas-custas-comecam-a-valer-no-stj-veja-como-calcular-e-fazer-o-pagamento/"
- },
- {
-  "titulo": "DPU abre concurso com 14 vagas imediatas e salário de R$ 28 mil",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2027-01-01",
-  "resumo": "Começaram na última quinta-feira (31/12) as inscrições para o VII Concurso Público da Defensoria Pública da União (DPU). O certame, voltado à carreira de defensoras e defensores públicos federais, vai oferecer 14 vagas…",
-  "link": "https://conjur.com.br/2027-jan-01/dpu-abre-concurso-com-14-vagas-imediatas-e-salario-de-r-28-mil/"
- },
- {
   "titulo": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
   "fonte": "BBC News",
   "idioma": "English",
@@ -54,14 +14,6 @@
   "data": "2026-12-31",
   "resumo": "Hatem Mohtaseb being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is…",
   "link": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention"
- },
- {
-  "titulo": "Em discurso de Ano-Novo, Merz alerta contra extremismo e xenofobia",
-  "fonte": "DW Brasil",
-  "idioma": "Português",
-  "data": "2026-12-31",
-  "resumo": "Mensagem do chanceler federal alemão é marcada por preocupações com a democracia e a economia, além de pedido de união e defesa de reformas na saúde e previdência. Guerra na Ucrânia também foi destaque.",
-  "link": "https://www.dw.com/pt-br/em-discurso-de-ano-novo-merz-alerta-contra-extremismo-e-xenofobia/a-80324784?maca=bra-rss-br-all-1030-rdf"
  },
  {
   "titulo": "Former Liberia vice-president ordered back to prison over drug charges",
@@ -190,5 +142,21 @@
   "data": "2026-12-10",
   "resumo": "Mensagem pela data enfatiza ataques deliberados e pede união global em defesa de valores fundamentais; vigilância crescente, repressão a protestos e retrocessos na igualdade de gênero e racial ameaçam bilhões de…",
   "link": "https://news.un.org/feed/view/pt/story/2026/12/1855134"
+ },
+ {
+  "titulo": "Defensores de direitos humanos devem ser ouvidos, diz alto comissário da ONU",
+  "fonte": "ONU News",
+  "idioma": "Português",
+  "data": "2026-12-09",
+  "resumo": "Na véspera do Dia Mundial dos Direitos Humanos, Volker Turk fez balanço anual sobre o tema; ele homenageou todos que se arriscam para garantir dignidade, justiça e voz para vítimas de violações; discurso abordou…",
+  "link": "https://news.un.org/feed/view/pt/story/2026/12/1855130"
+ },
+ {
+  "titulo": "Garimpo de ouro leva tráfico humano à Amazônia, alerta ONU",
+  "fonte": "DW Brasil",
+  "idioma": "Português",
+  "data": "2026-11-30",
+  "resumo": "Quatro a cada dez trabalhadores do setor são potenciais vítimas. Comunidades indígenas também estão vulneráveis ao aliciamento para atividade ilegal nos seus territórios.",
+  "link": "https://www.dw.com/pt-br/garimpo-de-ouro-leva-tráfico-humano-à-amazônia-alerta-onu/a-80097784?maca=bra-rss-br-all-1030-rdf"
  }
 ]
