@@ -1,5 +1,37 @@
 [
  {
+  "titulo": "UK migrant crossings fall to lowest level in six years in 2026",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2027-01-01",
+  "resumo": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+  "link": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss"
+ },
+ {
+  "titulo": "Goma residents cling to hope for 2027 amid persistent insecurity",
+  "fonte": "Al Jazeera",
+  "idioma": "English",
+  "data": "2027-01-01",
+  "resumo": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
+  "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss"
+ },
+ {
+  "titulo": "Fux propõe fim das turmas do STF e novos limites às decisões monocráticas",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2027-01-01",
+  "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal, apresentou proposta de alteração do Regimento Interno da corte para extinguir a 1ª e a 2ª Turmas e concentrar os julgamentos no plenário, estabelecer a maioria absoluta…",
+  "link": "https://conjur.com.br/2027-jan-01/fux-propoe-fim-das-turmas-do-stf-e-novos-limites-as-decisoes-monocraticas/"
+ },
+ {
+  "titulo": "Juiz condena Estado a pagar R$ 3,6 milhões por não conter ataque a indígenas",
+  "fonte": "Conjur",
+  "idioma": "Português",
+  "data": "2027-01-01",
+  "resumo": "A inércia estatal em fiscalizar a sua própria polícia, apesar de alertas reiterados de episódios de violência, e a teoria do risco administrativo, que impõe a responsabilidade objetiva do ente público pelos danos…",
+  "link": "https://conjur.com.br/2027-jan-01/estado-tera-que-pagar-r-36-milhoes-por-nao-conter-ataque-a-terra-indigena/"
+ },
+ {
   "titulo": "Novas custas começam a valer no STJ; veja como calcular e fazer o pagamento",
   "fonte": "Conjur",
   "idioma": "Português",
@@ -14,22 +46,6 @@
   "data": "2027-01-01",
   "resumo": "Começaram na última quinta-feira (31/12) as inscrições para o VII Concurso Público da Defensoria Pública da União (DPU). O certame, voltado à carreira de defensoras e defensores públicos federais, vai oferecer 14 vagas…",
   "link": "https://conjur.com.br/2027-jan-01/dpu-abre-concurso-com-14-vagas-imediatas-e-salario-de-r-28-mil/"
- },
- {
-  "titulo": "Tens of thousands rally in Istanbul in support of Palestine",
-  "fonte": "Al Jazeera",
-  "idioma": "English",
-  "data": "2027-01-01",
-  "resumo": "Fourth New Year&#039;s Day rally in Turkiye calls for end to Israel&#039;s genocidal war in Gaza.",
-  "link": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss"
- },
- {
-  "titulo": "A Constituição não previu cláusula de prorrogação: o acordo que adiou a reforma tributária",
-  "fonte": "Conjur",
-  "idioma": "Português",
-  "data": "2027-01-01",
-  "resumo": "Em 16 de dezembro de 2026, o ministro Dias Toffoli registrou, nas Ações Diretas de Inconstitucionalidade (ADIs) 8.053 e 8.071, a “impossibilidade de extensão do período de testes por decisão da Suprema Corte” [1]. Dois…",
-  "link": "https://conjur.com.br/2027-jan-01/a-constituicao-nao-previu-clausula-de-prorrogacao-o-acordo-que-adiou-a-reforma-tributaria/"
  },
  {
   "titulo": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
@@ -62,14 +78,6 @@
   "data": "2026-12-31",
   "resumo": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
   "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss"
- },
- {
-  "titulo": "Moraes mantém pena de Bolsonaro apesar da Lei da Dosimetria",
-  "fonte": "DW Brasil",
-  "idioma": "Português",
-  "data": "2026-12-30",
-  "resumo": "Ministro do STF rejeita pedido da defesa para reduzir condenação de 27 anos e três meses. Decisão considera que crimes foram cometidos em contextos distintos.",
-  "link": "https://www.dw.com/pt-br/moraes-mantém-pena-de-bolsonaro-apesar-da-lei-da-dosimetria/a-80323141?maca=bra-rss-br-all-1030-rdf"
  },
  {
   "titulo": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
@@ -134,6 +142,14 @@
   "data": "2026-12-14",
   "resumo": "Presidente francês, que em 2024 condecorou líder Kayapó com a Ordem da Legião de Honra, prometeu \"continuar a luta pelos povos indígenas e pelo planeta\".",
   "link": "https://www.dw.com/pt-br/macron-lamenta-morte-do-cacique-raoni-lula-decreta-luto-de-três-dias/a-80224855?maca=bra-rss-br-all-1030-rdf"
+ },
+ {
+  "titulo": "Morre o cacique Raoni, voz global da luta indígena e da natureza",
+  "fonte": "DW Brasil",
+  "idioma": "Português",
+  "data": "2026-12-14",
+  "resumo": "Líder do povo Kayapó foi por décadas a principal voz da Amazônia no mundo e costumava ser recebido como chefe de Estado no exterior.",
+  "link": "https://www.dw.com/pt-br/morre-o-cacique-raoni-voz-global-da-luta-indígena-e-da-natureza/a-54264770?maca=bra-rss-br-all-1030-rdf"
  },
  {
   "titulo": "Human rights must not be afterthought in dealings with Gulf states, EU told",
